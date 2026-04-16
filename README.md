@@ -1,6 +1,9 @@
 # CSE234-Group-Project-Repository
 
 ```
-Groupmates:
+Group Member 1:
 Ka Sing He
+
+Group Member 2:
+Yuting Zhou
 ```
