@@ -82,7 +82,7 @@
   {
     "question_id": 58,
     "question": "Why are Interactive Control Operations useful for AI customization experiments?",
-    "reference_answer": "Interactive Control Operations are useful because the quality of a configuration is generally impossible to know upfront, and different configs may need to be stopped, retried, adjusted, or zoomed into during experimentation. IC Ops allow users to control runs while they are still in flight, instead of treating each run as a monolithic job. This helps users react to early metrics, avoid wasting resources, and reach better evaluation metrics or model alignment more quickly.",
+    "reference_answer": "Interactive Control Operations are useful because the quality of a configuration is generally impossible to know upfront, and users may need to try and retry values, zoom into promising regions of values, or adjust on the fly during experimentation. IC Ops allow users to control runs while they are still in flight, instead of treating each run as a monolithic job. This helps users avoid wasting resources and reach better evaluation metrics or model alignment more quickly.",
     "source_evidence": [
       {
         "file": "icops.rst",
@@ -174,7 +174,7 @@
   {
     "question_id": 66,
     "question": "What is the difference between RapidFire AI's adaptive execution engine and traditional sequential execution for multi-config experiments?",
-    "reference_answer": "Traditional sequential execution runs one configuration at a time over the full dataset before moving to the next, delaying feedback on later configs. In contrast, RapidFire AI's adaptive execution engine shards the dataset into chunks and schedules all configurations across shards in a cyclic manner. This allows users to observe learning behavior for all configs early, enables concurrent progress across configurations. The approach improves efficiency and provides faster insight compared to strictly sequential workflows.",
+    "reference_answer": "Traditional sequential execution runs one configuration at a time over the full dataset before moving to the next, delaying feedback on later configs. In contrast, RapidFire AI's adaptive execution engine shards the dataset into chunks and schedules all configurations across shards in a cyclic manner. This allows users to observe learning behavior for all configs early and enables concurrent progress across configurations. The approach improves efficiency and provides faster insight compared to strictly sequential workflows.",
     "source_evidence": [
       {
         "file": "difference.rst",
@@ -184,16 +184,19 @@
   },
   {
     "question_id": 67,
-    "question": "How does RFvLLMModelConfig differ from RFOpenAIAPIModelConfig in generator configuration?",
-    "reference_answer": "RFvLLMModelConfig is used for self-hosted open LLMs and wraps vLLM's config and SamplingParams classes. It separates generation settings into model_config, which includes vLLM-related knobs such as model, dtype, distributed_executor_backend, and max_model_len, and sampling_params, which controls sampling behavior such as temperature, top_p, and max_tokens. RFOpenAIAPIModelConfig is used for closed model LLM APIs and wraps OpenAI's API client config and chat completion parameters. It separates settings into client_config, which includes API client setup such as api_key, max_retries, and timeout, and model_config, which includes OpenAI chat completion knobs such as model, temperature, max_completion_tokens, reasoning_effort, and top_p. Both configs support List-valued or Range-valued knobs so that config groups can be produced, and both can include rag and prompt_manager. A key difference is that RFvLLMModelConfig targets locally or self-hosted vLLM generation, while RFOpenAIAPIModelConfig targets OpenAI API generation and additionally includes rpm_limit and tpm_limit for API throttling.",
+    "question": "What is the primary difference between the arguments used in standard vLLM configuration classes and those used in RapidFire AI's RFvLLMModelConfig wrapper?",
+    "reference_answer": "The key difference is that individual arguments, referred to as knobs, in an RFvLLMModelConfig can be List-valued or Range-valued. This allows users to specify a base set of knob combinations from which a config group can be produced. Other knobs provided in the model_config and sampling_params dictionaries are simply passed through to vLLM as is.",
     "source_evidence": [
-    {"file": "generators.rst", "lines": [7, 163]}
+      {
+        "file": "generators.rst",
+        "lines": [4, 36]
+      }
     ]
   },
   {
     "question_id": 68,
     "question": "What is the difference between Normal Approximation, Wilson Score, and Hoeffding Bounds for confidence intervals in RapidFire AI online aggregation?",
-    "reference_answer": "Normal Approximation is the default confidence interval strategy. It uses the Central Limit Theorem and is suitable for most cases with non-trivial sample sizes greater than 30, producing tight intervals when its assumptions hold. Wilson Score is better for small sample sizes or metrics near 0/1 boundaries and is more robust for extreme proportions. Hoeffding Bounds are best for maximum safety because they provide guaranteed coverage without distributional assumptions, but their intervals are typically quite loose.",
+    "reference_answer": "Normal Approximation is the default confidence interval strategy. It uses the Central Limit Theorem and is suitable for most cases with non-trivial sample sizes (n > 30), producing tight intervals when its statistical assumptions hold. Wilson Score is better for small sample sizes or metrics near 0/1 boundaries and is more robust for extreme proportions. Hoeffding Bounds are best for maximum safety because they make no distributional assumptions and provide guaranteed coverage, but their intervals are typically quite loose.",
     "source_evidence": [
       {
         "file": "onlineagg.rst",
@@ -204,7 +207,7 @@
   {
     "question_id": 69,
     "question": "What is the difference between the full GRPO math reasoning tutorial and the lite version?",
-    "reference_answer": "The full GRPO math reasoning tutorial is intended for GPUs with at least 80 GB HBM, while the lite version is intended for GPUs with less than 80 GB HBM and uses smaller LLMs so it finishes faster. In the full version, the compared base model architectures include Llama-3.1-8B-Instruct, Qwen2.5-3B-Instruct, and Qwen2.5-7B-Instruct with 4-bit quantization. The lite version uses Qwen2.5-0.5B-Instruct and Llama-3.2-1B-Instruct, also with 4-bit quantization, and reduces LoRA capacity with rank 16.",
+    "reference_answer": "The full GRPO math reasoning tutorial should be used if your GPU has >= 80 GB HBM. It compares 3 different base model architectures: Llama-3.1-8B-Instruct, Qwen2.5-3B-Instruct, and Qwen2.5-7B-Instruct, all using 4-bit quantization for efficient training. The lite version should be used if your GPU has < 80 GB HBM; it uses smaller LLMs and finishes faster. The lite version uses two smaller architectures: Qwen2.5-0.5B-Instruct and Llama-3.2-1B-Instruct, both still using 4-bit quantization. LoRA capacity is reduced with rank 16.",
     "source_evidence": [
       {
         "file": "grpo.rst",
@@ -219,7 +222,7 @@
   {
     "question_id": 70,
     "question": "What is the difference between the SciFact RAG tutorial workflow and the GSM8K context engineering tutorial workflow?",
-    "reference_answer": "The SciFact tutorial uses an all-closed model API workflow, with OpenAI calls used for both embedding and generation, so it does not require a GPU. Its task is scientific claim verification against retrieved evidence. In contrast, the GSM8K tutorial uses a hybrid workflow with a self-hosted open LLM for embeddings and an OpenAI call for generation. Its task is context engineering with few-shot prompting for grade school math reasoning.",
+    "reference_answer": "The SciFact RAG tutorial features an all-closed model API workflow, with OpenAI calls used for both embedding and generation, so you do not need a GPU to run this notebook. It shows Retrieval-Augmented Generation for verifying scientific claims against evidence using the SciFact dataset. In contrast, the GSM8K context engineering tutorial features a hybrid workflow spanning a self-hosted open LLM for embeddings and an OpenAI call for generation. It shows few-shot prompting as part of context engineering for solving grade school math word problems using the GSM8K dataset.",
     "source_evidence": [
       {
         "file": "rag_scifact.rst",
@@ -227,7 +230,7 @@
       },
       {
         "file": "rag_gsm8k.rst",
-        "lines": [8, 21]
+        "lines": [4, 21]
       }
     ]
   }
