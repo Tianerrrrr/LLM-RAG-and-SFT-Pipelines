@@ -1,0 +1,237 @@
+[
+    {
+    "question_id": 51,
+    "question": "What model_config fields are recommended for RFvLLMModelConfig?",
+    "reference_answer": "RFvLLMModelConfig recommends listing at least four model_config fields: model, the name or path of the Hugging Face model to use; dtype, the data type for model weights and activations; distributed_executor_backend, the backend for distributed model workers, either ray or mp, with only mp supported for now; and max_model_len, the model context length covering both prompt and output, which is automatically derived from the model config if unspecified.",
+    "source_evidence": [
+      {
+        "file": "generators.rst",
+        "lines": [21, 30]
+      }
+    ]
+  },
+   {
+    "question_id": 52,
+    "question": "What does fit.compute_metrics_fn receive and return?",
+    "reference_answer": "fit.compute_metrics_fn receives eval_preds, a tuple containing generated predictions and ground-truth labels from the evaluation dataset. It returns a dictionary whose keys are user-defined metric names and whose values are numeric metric values.",
+    "source_evidence": [
+      {
+        "file": "fitfunctions.rst",
+        "lines": [63, 84]
+      }
+    ]
+  },
+  {
+    "question_id": 53,
+    "question": "What does the serialize_documents method receive and return?",
+    "reference_answer": "The serialize_documents method receives batch_docs, a list of Document lists where each inner list contains Documents for one query. It returns a list of formatted document chunk strings, one per query, with different document chunks separated by double newlines.",
+    "source_evidence": [
+      {
+        "file": "ragspecs.rst",
+        "lines": [150, 158]
+      }
+    ]
+  },
+  {
+    "question_id": 54,
+    "question": "What client_config fields are recommended for RFOpenAIAPIModelConfig?",
+    "reference_answer": "RFOpenAIAPIModelConfig recommends listing at least three client_config fields: api_key, the OpenAI API key for authentication; max_retries, the maximum number of retry attempts for failed API calls, with default 2; and timeout, the optional request timeout in seconds.",
+    "source_evidence": [
+      {
+        "file": "generators.rst",
+        "lines": [91, 99]
+      }
+    ]
+  },
+  {
+    "question_id": 55,
+    "question": "What commands does the troubleshooting page give for killing RapidFire AI services when there are port conflicts?",
+    "reference_answer": "For port conflicts, the troubleshooting page gives three commands: lsof -t -i:8852 | xargs kill -9 for mlflow, lsof -t -i:8851 | xargs kill -9 for the dispatcher, and lsof -t -i:8853 | xargs kill -9 for the frontend server.",
+    "source_evidence": [
+      {
+        "file": "troubleshooting.rst",
+        "lines": [41, 50]
+      }
+    ]
+  },
+
+
+
+  {
+    "question_id": 56,
+    "question": "Why does RapidFire AI use online aggregation for RAG and context engineering evaluations?",
+    "reference_answer": "RapidFire AI uses online aggregation because traditional batch evaluation makes users wait until a whole dataset is processed by one config before seeing results. For expensive LLM-based generators, this can waste token spend or GPU resources on poor configs. Online aggregation processes shards across multiple configs and provides running metric estimates with confidence intervals, allowing users to stop weak configs, clone better ones, and explore more informed configurations faster.",
+    "source_evidence": [
+      {
+        "file": "onlineagg.rst",
+        "lines": [4, 20]
+      }
+    ]
+  },
+  {
+    "question_id": 57,
+    "question": "Why do confidence intervals become more reliable as RapidFire AI processes more shards?",
+    "reference_answer": "Confidence intervals become more reliable because each config has seen more of the evaluation dataset as more shards are processed. The intervals keep narrowing as more shards are observed and converge to zero once 100% of the data has been processed, at which point the metric becomes an exact point estimate rather than a projected estimate.",
+    "source_evidence": [
+      {
+        "file": "onlineagg.rst",
+        "lines": [43, 54]
+      }
+    ]
+  },
+  {
+    "question_id": 58,
+    "question": "Why are Interactive Control Operations useful for AI customization experiments?",
+    "reference_answer": "Interactive Control Operations are useful because the quality of a configuration is generally impossible to know upfront, and users may need to try and retry values, zoom into promising regions of values, or adjust on the fly during experimentation. IC Ops allow users to control runs while they are still in flight, instead of treating each run as a monolithic job. This helps users avoid wasting resources and reach better evaluation metrics or model alignment more quickly.",
+    "source_evidence": [
+      {
+        "file": "icops.rst",
+        "lines": [8, 23]
+      }
+    ]
+  },
+  {
+    "question_id": 59,
+    "question": "Why does RapidFire AI execute Interactive Control Operations at chunk boundaries?",
+    "reference_answer": "RapidFire AI executes Interactive Control Operations at chunk boundaries to avoid potentially non-deterministic or inconsistent behavior during concurrent run execution. Since different runs may reach their chunk boundaries at different times, queued IC Ops are applied only when the target run reaches a safe boundary point.",
+    "source_evidence": [
+      {
+        "file": "icops.rst",
+        "lines": [75, 82]
+      }
+    ]
+  },
+  {
+    "question_id": 60,
+    "question": "Why does the GSM8K tutorial use semantically selected few-shot examples as part of context engineering?",
+    "reference_answer": "The GSM8K tutorial uses semantically selected few-shot examples so that the prompt can include examples relevant to each target math problem. This supports context engineering for multi-step grade school math reasoning by combining system instructions, selected examples, and the target question in a chain-of-thought style prompt.",
+    "source_evidence": [
+      {
+        "file": "rag_gsm8k.rst",
+        "lines": [14, 36]
+      }
+    ]
+  },
+
+
+  {
+    "question_id": 61,
+    "question": "How do I retrieve context for a batch of queries using RFLangChainRagSpec?",
+    "reference_answer": "To retrieve context for a batch of queries using RFLangChainRagSpec, call the get_context method with batch_queries set to a list of query strings. You can set use_reranker to control whether an available reranker is applied, and set serialize to control whether the method returns formatted context strings or raw Document objects.",
+    "source_evidence": [
+      {
+        "file": "ragspecs.rst",
+        "lines": [161, 176]
+      }
+    ]
+  },
+  {
+    "question_id": 62,
+    "question": "How do I serialize retrieved documents before passing them to a generator model?",
+    "reference_answer": "To serialize retrieved documents, call the serialize_documents method with batch_docs, a list of Document lists where each inner list contains the retrieved documents for one query. The method returns one formatted document string per query, with retrieved chunks separated by double newlines.",
+    "source_evidence": [
+      {
+        "file": "ragspecs.rst",
+        "lines": [150, 158]
+      }
+    ]
+  },
+  {
+    "question_id": 63,
+    "question": "How do I start Jupyter so that the Interactive Control Ops panel works with run_evals()?",
+    "reference_answer": "To use the Interactive Control Ops panel with run_evals(), start Jupyter with the command jupyter notebook --no-browser --port=8850 --ServerApp.allow_origin='*'. Then open the URL provided by that command in a browser. If running on a remote machine, forward the required ports on the client.",
+    "source_evidence": [
+      {
+        "file": "icops.rst",
+        "lines": [62, 72]
+      }
+    ]
+  },
+  {
+  "question_id": 64,
+  "question": "What should users provide to run_evals when launching evaluation for a config group?",
+  "reference_answer": "To launch evaluation for a config group, users should call run_evals with a config_group, an evaluation dataset, num_shards, num_actors, and an optional seed. The config_group can be a single eval config dictionary, a list of config dictionaries, a config group generator output such as RFGridSearch() or RFRandomSearch(), or a list mixing configs and config group outputs. The num_shards argument controls logical data splits for concurrency, and the documentation recommends using at least 4 shards.",
+  "source_evidence": [
+    {
+      "file": "experiment.rst",
+      "lines": [140, 189]
+    }
+  ]
+ },
+  {
+    "question_id": 65,
+    "question": "What should users do if RapidFire AI runs into port conflicts when starting services?",
+    "reference_answer": "If RapidFire AI runs into port conflicts, users should identify and kill the processes occupying the relevant ports. The documentation gives commands for killing services on port 8852 for mlflow, port 8851 for the dispatcher, and port 8853 for the frontend server.",
+    "source_evidence": [
+      {
+        "file": "troubleshooting.rst",
+        "lines": [41, 50]
+      }
+    ]
+  },
+
+
+  {
+    "question_id": 66,
+    "question": "What is the difference between RapidFire AI's adaptive execution engine and traditional sequential execution for multi-config experiments?",
+    "reference_answer": "Traditional sequential execution runs one configuration at a time over the full dataset before moving to the next, delaying feedback on later configs. In contrast, RapidFire AI's adaptive execution engine shards the dataset into chunks and schedules all configurations across shards in a cyclic manner. This allows users to observe learning behavior for all configs early and enables concurrent progress across configurations. The approach improves efficiency and provides faster insight compared to strictly sequential workflows.",
+    "source_evidence": [
+      {
+        "file": "difference.rst",
+        "lines": [1, 29]
+      }
+    ]
+  },
+  {
+    "question_id": 67,
+    "question": "What is the primary difference between the arguments used in standard vLLM configuration classes and those used in RapidFire AI's RFvLLMModelConfig wrapper?",
+    "reference_answer": "The key difference is that individual arguments, referred to as knobs, in an RFvLLMModelConfig can be List-valued or Range-valued. This allows users to specify a base set of knob combinations from which a config group can be produced. Other knobs provided in the model_config and sampling_params dictionaries are simply passed through to vLLM as is.",
+    "source_evidence": [
+      {
+        "file": "generators.rst",
+        "lines": [4, 36]
+      }
+    ]
+  },
+  {
+    "question_id": 68,
+    "question": "What is the difference between Normal Approximation, Wilson Score, and Hoeffding Bounds for confidence intervals in RapidFire AI online aggregation?",
+    "reference_answer": "Normal Approximation is the default confidence interval strategy. It uses the Central Limit Theorem and is suitable for most cases with non-trivial sample sizes (n > 30), producing tight intervals when its statistical assumptions hold. Wilson Score is better for small sample sizes or metrics near 0/1 boundaries and is more robust for extreme proportions. Hoeffding Bounds are best for maximum safety because they make no distributional assumptions and provide guaranteed coverage, but their intervals are typically quite loose.",
+    "source_evidence": [
+      {
+        "file": "onlineagg.rst",
+        "lines": [140, 188]
+      }
+    ]
+  },
+  {
+    "question_id": 69,
+    "question": "What is the difference between the full GRPO math reasoning tutorial and the lite version?",
+    "reference_answer": "The full GRPO math reasoning tutorial should be used if your GPU has >= 80 GB HBM. It compares 3 different base model architectures: Llama-3.1-8B-Instruct, Qwen2.5-3B-Instruct, and Qwen2.5-7B-Instruct, all using 4-bit quantization for efficient training. The lite version should be used if your GPU has < 80 GB HBM; it uses smaller LLMs and finishes faster. The lite version uses two smaller architectures: Qwen2.5-0.5B-Instruct and Llama-3.2-1B-Instruct, both still using 4-bit quantization. LoRA capacity is reduced with rank 16.",
+    "source_evidence": [
+      {
+        "file": "grpo.rst",
+        "lines": [4, 10]
+      },
+      {
+        "file": "grpo.rst",
+        "lines": [31, 48]
+      }
+    ]
+  },
+  {
+    "question_id": 70,
+    "question": "What is the difference between the SciFact RAG tutorial workflow and the GSM8K context engineering tutorial workflow?",
+    "reference_answer": "The SciFact RAG tutorial features an all-closed model API workflow, with OpenAI calls used for both embedding and generation, so you do not need a GPU to run this notebook. It shows Retrieval-Augmented Generation for verifying scientific claims against evidence using the SciFact dataset. In contrast, the GSM8K context engineering tutorial features a hybrid workflow spanning a self-hosted open LLM for embeddings and an OpenAI call for generation. It shows few-shot prompting as part of context engineering for solving grade school math word problems using the GSM8K dataset.",
+    "source_evidence": [
+      {
+        "file": "rag_scifact.rst",
+        "lines": [8, 21]
+      },
+      {
+        "file": "rag_gsm8k.rst",
+        "lines": [4, 21]
+      }
+    ]
+  }
+]
