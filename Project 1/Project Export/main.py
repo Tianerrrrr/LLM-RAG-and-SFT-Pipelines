@@ -19,8 +19,9 @@ import json
 import os
 import re
 import sys
+import zipfile
 from pathlib import Path
-from typing import Any, Dict, Iterable, List, Tuple
+from typing import Any, Dict, Iterable, List, Optional, Tuple
 
 from langchain_community.document_loaders import DirectoryLoader, TextLoader
 from langchain_community.vectorstores import FAISS
@@ -33,27 +34,29 @@ try:
     import tiktoken
 
     _ENCODER = tiktoken.get_encoding("gpt2")
-except Exception:  # pragma: no cover - fallback for minimal environments
+except Exception:
     _ENCODER = None
 
 try:
     from sentence_transformers import CrossEncoder
-except Exception:  # pragma: no cover - reranking becomes optional
+except Exception:
     CrossEncoder = None
 
 
 # -----------------------------
-# Config: fixed final pipeline
+# Fixed final pipeline config
 # -----------------------------
 
 CORPUS_DIR = Path(os.environ.get("CORPUS_DIR", "sourcedocs"))
 MAX_INPUT_TOKENS = int(os.environ.get("MAX_INPUT_TOKENS", "2000"))
 
-# Default final config chosen from the notebook search space.
+# Chosen from the 8-config notebook search space:
+# 2 chunk sizes x 4 retrieval configs.  This final script fixes one config
+# because the submitted main.py must be deterministic.
 CHUNK_SIZE = int(os.environ.get("CHUNK_SIZE", "512"))
 CHUNK_OVERLAP = int(os.environ.get("CHUNK_OVERLAP", "32"))
-SEARCH_TYPE = os.environ.get("SEARCH_TYPE", "mmr")  # "mmr" or "similarity"
-K = int(os.environ.get("K", "8"))
+SEARCH_TYPE = os.environ.get("SEARCH_TYPE", "similarity")  # "mmr" or "similarity"
+K = int(os.environ.get("K", "5"))
 FETCH_K = int(os.environ.get("FETCH_K", "20"))
 MMR_LAMBDA = float(os.environ.get("MMR_LAMBDA", "0.5"))
 RERANK_TOP_N = int(os.environ.get("RERANK_TOP_N", "5"))
@@ -113,12 +116,8 @@ def normalize_source_name(path: str) -> str:
     return re.sub(r"\(\d+\)(?=\.rst$)", "", name)
 
 
-def read_source_file(path: str) -> str:
-    return Path(path).read_text(encoding="utf-8", errors="ignore")
-
-
 def doc_to_source_evidence(doc: Document) -> Dict[str, Any]:
-    """Recover an approximate source line span for a retrieved LangChain Document."""
+    """Recover an approximate source line span for a retrieved document chunk."""
     source_path = doc.metadata.get("source", "")
     file_name = normalize_source_name(source_path)
     content = doc.page_content.strip()
@@ -127,13 +126,13 @@ def doc_to_source_evidence(doc: Document) -> Dict[str, Any]:
         return {"file": file_name, "lines": [1, 1]}
 
     try:
-        full_text = read_source_file(source_path)
+        full_text = Path(source_path).read_text(encoding="utf-8", errors="ignore")
     except Exception:
         return {"file": file_name, "lines": [1, 1]}
 
     start_char = full_text.find(content)
     if start_char == -1:
-        # Fallback: use a smaller exact anchor from the first non-empty line.
+        # Fallback: match the first non-empty line of the chunk.
         non_empty = [line.strip() for line in content.splitlines() if line.strip()]
         anchor = non_empty[0][:120] if non_empty else content[:120]
         start_char = full_text.find(anchor)
@@ -179,7 +178,6 @@ def build_budgeted_context(question: str, docs: List[Document]) -> Tuple[str, Li
             included_docs.append(doc)
             continue
 
-        # If this is the first/next doc and there is still room, include a trimmed version.
         used = count_tokens("\n\n---\n\n".join(pieces)) if pieces else 0
         separator_tokens = count_tokens("\n\n---\n\n") if pieces else 0
         remaining = budget - used - separator_tokens
@@ -224,7 +222,7 @@ def generate_answer(client: OpenAI, question: str, context: str) -> str:
             temperature=0.0,
         )
     except TypeError:
-        # Compatibility fallback for OpenAI-compatible gateways expecting max_tokens.
+        # Some OpenAI-compatible gateways expect max_tokens instead.
         response = client.chat.completions.create(
             model=GENERATOR_MODEL,
             messages=messages,
@@ -239,15 +237,31 @@ def generate_answer(client: OpenAI, question: str, context: str) -> str:
 # RAG setup and execution
 # -----------------------------
 
-def load_and_split_documents() -> List[Document]:
-    if not CORPUS_DIR.exists():
-        raise FileNotFoundError(f"Corpus directory not found: {CORPUS_DIR}")
+def ensure_corpus_dir() -> None:
+    """Use sourcedocs/ if present; otherwise unzip sourcedocs.zip when available."""
+    if CORPUS_DIR.exists():
+        return
 
+    zip_path = Path("sourcedocs.zip")
+    if zip_path.exists():
+        with zipfile.ZipFile(zip_path) as zf:
+            zf.extractall(".")
+
+    if not CORPUS_DIR.exists():
+        raise FileNotFoundError(
+            f"Corpus directory not found: {CORPUS_DIR}. Put sourcedocs/ in the repo root "
+            "or include sourcedocs.zip."
+        )
+
+
+def load_and_split_documents() -> List[Document]:
+    ensure_corpus_dir()
     loader = DirectoryLoader(
         str(CORPUS_DIR),
         glob="*.rst",
         loader_cls=TextLoader,
         loader_kwargs={"encoding": "utf-8"},
+        sample_seed=1337,
     )
     raw_docs = loader.load()
 
@@ -266,39 +280,55 @@ def build_vector_store(docs: List[Document]) -> FAISS:
     return FAISS.from_documents(docs, embeddings)
 
 
-def retrieve_docs(vector_store: FAISS, question: str) -> List[Document]:
+def build_reranker() -> Optional[Any]:
+    if RERANK_TOP_N <= 0 or CrossEncoder is None:
+        return None
+    try:
+        return CrossEncoder(RERANKER_MODEL, device="cpu")
+    except Exception:
+        return None
+
+
+def rerank_docs(question: str, docs: List[Document], reranker: Optional[Any]) -> List[Document]:
+    if not docs:
+        return docs
+    if reranker is None:
+        return docs[:RERANK_TOP_N] if RERANK_TOP_N > 0 else docs
+
+    try:
+        pairs = [(question, doc.page_content) for doc in docs]
+        scores = reranker.predict(pairs)
+        ranked = [doc for _, doc in sorted(zip(scores, docs), key=lambda x: x[0], reverse=True)]
+        return ranked[:RERANK_TOP_N]
+    except Exception:
+        return docs[:RERANK_TOP_N]
+
+
+def retrieve_docs(vector_store: FAISS, question: str, reranker: Optional[Any]) -> List[Document]:
     if SEARCH_TYPE == "mmr":
         docs = vector_store.max_marginal_relevance_search(
             question, k=K, fetch_k=FETCH_K, lambda_mult=MMR_LAMBDA
         )
     else:
         docs = vector_store.similarity_search(question, k=K)
-
-    return rerank_docs(question, docs)
-
-
-def rerank_docs(question: str, docs: List[Document]) -> List[Document]:
-    if not docs or RERANK_TOP_N <= 0 or CrossEncoder is None:
-        return docs[:RERANK_TOP_N] if RERANK_TOP_N > 0 else docs
-
-    try:
-        reranker = CrossEncoder(RERANKER_MODEL, device="cpu")
-        pairs = [(question, doc.page_content) for doc in docs]
-        scores = reranker.predict(pairs)
-        ranked = [doc for _, doc in sorted(zip(scores, docs), key=lambda x: x[0], reverse=True)]
-        return ranked[:RERANK_TOP_N]
-    except Exception:
-        # Keep the script runnable even if the reranker model is unavailable.
-        return docs[:RERANK_TOP_N]
+    return rerank_docs(question, docs, reranker)
 
 
-def run_pipeline(input_path: Path, output_path: Path) -> None:
+def read_input_questions(input_path: Path) -> List[Dict[str, Any]]:
     questions = json.loads(input_path.read_text(encoding="utf-8"))
     if not isinstance(questions, list):
         raise ValueError("Input JSON must be a list of question objects.")
+    for i, item in enumerate(questions):
+        if not isinstance(item, dict) or "question_id" not in item or "question" not in item:
+            raise ValueError(f"Input item {i} must contain question_id and question.")
+    return questions
 
+
+def run_pipeline(input_path: Path, output_path: Path) -> None:
+    questions = read_input_questions(input_path)
     split_docs = load_and_split_documents()
     vector_store = build_vector_store(split_docs)
+    reranker = build_reranker()
     client = OpenAI(api_key=load_api_key(), base_url=TRITON_BASE_URL, max_retries=2)
 
     outputs: List[Dict[str, Any]] = []
@@ -306,7 +336,7 @@ def run_pipeline(input_path: Path, output_path: Path) -> None:
         question_id = int(item["question_id"])
         question = str(item["question"])
 
-        retrieved_docs = retrieve_docs(vector_store, question)
+        retrieved_docs = retrieve_docs(vector_store, question, reranker)
         retrieved_context, included_docs = build_budgeted_context(question, retrieved_docs)
         answer = generate_answer(client, question, retrieved_context)
         sources = unique_sources(included_docs)
@@ -320,6 +350,7 @@ def run_pipeline(input_path: Path, output_path: Path) -> None:
             }
         )
 
+    output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(json.dumps(outputs, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
