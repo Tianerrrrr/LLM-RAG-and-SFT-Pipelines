@@ -325,14 +325,19 @@ def read_input_questions(input_path: Path) -> List[Dict[str, Any]]:
 
 
 def run_pipeline(input_path: Path, output_path: Path) -> None:
+    print("reading questions: ")
     questions = read_input_questions(input_path)
+    print("loading documents: ")
     split_docs = load_and_split_documents()
+    print("building vector store: ")
     vector_store = build_vector_store(split_docs)
+    print("building reranker: ")
     reranker = build_reranker()
     client = OpenAI(api_key=load_api_key(), base_url=TRITON_BASE_URL, max_retries=2)
-
+    print("generating output: ")
+    from tqdm import tqdm
     outputs: List[Dict[str, Any]] = []
-    for item in questions:
+    for item in tqdm(questions):
         question_id = int(item["question_id"])
         question = str(item["question"])
 
