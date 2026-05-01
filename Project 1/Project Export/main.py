@@ -82,42 +82,47 @@ Do not invent APIs, parameters, or behavior. Keep the answer concise and directl
 # -----------------------------
 
 def count_tokens(text: str) -> int:
-    if _ENCODER is not None:
-        return len(_ENCODER.encode(text))
+    """Count tokens using the project definition: whitespace-separated words."""
     return len(text.split())
 
 
 def trim_to_tokens(text: str, max_tokens: int) -> str:
+    """Trim text to at most max_tokens whitespace-separated tokens."""
     if max_tokens <= 0:
         return ""
-    if count_tokens(text) <= max_tokens:
+
+    words = text.split()
+    if len(words) <= max_tokens:
         return text
-    if _ENCODER is not None:
-        return _ENCODER.decode(_ENCODER.encode(text)[:max_tokens])
-    return " ".join(text.split()[:max_tokens])
+
+    return " ".join(words[:max_tokens])
 
 
 def build_user_prompt(question: str, context: str) -> str:
     return f"Question: {question}\n\nContext:\n{context}\n\nYour response:"
 
 
-def context_budget_for(question: str) -> int:
-    used = count_tokens(INSTRUCTIONS) + count_tokens(build_user_prompt(question, ""))
-    return max(0, MAX_INPUT_TOKENS - used)
 
+def fit_context_to_budget(question: str, context: str) -> str:
+    """
+    Keep system prompt + user prompt + retrieved context within MAX_INPUT_TOKENS.
+    The project defines tokens using whitespace separation, not a model tokenizer.
+    """
+    empty_prompt = build_user_prompt(question, "")
+    used = count_tokens(INSTRUCTIONS) + count_tokens(empty_prompt)
 
-# -----------------------------
-# Source / line-span helpers
-# -----------------------------
+    # Small safety buffer for formatting/newlines/prompt wrapping.
+    remaining = MAX_INPUT_TOKENS - used - 50
+
+    return trim_to_tokens(context, remaining)
 
 def normalize_source_name(path: str) -> str:
     # Handles uploaded names like configs(1).rst or ragspecs(2).rst.
     name = os.path.basename(path)
     return re.sub(r"\(\d+\)(?=\.rst$)", "", name)
 
-
-def doc_to_source_evidence(doc: Document) -> Dict[str, Any]:
-    """Recover an approximate source line span for a retrieved document chunk."""
+def doc_to_source_evidence(doc: Document) -> Dict[str, listtype[int]]:
+    """Recover an approximate source line span for a retrieved LangChain Document."""
     source_path = doc.metadata.get("source", "")
     file_name = normalize_source_name(source_path)
     content = doc.page_content.strip()
@@ -126,13 +131,14 @@ def doc_to_source_evidence(doc: Document) -> Dict[str, Any]:
         return {"file": file_name, "lines": [1, 1]}
 
     try:
-        full_text = Path(source_path).read_text(encoding="utf-8", errors="ignore")
+        full_text = read_source_file(source_path)
     except Exception:
         return {"file": file_name, "lines": [1, 1]}
 
     start_char = full_text.find(content)
+
     if start_char == -1:
-        # Fallback: match the first non-empty line of the chunk.
+        # Fallback: use a smaller exact anchor from the first non-empty line.
         non_empty = [line.strip() for line in content.splitlines() if line.strip()]
         anchor = non_empty[0][:120] if non_empty else content[:120]
         start_char = full_text.find(anchor)
@@ -143,7 +149,22 @@ def doc_to_source_evidence(doc: Document) -> Dict[str, Any]:
     end_char = min(len(full_text), start_char + len(content))
     start_line = full_text[:start_char].count("\n") + 1
     end_line = full_text[:end_char].count("\n") + 1
+
     return {"file": file_name, "lines": [start_line, end_line]}
+
+def docs_to_source_evidence(docs: listtype[Document]) -> listtype[Dict[str, listtype[int]]]:
+    evidence = []
+    seen = set()
+
+    for doc in docs:
+        item = doc_to_source_evidence(doc)
+        key = (item["file"], item["lines"][0], item["lines"][1])
+
+        if key not in seen:
+            seen.add(key)
+            evidence.append(item)
+
+    return evidence
 
 
 def unique_sources(docs: Iterable[Document]) -> List[Dict[str, Any]]:
