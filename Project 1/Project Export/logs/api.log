@@ -1,0 +1,14 @@
+INFO 05-01 00:08:46 [importing.py:44] Triton is installed but 0 active driver(s) found (expected 1). Disabling Triton to prevent runtime errors.
+INFO 05-01 00:08:46 [importing.py:68] Triton not installed or not compatible; certain GPU-related functions will not be available.
+[2026-05-01 00:08:49 -0700] [24448] [INFO] Starting gunicorn 25.3.0
+[2026-05-01 00:08:49 -0700] [24448] [INFO] Listening at: http://127.0.0.1:8851 (24448)
+[2026-05-01 00:08:49 -0700] [24448] [INFO] Using worker: sync
+[2026-05-01 00:08:49 -0700] [25325] [INFO] Booting worker with pid: 25325
+[2026-05-01 00:08:49 -0700] [24448] [INFO] Control socket listening at /home/k4he/.gunicorn/gunicorn.ctl
+[2026-05-01 00:49:10 -0700] [24448] [INFO] Handling signal: winch
+[2026-05-01 00:49:10 -0700] [24448] [INFO] Handling signal: winch
+[2026-05-01 00:49:10 -0700] [24448] [INFO] Handling signal: winch
+[2026-05-01 00:50:49 -0700] [24448] [INFO] Handling signal: winch
+[2026-05-01 00:50:51 -0700] [24448] [INFO] Handling signal: winch
+[2026-05-01 00:50:51 -0700] [24448] [INFO] Handling signal: winch
+[2026-05-01 00:50:51 -0700] [24448] [INFO] Handling signal: winch

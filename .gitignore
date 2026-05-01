@@ -1,3 +1,9 @@
 .ipynb_checkpoints
 __pycache__
 .DS_Store
+# core dumps
+core
+core.*
+
+# rapidfire logs
+Project 1/Project Export/logs/
