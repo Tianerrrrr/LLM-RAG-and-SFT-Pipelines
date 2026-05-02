@@ -31,13 +31,6 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from openai import OpenAI
 
 try:
-    import tiktoken
-
-    _ENCODER = tiktoken.get_encoding("gpt2")
-except Exception:
-    _ENCODER = None
-
-try:
     from sentence_transformers import CrossEncoder
 except Exception:
     CrossEncoder = None
@@ -82,19 +75,20 @@ Do not invent APIs, parameters, or behavior. Keep the answer concise and directl
 # -----------------------------
 
 def count_tokens(text: str) -> int:
-    if _ENCODER is not None:
-        return len(_ENCODER.encode(text))
+    """Project token count definition: whitespace-separated tokens."""
     return len(text.split())
 
 
 def trim_to_tokens(text: str, max_tokens: int) -> str:
+    """Trim text using whitespace-separated tokens, not a model tokenizer."""
     if max_tokens <= 0:
         return ""
-    if count_tokens(text) <= max_tokens:
+
+    words = text.split()
+    if len(words) <= max_tokens:
         return text
-    if _ENCODER is not None:
-        return _ENCODER.decode(_ENCODER.encode(text)[:max_tokens])
-    return " ".join(text.split()[:max_tokens])
+
+    return " ".join(words[:max_tokens])
 
 
 def build_user_prompt(question: str, context: str) -> str:
@@ -102,8 +96,9 @@ def build_user_prompt(question: str, context: str) -> str:
 
 
 def context_budget_for(question: str) -> int:
+    # Keep a small buffer for separators/formatting. Token count is whitespace-based.
     used = count_tokens(INSTRUCTIONS) + count_tokens(build_user_prompt(question, ""))
-    return max(0, MAX_INPUT_TOKENS - used)
+    return max(0, MAX_INPUT_TOKENS - used - 50)
 
 
 # -----------------------------
@@ -265,8 +260,11 @@ def load_and_split_documents() -> List[Document]:
     )
     raw_docs = loader.load()
 
-    splitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(
-        encoding_name="gpt2", chunk_size=CHUNK_SIZE, chunk_overlap=CHUNK_OVERLAP
+    # Use the regular recursive character splitter so this script does not depend on
+    # any model tokenizer. The 2,000-token budget is enforced separately with
+    # whitespace-based counting, matching the instructor clarification.
+    splitter = RecursiveCharacterTextSplitter(
+        chunk_size=CHUNK_SIZE, chunk_overlap=CHUNK_OVERLAP
     )
     return splitter.split_documents(raw_docs)
 
