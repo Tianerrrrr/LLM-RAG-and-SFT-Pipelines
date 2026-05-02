@@ -1,0 +1,900 @@
+2026-05-01 16:22:37 | DocProcessingActor | INFO | doc_actor.py:59 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor initialized
+2026-05-01 16:22:37 | DocProcessingActor | INFO | doc_actor.py:59 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor initialized
+2026-05-01 16:22:37 | DocProcessingActor | INFO | doc_actor.py:59 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor initialized
+2026-05-01 16:22:38 | DocProcessingActor | INFO | doc_actor.py:59 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor initialized
+2026-05-01 16:22:38 | DocProcessingActor | INFO | doc_actor.py:96 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-01 16:22:38 | DocProcessingActor | INFO | doc_actor.py:107 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Building document index...
+2026-05-01 16:22:38 | DocProcessingActor | INFO | doc_actor.py:96 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-01 16:22:38 | DocProcessingActor | INFO | doc_actor.py:107 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Building document index...
+2026-05-01 16:22:38 | DocProcessingActor | INFO | doc_actor.py:96 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-01 16:22:38 | DocProcessingActor | INFO | doc_actor.py:107 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Building document index...
+2026-05-01 16:22:39 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:22:39 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:22:39 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:22:39 | DocProcessingActor | INFO | doc_actor.py:96 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-01 16:22:39 | DocProcessingActor | INFO | doc_actor.py:107 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Building document index...
+2026-05-01 16:22:39 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:22:42 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:22:42 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:22:42 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:22:42 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:22:53 | DocProcessingActor | INFO | doc_actor.py:109 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Document index built successfully
+2026-05-01 16:22:53 | DocProcessingActor | INFO | doc_actor.py:134 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Serializing FAISS index for cross-actor sharing...
+2026-05-01 16:22:53 | DocProcessingActor | INFO | doc_actor.py:144 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] FAISS index serialized: 240640 bytes
+2026-05-01 16:22:53 | DocProcessingActor | INFO | doc_actor.py:189 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor: Context components ready for sharing
+2026-05-01 16:22:53 | DocProcessingActor | INFO | doc_actor.py:109 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Document index built successfully
+2026-05-01 16:22:53 | DocProcessingActor | INFO | doc_actor.py:134 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Serializing FAISS index for cross-actor sharing...
+2026-05-01 16:22:53 | DocProcessingActor | INFO | doc_actor.py:144 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] FAISS index serialized: 262428 bytes
+2026-05-01 16:22:53 | DocProcessingActor | INFO | doc_actor.py:189 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor: Context components ready for sharing
+2026-05-01 16:22:55 | DocProcessingActor | INFO | doc_actor.py:109 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Document index built successfully
+2026-05-01 16:22:55 | DocProcessingActor | INFO | doc_actor.py:134 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Serializing FAISS index for cross-actor sharing...
+2026-05-01 16:22:55 | DocProcessingActor | INFO | doc_actor.py:144 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] FAISS index serialized: 317864 bytes
+2026-05-01 16:22:55 | DocProcessingActor | INFO | doc_actor.py:189 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor: Context components ready for sharing
+2026-05-01 16:22:55 | DocProcessingActor | INFO | doc_actor.py:109 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Document index built successfully
+2026-05-01 16:22:55 | DocProcessingActor | INFO | doc_actor.py:134 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] Serializing FAISS index for cross-actor sharing...
+2026-05-01 16:22:55 | DocProcessingActor | INFO | doc_actor.py:144 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] FAISS index serialized: 322892 bytes
+2026-05-01 16:22:55 | DocProcessingActor | INFO | doc_actor.py:189 | [exp2-rag-pipeline-text-splitter-search-cfg_2:DocProcessingActor] DocProcessingActor: Context components ready for sharing
+2026-05-01 16:23:17 | QueryProcessingActor-0 | INFO | query_actor.py:165 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Initializing new inference engine (config hash: 3b8671d5)
+2026-05-01 16:23:17 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:23:19 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:23:19 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:23:19 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:23:19 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:23:19 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:23:19 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:23:21 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:23:46 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:23:46 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:23:47 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:23:47 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:23:47 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:23:47 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:23:47 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:23:48 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:23:49 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:24:14 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:24:14 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:24:16 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:24:16 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:24:16 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:24:16 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:24:16 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:24:16 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:24:17 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:24:45 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:24:45 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:24:46 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:24:46 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:24:46 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:24:46 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:24:46 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:24:46 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:24:48 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:25:11 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:25:11 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:25:13 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:25:13 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:25:13 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:25:13 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:25:13 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:25:13 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:25:14 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:25:37 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:25:37 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:25:39 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:25:39 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:25:39 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:25:39 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:25:39 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:25:39 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:25:40 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:26:02 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:26:02 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:26:04 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:26:04 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:26:04 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:26:04 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:26:04 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:26:04 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:26:06 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:26:34 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:26:34 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:26:36 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:26:36 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:26:36 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:26:36 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:26:36 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:26:36 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:26:37 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:27:03 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:27:04 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:27:05 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:27:05 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:27:05 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:27:05 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:27:05 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:27:05 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:27:07 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:27:33 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:27:33 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:27:34 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:27:34 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:27:34 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:27:34 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:27:34 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:27:35 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:27:36 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:27:58 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:27:58 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:28:00 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:28:00 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:28:00 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:28:00 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:28:00 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:28:00 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:28:01 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:28:24 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:28:24 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:28:26 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:28:26 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:28:26 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:28:26 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:28:26 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:28:26 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:28:27 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:28:52 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:28:52 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:28:54 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:28:54 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:28:54 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:28:54 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:28:54 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:28:54 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:28:55 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:29:22 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:29:23 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:29:24 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:29:24 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:29:24 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:29:24 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:29:24 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:29:24 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:29:26 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:29:53 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:29:53 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:29:55 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:29:55 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:29:55 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:29:55 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:29:55 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:29:55 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:29:56 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:30:26 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:30:27 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:30:28 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:30:28 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:30:28 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:30:28 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:30:28 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:30:28 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:30:30 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:30:54 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:30:54 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:30:56 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:30:56 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:30:56 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:30:56 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:30:56 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:30:56 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:30:57 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:31:22 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:31:22 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:31:24 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:31:24 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:31:24 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:31:24 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:31:24 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:31:24 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:31:25 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:31:49 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:31:50 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:31:51 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:31:51 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:31:51 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:31:51 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:31:51 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:31:51 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:31:53 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:32:17 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:32:17 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:32:19 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:32:19 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:32:19 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:32:19 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:32:19 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:32:19 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:32:20 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:32:47 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:32:48 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:32:49 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:32:49 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:32:49 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:32:49 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:32:49 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:32:49 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:32:50 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:33:18 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:33:19 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:33:20 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:33:20 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:33:20 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:33:20 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:33:20 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:33:20 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:33:22 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:33:47 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:33:47 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:33:48 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:33:48 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:33:48 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:33:48 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:33:48 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:33:49 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:33:50 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:34:15 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:34:15 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:34:17 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:34:17 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:34:17 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:34:17 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:34:17 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:34:17 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:34:18 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:34:56 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:34:56 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:34:57 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:34:57 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:34:57 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:34:57 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:34:57 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:34:57 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:34:59 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:35:20 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:35:20 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:35:22 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:35:22 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:35:22 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:35:22 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:35:22 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:35:22 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:35:23 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:35:48 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:35:48 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:35:50 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:35:50 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:35:50 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:35:50 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:35:50 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:35:50 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:35:51 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:36:17 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:36:17 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:36:18 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:36:18 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:36:18 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:36:18 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:36:18 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:36:19 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:36:20 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:36:41 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:36:41 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:36:43 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:36:43 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:36:43 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:36:43 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:36:43 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:36:43 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:36:44 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:37:10 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:37:11 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:37:12 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:37:12 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:37:12 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:37:12 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:37:12 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:37:12 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:37:14 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:37:35 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:37:35 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:37:37 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:37:37 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:37:37 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:37:37 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:37:37 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:37:38 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:37:39 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:38:00 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:38:01 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:38:02 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:38:02 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:38:02 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:38:02 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:38:02 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:38:02 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:38:04 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:38:28 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:38:28 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:38:30 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:38:30 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:38:30 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:38:30 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:38:30 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:38:30 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:38:31 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:38:59 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:39:00 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:39:01 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:39:01 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:39:01 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:39:01 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:39:01 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:39:01 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:39:03 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:39:24 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:39:24 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:39:26 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:39:26 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:39:26 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:39:26 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:39:26 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:39:26 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:39:27 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:39:53 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:39:53 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:39:55 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:39:55 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:39:55 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:39:55 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:39:55 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:39:55 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:39:56 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:40:17 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:40:17 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:40:19 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:40:19 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:40:19 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:40:19 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:40:19 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:40:19 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:40:20 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:40:44 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:40:44 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:40:46 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:40:46 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:40:46 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:40:46 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:40:46 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:40:46 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:40:47 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:41:11 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:41:11 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:41:13 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:41:13 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:41:13 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:41:13 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:41:13 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:41:13 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:41:15 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:41:45 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:41:45 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:41:46 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:41:46 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:41:46 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:41:46 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:41:46 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:41:47 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:41:48 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:42:11 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:42:11 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:42:13 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:42:13 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:42:13 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:42:13 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:42:13 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:42:13 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:42:14 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:42:37 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:42:37 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:42:39 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:42:39 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:42:39 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:42:39 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:42:39 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:42:39 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:42:41 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:43:03 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:43:03 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:43:04 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:43:04 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:43:04 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:43:04 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:43:04 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:43:05 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:43:06 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:43:34 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:43:34 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:43:36 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:43:36 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:43:36 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:43:36 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:43:36 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:43:36 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:43:37 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:44:05 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:44:05 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:44:07 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:44:07 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:44:07 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:44:07 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:44:07 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:44:07 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:44:08 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:44:34 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:44:35 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:44:36 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:44:38 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:45:02 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:45:02 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:45:04 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:45:04 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:45:04 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:45:04 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:45:04 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:45:04 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:45:05 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:45:27 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:45:28 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:45:29 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:45:29 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:45:29 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:45:29 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:45:29 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:45:29 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:45:31 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:45:52 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:45:52 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:45:54 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:45:54 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:45:54 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:45:54 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:45:54 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:45:54 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:45:55 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:46:17 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:46:17 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:46:19 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:46:19 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:46:19 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:46:19 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:46:19 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:46:19 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:46:21 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:46:46 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:46:46 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:46:48 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:46:48 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:46:48 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:46:48 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:46:48 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:46:48 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:46:49 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:47:18 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:47:19 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:47:20 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:47:20 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:47:20 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:47:20 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:47:20 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:47:20 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:47:22 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:47:41 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:47:41 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:47:43 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:47:43 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:47:43 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:47:43 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:47:43 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:47:43 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:47:44 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:48:05 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:48:05 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:48:07 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:48:07 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:48:07 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:48:07 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:48:07 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:48:07 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:48:08 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:48:33 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:48:33 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:48:35 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:48:35 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:48:35 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:48:35 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:48:35 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:48:35 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:48:36 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:48:57 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:48:57 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:48:59 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:48:59 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:48:59 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:48:59 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:48:59 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:48:59 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:49:01 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:49:26 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:49:26 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:49:28 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:49:28 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:49:28 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:49:28 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:49:28 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:49:28 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:49:29 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:49:53 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:49:53 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:49:55 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:49:55 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:49:55 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:49:55 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:49:55 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:49:55 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:49:57 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:50:17 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:50:17 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:50:19 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:50:19 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:50:19 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:50:19 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:50:19 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:50:19 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:50:21 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:50:42 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:50:42 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:50:44 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:50:44 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:50:44 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:50:44 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:50:44 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:50:44 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:50:46 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:51:07 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:51:07 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:51:08 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:51:08 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:51:08 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:51:08 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:51:08 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:51:09 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:51:10 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:51:32 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:51:33 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:51:34 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:51:34 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:51:34 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:51:34 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:51:34 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:51:34 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:51:36 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:52:02 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:52:02 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:52:04 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:52:04 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:52:04 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:52:04 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:52:04 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:52:04 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:52:05 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:52:36 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:52:37 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:52:38 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:52:38 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:52:38 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:52:38 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:52:38 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:52:39 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:52:40 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:53:02 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:53:02 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:53:04 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:53:04 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:53:04 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:53:04 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:53:04 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:53:04 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:53:05 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:53:28 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:53:28 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:53:30 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:53:30 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:53:30 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:53:30 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:53:30 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:53:30 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:53:31 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:53:53 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:53:53 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:53:55 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:53:55 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:53:55 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:53:55 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:53:55 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:53:55 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:53:56 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:54:20 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:54:20 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:54:21 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:54:21 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:54:21 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:54:21 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:54:21 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:54:21 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:54:23 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:54:47 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:54:47 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:54:48 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:54:48 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:54:48 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:54:48 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:54:48 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:54:48 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:54:50 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:55:16 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:55:16 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:55:18 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:55:18 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:55:18 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:55:18 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:55:18 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:55:18 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:55:19 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:55:40 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:55:40 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:55:42 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:55:42 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:55:42 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:55:42 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:55:42 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:55:42 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:55:43 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:56:04 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:56:04 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:56:06 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:56:06 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:56:06 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:56:06 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:56:06 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:56:06 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:56:07 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:56:29 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:56:29 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:56:31 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:56:31 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:56:31 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:56:31 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:56:31 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:56:31 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:56:33 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:56:56 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:56:56 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:56:58 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:56:58 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:56:58 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:56:58 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:56:58 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:56:58 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:56:59 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:57:23 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:57:23 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:57:24 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:57:24 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:57:24 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:57:24 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:57:24 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:57:25 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:57:26 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:57:51 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:57:51 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:57:53 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:57:53 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:57:53 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:57:53 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:57:53 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:57:53 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:57:54 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:58:26 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:58:27 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:58:28 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:58:28 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:58:28 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:58:28 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:58:28 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:58:28 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:58:30 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:58:52 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:58:52 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:58:54 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:58:54 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:58:54 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:58:54 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:58:54 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 16:58:54 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:58:55 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:59:16 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:59:17 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:59:18 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:59:18 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:59:18 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:59:18 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:59:18 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:59:18 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:59:20 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 16:59:43 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 16:59:43 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 16:59:44 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 16:59:44 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 16:59:44 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 16:59:44 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 16:59:44 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 16:59:45 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 16:59:46 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:00:08 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:00:08 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:00:10 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:00:10 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:00:10 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:00:10 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:00:10 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 17:00:10 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:00:12 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:00:36 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:00:36 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:00:38 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:00:38 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:00:38 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:00:38 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:00:38 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 17:00:38 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:00:40 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:01:06 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:01:06 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:01:07 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:01:07 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:01:07 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:01:07 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:01:07 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 17:01:08 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:01:09 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:01:30 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:01:31 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:01:32 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:01:32 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:01:32 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:01:32 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:01:32 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 17:01:32 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:01:34 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:01:55 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:01:55 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:01:57 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:01:57 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:01:57 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:01:57 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:01:57 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 17:01:57 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:01:58 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:02:21 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:02:21 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:02:22 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:02:22 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:02:22 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:02:22 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:02:22 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 17:02:23 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:02:24 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:02:47 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:02:48 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:02:49 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:02:49 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:02:49 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:02:49 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:02:49 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 17:02:49 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:02:51 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:03:17 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:03:17 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:03:19 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:03:19 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:03:19 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:03:19 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:03:19 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 17:03:19 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:03:21 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:03:43 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:03:43 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:03:45 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:03:45 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:03:45 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:03:45 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:03:45 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 17:03:45 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:03:46 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:04:08 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:04:08 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:04:10 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:04:10 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:04:10 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:04:10 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:04:10 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 17:04:10 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:04:11 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:04:33 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:04:33 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:04:35 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:04:35 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:04:35 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:04:35 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:04:35 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 17:04:35 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:04:37 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:04:59 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:04:59 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:05:01 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:05:01 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:05:01 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:05:01 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:05:01 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 17:05:01 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:05:02 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:05:27 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:05:27 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:05:29 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:05:29 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:05:29 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:05:29 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:05:29 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-01 17:05:29 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:05:31 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:05:57 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:05:57 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:05:59 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:05:59 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:05:59 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:05:59 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:05:59 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 17:05:59 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:06:00 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:06:24 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:06:25 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:06:26 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:06:26 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:06:26 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:06:26 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:06:26 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 17:06:26 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:06:28 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-01 17:06:49 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Reusing existing inference engine (config hash: 3b8671d5)
+2026-05-01 17:06:49 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-01 17:06:51 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-01 17:06:51 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-01 17:06:51 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-01 17:06:51 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-01 17:06:51 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated retriever with search_type=mmr
+2026-05-01 17:06:51 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-01 17:06:53 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp2-rag-pipeline-text-splitter-search-cfg_2:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
