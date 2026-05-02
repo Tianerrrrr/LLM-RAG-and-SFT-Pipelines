@@ -82,7 +82,7 @@
   {
     "question_id": 58,
     "question": "Why are Interactive Control Operations useful for AI customization experiments?",
-    "reference_answer": "Interactive Control Operations are useful because the quality of a configuration is generally impossible to know upfront, and different configs may need to be stopped, retried, adjusted, or zoomed into during experimentation. IC Ops allow users to control runs while they are still in flight, instead of treating each run as a monolithic job. This helps users react to early metrics, avoid wasting resources, and reach better evaluation metrics or model alignment more quickly.",
+    "reference_answer": "Interactive Control Operations are useful because the quality of a configuration is generally impossible to know upfront, and users may need to try and retry values, zoom into promising regions of values, or adjust on the fly during experimentation. IC Ops allow users to control runs while they are still in flight, instead of treating each run as a monolithic job. This helps users avoid wasting resources and reach better evaluation metrics or model alignment more quickly.",
     "source_evidence": [
       {
         "file": "icops.rst",
@@ -174,7 +174,7 @@
   {
     "question_id": 66,
     "question": "What is the difference between RapidFire AI's adaptive execution engine and traditional sequential execution for multi-config experiments?",
-    "reference_answer": "Traditional sequential execution runs one configuration at a time over the full dataset before moving to the next, delaying feedback on later configs. In contrast, RapidFire AI's adaptive execution engine shards the dataset into chunks and schedules all configurations across shards in a cyclic manner. This allows users to observe learning behavior for all configs early, enables concurrent progress across configurations. The approach improves efficiency and provides faster insight compared to strictly sequential workflows.",
+    "reference_answer": "Traditional sequential execution runs one configuration at a time over the full dataset before moving to the next, delaying feedback on later configs. In contrast, RapidFire AI's adaptive execution engine shards the dataset into chunks and schedules all configurations across shards in a cyclic manner. This allows users to observe learning behavior for all configs early and enables concurrent progress across configurations. The approach improves efficiency and provides faster insight compared to strictly sequential workflows.",
     "source_evidence": [
       {
         "file": "difference.rst",

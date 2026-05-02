@@ -1,0 +1,15 @@
+2026-04-25 01:05:11 | Experiment | INFO | experiment.py:165 | [exp1-rag-pipeline-simple:Experiment] Experiment exp1-rag-pipeline-simple created with Experiment ID: 1 at /home/k4he/CSE234-Group-Project-Repository/Project 1/Project Export/logs/exp1-rag-pipeline-simple
+2026-04-25 01:05:29 | Experiment | WARNING | metric_rfmetric_manager.py:57 | [exp1-rag-pipeline-simple:Experiment] Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-04-25 01:05:29 | Experiment | INFO | experiment.py:210 | [exp1-rag-pipeline-simple:Experiment] Initialized MetricLogger experiment: exp1-rag-pipeline-simple
+2026-04-25 01:05:29 | Experiment | INFO | experiment.py:230 | [exp1-rag-pipeline-simple:Experiment] Starting new dispatcher/api server at 127.0.0.1:8851.
+2026-04-25 01:05:29 | Experiment | INFO | dispatcher.py:1121 | [exp1-rag-pipeline-simple:Experiment] Started interactive control dispatcher on http://127.0.0.1:8851
+2026-04-25 01:05:29 | Experiment | INFO | dispatcher.py:1122 | [exp1-rag-pipeline-simple:Experiment] Use dispatcher API to dynamically stop/resume/delete/clone pipelines
+2026-04-29 18:08:52 | ExperimentUtils | INFO | experiment_utils.py:180 | [exp1-rag-pipeline-simple:ExperimentUtils] Reset experiment states - marked ongoing pipelines, contexts, and tasks as failed
+2026-04-29 18:08:52 | ExperimentUtils | INFO | experiment_utils.py:188 | [exp1-rag-pipeline-simple:ExperimentUtils] Experiment marked as cancelled. Ongoing pipelines, contexts, and tasks have been marked as failed.
+2026-04-29 18:08:52 | Experiment | INFO | experiment.py:165 | [exp1-rag-pipeline-simple:Experiment] Experiment exp1-rag-pipeline-simple is currently running. Returning the same experiment object.
+2026-04-29 18:08:52 | Experiment | INFO | experiment.py:165 | [exp1-rag-pipeline-simple:Experiment] Any running tasks have been cancelled.
+2026-04-29 18:09:09 | Experiment | WARNING | metric_rfmetric_manager.py:57 | [exp1-rag-pipeline-simple:Experiment] Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-04-29 18:09:09 | Experiment | INFO | experiment.py:210 | [exp1-rag-pipeline-simple:Experiment] Initialized MetricLogger experiment: exp1-rag-pipeline-simple
+2026-04-29 18:09:09 | Experiment | INFO | experiment.py:230 | [exp1-rag-pipeline-simple:Experiment] Starting new dispatcher/api server at 127.0.0.1:8851.
+2026-04-29 18:09:09 | Experiment | INFO | dispatcher.py:1121 | [exp1-rag-pipeline-simple:Experiment] Started interactive control dispatcher on http://127.0.0.1:8851
+2026-04-29 18:09:09 | Experiment | INFO | dispatcher.py:1122 | [exp1-rag-pipeline-simple:Experiment] Use dispatcher API to dynamically stop/resume/delete/clone pipelines

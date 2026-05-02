@@ -1,0 +1,20 @@
+2026-04-30 23:28:06 | ExperimentUtils | INFO | experiment_utils.py:180 | [exp1-rag-pipeline-simple_4:ExperimentUtils] Reset experiment states - marked ongoing pipelines, contexts, and tasks as failed
+2026-04-30 23:28:06 | ExperimentUtils | INFO | experiment_utils.py:188 | [exp1-rag-pipeline-simple_4:ExperimentUtils] Experiment marked as cancelled. Ongoing pipelines, contexts, and tasks have been marked as failed.
+2026-04-30 23:28:06 | ExperimentUtils | INFO | experiment_utils.py:154 | [exp1-rag-pipeline-simple_4:ExperimentUtils] Experiment exp1-rag-pipeline-simple_4 ended
+2026-04-30 23:28:06 | Experiment | INFO | experiment.py:165 | [exp1-rag-pipeline-simple_5:Experiment] The previously running experiment exp1-rag-pipeline-simple_4 was forcibly ended. Created a new experiment 'exp1-rag-pipeline-simple_5' with Experiment ID: 6 at /home/k4he/CSE234-Group-Project-Repository/Project 1/Project Export/logs/exp1-rag-pipeline-simple_5
+2026-04-30 23:28:24 | Experiment | WARNING | metric_rfmetric_manager.py:57 | [exp1-rag-pipeline-simple_5:Experiment] Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-04-30 23:28:24 | Experiment | INFO | experiment.py:210 | [exp1-rag-pipeline-simple_5:Experiment] Initialized MetricLogger experiment: exp1-rag-pipeline-simple_5
+2026-04-30 23:28:24 | Experiment | INFO | experiment.py:230 | [exp1-rag-pipeline-simple_5:Experiment] Starting new dispatcher/api server at 127.0.0.1:8851.
+2026-04-30 23:28:24 | Experiment | INFO | dispatcher.py:1121 | [exp1-rag-pipeline-simple_5:Experiment] Started interactive control dispatcher on http://127.0.0.1:8851
+2026-04-30 23:28:24 | Experiment | INFO | dispatcher.py:1122 | [exp1-rag-pipeline-simple_5:Experiment] Use dispatcher API to dynamically stop/resume/delete/clone pipelines
+2026-04-30 23:28:25 | Experiment | WARNING | experiment.py:381 | [exp1-rag-pipeline-simple_5:Experiment] No GPUs available. Be sure to use external APIs for inference.
+2026-04-30 23:28:25 | Experiment | INFO | experiment.py:383 | [exp1-rag-pipeline-simple_5:Experiment] Running multi-config experiment with 4 shard(s), (0.0 GPUs per actor, 8.0 CPUs per actor, 1 actors)
+2026-04-30 23:28:25 | Experiment | INFO | experiment.py:392 | [exp1-rag-pipeline-simple_5:Experiment] Reset states of existing pipelines/contexts/tasks (marked as failed)
+2026-04-30 23:28:26 | Controller | INFO | controller.py:895 | [exp1-rag-pipeline-simple_5:Controller] Dataset sharded into 4 shard(s). Shard sizes: [12, 11, 11, 11]
+2026-04-30 23:28:26 | Controller | INFO | controller.py:900 | [exp1-rag-pipeline-simple_5:Controller] Received 8 pipeline configuration(s)
+2026-04-30 23:28:26 | Controller | INFO | controller.py:309 | [exp1-rag-pipeline-simple_5:Controller] Found 2 unique RAG context(s)
+2026-04-30 23:28:26 | Controller | INFO | controller.py:320 | [exp1-rag-pipeline-simple_5:Controller] Will build new context 0ecd1b73...
+2026-04-30 23:28:26 | Controller | INFO | controller.py:320 | [exp1-rag-pipeline-simple_5:Controller] Will build new context ec564ae3...
+2026-04-30 23:28:26 | Controller | INFO | controller.py:346 | [exp1-rag-pipeline-simple_5:Controller] Building 2 context(s) in parallel...
+2026-04-30 23:28:26 | Controller | INFO | controller.py:373 | [exp1-rag-pipeline-simple_5:Controller] Creating 2 DocProcessingActor(s) for parallel processing
+2026-04-30 23:28:27 | Controller | INFO | controller.py:461 | [exp1-rag-pipeline-simple_5:Controller] Submitted 2 build task(s) in parallel
