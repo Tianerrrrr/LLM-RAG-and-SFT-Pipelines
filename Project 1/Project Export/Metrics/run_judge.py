@@ -32,6 +32,7 @@ import argparse
 import json
 import sys
 from pathlib import Path
+from tqdm import tqdm
 
 sys.path.insert(0, str(Path(__file__).parent))
 from project1_eval import call_judge
@@ -56,7 +57,7 @@ def main() -> int:
     n_missing_context = 0
     n_judge_failures = 0
 
-    for qid in sorted(val):
+    for qid in tqdm(sorted(val)):
         v = val[qid]
         if qid not in out:
             per_question.append({"question_id": qid, "correctness": 0, "faithfulness": 0,

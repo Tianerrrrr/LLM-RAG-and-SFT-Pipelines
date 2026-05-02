@@ -47,9 +47,9 @@ MAX_INPUT_TOKENS = int(os.environ.get("MAX_INPUT_TOKENS", "2000"))
 # 2 chunk sizes x 4 retrieval configs.  This final script fixes one config
 # because the submitted main.py must be deterministic.
 CHUNK_SIZE = int(os.environ.get("CHUNK_SIZE", "512"))
-CHUNK_OVERLAP = int(os.environ.get("CHUNK_OVERLAP", "32"))
+CHUNK_OVERLAP = int(os.environ.get("CHUNK_OVERLAP", "128"))
 SEARCH_TYPE = os.environ.get("SEARCH_TYPE", "similarity")  # "mmr" or "similarity"
-K = int(os.environ.get("K", "5"))
+K = int(os.environ.get("K", "10"))
 FETCH_K = int(os.environ.get("FETCH_K", "20"))
 MMR_LAMBDA = float(os.environ.get("MMR_LAMBDA", "0.5"))
 RERANK_TOP_N = int(os.environ.get("RERANK_TOP_N", "5"))
