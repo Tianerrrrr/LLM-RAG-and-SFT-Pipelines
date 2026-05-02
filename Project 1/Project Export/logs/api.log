@@ -1,16 +1,12 @@
-INFO 04-24 22:10:53 [importing.py:44] Triton is installed but 0 active driver(s) found (expected 1). Disabling Triton to prevent runtime errors.
-INFO 04-24 22:10:53 [importing.py:68] Triton not installed or not compatible; certain GPU-related functions will not be available.
-[2026-04-24 22:10:57 +0000] [1384] [INFO] Starting gunicorn 25.3.0
-[2026-04-24 22:10:57 +0000] [1384] [INFO] Listening at: http://127.0.0.1:8851 (1384)
-[2026-04-24 22:10:57 +0000] [1384] [INFO] Using worker: sync
-[2026-04-24 22:10:57 +0000] [2126] [INFO] Booting worker with pid: 2126
-[2026-04-24 22:10:57 +0000] [1384] [INFO] Control socket listening at /home/yuz398/.gunicorn/gunicorn.ctl
-[2026-04-24 22:13:50 +0000] [1384] [INFO] Handling signal: int
-[2026-04-24 22:13:50 +0000] [2126] [INFO] Worker exiting (pid: 2126)
-Initializing database tables...
-Created directory for database at /home/yuz398/rapidfireai/db
-Database tables initialized successfully
-[2026-04-24 22:13:54 +0000] [1384] [INFO] Shutting down: Master
-Initializing database tables...
-Created directory for database at /home/yuz398/rapidfireai/db
-Database tables initialized successfully
+INFO 05-01 16:10:18 [importing.py:44] Triton is installed but 0 active driver(s) found (expected 1). Disabling Triton to prevent runtime errors.
+INFO 05-01 16:10:18 [importing.py:68] Triton not installed or not compatible; certain GPU-related functions will not be available.
+[2026-05-01 16:10:21 -0700] [5334] [INFO] Starting gunicorn 25.3.0
+[2026-05-01 16:10:21 -0700] [5334] [INFO] Listening at: http://127.0.0.1:8851 (5334)
+[2026-05-01 16:10:21 -0700] [5334] [INFO] Using worker: sync
+[2026-05-01 16:10:21 -0700] [6146] [INFO] Booting worker with pid: 6146
+[2026-05-01 16:10:21 -0700] [5334] [INFO] Control socket listening at /home/k4he/.gunicorn/gunicorn.ctl
+[2026-05-01 16:12:45 -0700] [5334] [INFO] Handling signal: winch
+[2026-05-01 16:12:46 -0700] [5334] [INFO] Handling signal: winch
+[2026-05-01 16:15:55 -0700] [5334] [INFO] Handling signal: winch
+[2026-05-01 16:17:10 -0700] [5334] [INFO] Handling signal: winch
+[2026-05-01 16:17:12 -0700] [5334] [INFO] Handling signal: winch

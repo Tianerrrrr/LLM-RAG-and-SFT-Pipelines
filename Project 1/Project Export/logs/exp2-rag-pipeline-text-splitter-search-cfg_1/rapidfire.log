@@ -1,0 +1,351 @@
+2026-05-01 16:16:05 | Experiment | INFO | experiment.py:165 | [exp2-rag-pipeline-text-splitter-search-cfg_1:Experiment] An experiment with the same name already exists. Created a new experiment 'exp2-rag-pipeline-text-splitter-search-cfg_1' with Experiment ID: 15 at /home/k4he/rapidfireai/rapidfire_experiments/exp2-rag-pipeline-text-splitter-search-cfg_1
+2026-05-01 16:21:54 | ExperimentUtils | INFO | experiment_utils.py:180 | [exp2-rag-pipeline-text-splitter-search-cfg_1:ExperimentUtils] Reset experiment states - marked ongoing pipelines, contexts, and tasks as failed
+2026-05-01 16:21:54 | ExperimentUtils | INFO | experiment_utils.py:188 | [exp2-rag-pipeline-text-splitter-search-cfg_1:ExperimentUtils] Experiment marked as cancelled. Ongoing pipelines, contexts, and tasks have been marked as failed.
+2026-05-01 16:21:54 | ExperimentUtils | INFO | experiment_utils.py:154 | [exp2-rag-pipeline-text-splitter-search-cfg_1:ExperimentUtils] Experiment exp2-rag-pipeline-text-splitter-search-cfg_1 ended
+2026-05-01 16:21:54 | Experiment | INFO | experiment.py:165 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] The previously running experiment exp2-rag-pipeline-text-splitter-search-cfg_1 was forcibly ended. Created a new experiment 'exp2-rag-pipeline-text-splitter-search-cfg_2' with Experiment ID: 16 at /home/k4he/rapidfireai/rapidfire_experiments/exp2-rag-pipeline-text-splitter-search-cfg_2
+2026-05-01 16:22:11 | Experiment | INFO | metric_rfmetric_manager.py:55 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Initialized MLflowMetricLogger: rf_mlflow
+2026-05-01 16:22:11 | Experiment | INFO | metric_rfmetric_manager.py:119 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Creating MLflow experiment: exp2-rag-pipeline-text-splitter-search-cfg_2
+2026-05-01 16:22:11 | Experiment | INFO | experiment.py:210 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Initialized MetricLogger experiment: 7
+2026-05-01 16:22:11 | Experiment | INFO | experiment.py:226 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Using existing dispatcher/api server at 127.0.0.1:8851.
+2026-05-01 16:22:14 | Experiment | WARNING | experiment.py:381 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] No GPUs available. Be sure to use external APIs for inference.
+2026-05-01 16:22:14 | Experiment | INFO | experiment.py:383 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Running multi-config experiment with 4 shard(s), (0.0 GPUs per actor, 8.0 CPUs per actor, 1 actors)
+2026-05-01 16:22:14 | Experiment | INFO | experiment.py:392 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Reset states of existing pipelines/contexts/tasks (marked as failed)
+2026-05-01 16:22:15 | Controller | INFO | controller.py:895 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Dataset sharded into 4 shard(s). Shard sizes: [12, 11, 11, 11]
+2026-05-01 16:22:15 | Controller | INFO | controller.py:900 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Received 24 pipeline configuration(s)
+2026-05-01 16:22:15 | Controller | INFO | controller.py:309 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Found 4 unique RAG context(s)
+2026-05-01 16:22:15 | Controller | INFO | controller.py:320 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Will build new context 2a4b3aaf...
+2026-05-01 16:22:15 | Controller | INFO | controller.py:320 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Will build new context 951b6b1f...
+2026-05-01 16:22:15 | Controller | INFO | controller.py:320 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Will build new context 8a358942...
+2026-05-01 16:22:15 | Controller | INFO | controller.py:320 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Will build new context 4aad1934...
+2026-05-01 16:22:15 | Controller | INFO | controller.py:346 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Building 4 context(s) in parallel...
+2026-05-01 16:22:15 | Controller | INFO | controller.py:373 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Creating 4 DocProcessingActor(s) for parallel processing
+2026-05-01 16:22:16 | matplotlib.font_manager | INFO | font_manager.py:1639 | generated new fontManager
+2026-05-01 16:22:17 | Controller | INFO | controller.py:461 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Submitted 4 build task(s) in parallel
+2026-05-01 16:22:55 | Controller | INFO | controller.py:482 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Built context 1 (2a4b3aaf...) successfully in 40.07s
+2026-05-01 16:22:55 | Controller | INFO | controller.py:482 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Built context 2 (951b6b1f...) successfully in 40.66s
+2026-05-01 16:22:55 | Controller | INFO | controller.py:482 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Built context 3 (8a358942...) successfully in 40.66s
+2026-05-01 16:22:55 | Controller | INFO | controller.py:482 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Built context 4 (4aad1934...) successfully in 40.67s
+2026-05-01 16:22:55 | Controller | INFO | controller.py:523 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Completed parallel context building for 4 context(s)
+2026-05-01 16:22:55 | Controller | INFO | controller.py:920 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Created 1 query processing actors (generic pool)
+2026-05-01 16:22:55 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 3b1c4a01dcae464194b3cc5a44d4c5f9, 1
+2026-05-01 16:22:55 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 77a02404e6da407b8f3562d5b16232b0, 2
+2026-05-01 16:22:55 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: ec60b568c26b4131a5aeaf9377e1b373, 3
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: d3bc599c1bde40458aa6db166eb3aa83, 4
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: dfc9fd74bcb449acb43d38ac45790e48, 5
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 034ea2bfa28740dca2e7c304dec8ec1f, 6
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: a98552fbbf574c63ba4e9f03be25d961, 7
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 13a25f423d464a45a5a9fc1b9c482ab2, 8
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 0470bdbfd9454f04af54343a56e72ba7, 9
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 76a30b5df2b646a28ab9498b8b641b23, 10
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: dee40e7da83a444baa81775ee3742b49, 11
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 8efed3c562a0446cabd0cc6c1bef8bcc, 12
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 19ce073dbe0545908017589ab20b6888, 13
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 4a210da83e84467d885ad022f00c7da6, 14
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 63dae2b6d7ce43d4b57a8bff6bd466de, 15
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 82ded91a62bd441cb3f1ea3f2cde2878, 16
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 01f9f5c4327341c9a529317ef5f85afb, 17
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 3e0371ee51884092ac9682ff0093b693, 18
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 58ff63facf664c46974dde8fad9fc094, 19
+2026-05-01 16:22:56 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 907570e0b5e14d0480cff5097b542ec9, 20
+2026-05-01 16:22:57 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 962c46e31eb444f4bd40e19381cb690b, 21
+2026-05-01 16:22:57 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 8b0cb0c4a0ad4a37b1e0f332482ec0de, 22
+2026-05-01 16:22:57 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 0aa5203fbf7b45d3a113ec4f35cf74d4, 23
+2026-05-01 16:22:57 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Created MLflow run: 97b6261f526d4c5ea7ffd1b80bb45cc0, 24
+2026-05-01 16:22:57 | Controller | INFO | controller.py:931 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Initialized scheduler with 24 pipelines, 1 actors, 4 shards
+2026-05-01 16:22:57 | Controller | INFO | controller.py:1118 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Created experiment-wide rate limiter actor for 24 OpenAI pipeline(s) with per-model limits (api-mistral-small-3.2-2506: 120 RPM, 1000000 TPM)
+2026-05-01 16:22:57 | Controller | INFO | controller.py:1124 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Starting multi-pipeline inference scheduling...
+2026-05-01 16:22:57 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:23:46 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 1 completed shard 0 (1 batches, 24.68s)
+2026-05-01 16:23:46 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:24:14 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 2 completed shard 0 (1 batches, 24.66s)
+2026-05-01 16:24:14 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:24:45 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 3 completed shard 0 (1 batches, 27.09s)
+2026-05-01 16:24:45 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:25:11 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 4 completed shard 0 (1 batches, 22.60s)
+2026-05-01 16:25:11 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:25:37 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 5 completed shard 0 (1 batches, 22.61s)
+2026-05-01 16:25:37 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:26:02 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 6 completed shard 0 (1 batches, 21.81s)
+2026-05-01 16:26:02 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:26:34 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 7 completed shard 0 (1 batches, 28.09s)
+2026-05-01 16:26:34 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:27:03 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 8 completed shard 0 (1 batches, 25.72s)
+2026-05-01 16:27:03 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:27:33 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 9 completed shard 0 (1 batches, 25.65s)
+2026-05-01 16:27:33 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:27:58 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 10 completed shard 0 (1 batches, 21.60s)
+2026-05-01 16:27:58 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:28:24 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 11 completed shard 0 (1 batches, 22.58s)
+2026-05-01 16:28:24 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:28:52 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 12 completed shard 0 (1 batches, 24.12s)
+2026-05-01 16:28:52 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 13 (Pipeline 13) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:29:22 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 13 completed shard 0 (1 batches, 27.10s)
+2026-05-01 16:29:22 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 14 (Pipeline 14) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:29:53 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 14 completed shard 0 (1 batches, 27.10s)
+2026-05-01 16:29:53 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 15 (Pipeline 15) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:30:26 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 15 completed shard 0 (1 batches, 29.68s)
+2026-05-01 16:30:26 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 16 (Pipeline 16) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:30:54 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 16 completed shard 0 (1 batches, 24.14s)
+2026-05-01 16:30:54 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 17 (Pipeline 17) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:31:22 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 17 completed shard 0 (1 batches, 24.09s)
+2026-05-01 16:31:22 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 18 (Pipeline 18) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:31:49 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 18 completed shard 0 (1 batches, 24.09s)
+2026-05-01 16:31:49 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 19 (Pipeline 19) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:32:17 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 19 completed shard 0 (1 batches, 24.12s)
+2026-05-01 16:32:17 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 20 (Pipeline 20) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:32:47 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 20 completed shard 0 (1 batches, 26.62s)
+2026-05-01 16:32:47 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 21 (Pipeline 21) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:33:18 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 21 completed shard 0 (1 batches, 27.65s)
+2026-05-01 16:33:18 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 22 (Pipeline 22) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:33:47 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 22 completed shard 0 (1 batches, 24.27s)
+2026-05-01 16:33:47 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 23 (Pipeline 23) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:34:15 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 23 completed shard 0 (1 batches, 24.73s)
+2026-05-01 16:34:15 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 24 (Pipeline 24) on actor 0 for shard 0 (1 batches)
+2026-05-01 16:34:55 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 24 completed shard 0 (1 batches, 37.13s)
+2026-05-01 16:34:55 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:35:20 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 1 completed shard 1 (1 batches, 21.07s)
+2026-05-01 16:35:20 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:35:48 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 2 completed shard 1 (1 batches, 24.15s)
+2026-05-01 16:35:48 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:36:17 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 3 completed shard 1 (1 batches, 25.11s)
+2026-05-01 16:36:17 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:36:41 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 4 completed shard 1 (1 batches, 20.58s)
+2026-05-01 16:36:41 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:37:10 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 5 completed shard 1 (1 batches, 26.15s)
+2026-05-01 16:37:10 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:37:35 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 6 completed shard 1 (1 batches, 21.14s)
+2026-05-01 16:37:35 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:38:00 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 7 completed shard 1 (1 batches, 21.15s)
+2026-05-01 16:38:00 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:38:28 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 8 completed shard 1 (1 batches, 23.64s)
+2026-05-01 16:38:28 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:38:59 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 9 completed shard 1 (1 batches, 28.16s)
+2026-05-01 16:38:59 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:39:24 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 10 completed shard 1 (1 batches, 21.10s)
+2026-05-01 16:39:24 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:39:53 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 11 completed shard 1 (1 batches, 25.16s)
+2026-05-01 16:39:53 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:40:17 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 12 completed shard 1 (1 batches, 20.65s)
+2026-05-01 16:40:17 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 13 (Pipeline 13) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:40:44 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 13 completed shard 1 (1 batches, 23.14s)
+2026-05-01 16:40:44 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 14 (Pipeline 14) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:41:11 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 14 completed shard 1 (1 batches, 23.65s)
+2026-05-01 16:41:11 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 15 (Pipeline 15) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:41:45 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 15 completed shard 1 (1 batches, 29.64s)
+2026-05-01 16:41:45 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 16 (Pipeline 16) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:42:11 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 16 completed shard 1 (1 batches, 22.57s)
+2026-05-01 16:42:11 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 17 (Pipeline 17) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:42:37 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 17 completed shard 1 (1 batches, 22.65s)
+2026-05-01 16:42:37 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 18 (Pipeline 18) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:43:03 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 18 completed shard 1 (1 batches, 21.59s)
+2026-05-01 16:43:03 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 19 (Pipeline 19) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:43:34 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 19 completed shard 1 (1 batches, 27.59s)
+2026-05-01 16:43:34 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 20 (Pipeline 20) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:44:05 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 20 completed shard 1 (1 batches, 27.61s)
+2026-05-01 16:44:05 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 21 (Pipeline 21) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:44:34 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 21 completed shard 1 (1 batches, 25.64s)
+2026-05-01 16:44:34 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 22 (Pipeline 22) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:45:02 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 22 completed shard 1 (1 batches, 23.59s)
+2026-05-01 16:45:02 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 23 (Pipeline 23) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:45:27 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 23 completed shard 1 (1 batches, 22.11s)
+2026-05-01 16:45:27 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 24 (Pipeline 24) on actor 0 for shard 1 (1 batches)
+2026-05-01 16:45:52 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 24 completed shard 1 (1 batches, 21.08s)
+2026-05-01 16:45:52 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:46:17 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 1 completed shard 2 (1 batches, 21.14s)
+2026-05-01 16:46:17 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:46:46 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 2 completed shard 2 (1 batches, 24.60s)
+2026-05-01 16:46:46 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:47:18 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 3 completed shard 2 (1 batches, 29.15s)
+2026-05-01 16:47:18 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:47:41 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 4 completed shard 2 (1 batches, 19.07s)
+2026-05-01 16:47:41 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:48:05 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 5 completed shard 2 (1 batches, 20.12s)
+2026-05-01 16:48:05 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:48:33 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 6 completed shard 2 (1 batches, 24.65s)
+2026-05-01 16:48:33 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:48:57 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 7 completed shard 2 (1 batches, 20.59s)
+2026-05-01 16:48:57 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:49:26 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 8 completed shard 2 (1 batches, 25.08s)
+2026-05-01 16:49:26 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:49:53 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 9 completed shard 2 (1 batches, 23.63s)
+2026-05-01 16:49:53 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:50:17 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 10 completed shard 2 (1 batches, 20.16s)
+2026-05-01 16:50:17 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:50:42 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 11 completed shard 2 (1 batches, 21.12s)
+2026-05-01 16:50:42 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:51:07 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 12 completed shard 2 (1 batches, 20.65s)
+2026-05-01 16:51:07 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 13 (Pipeline 13) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:51:32 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 13 completed shard 2 (1 batches, 22.14s)
+2026-05-01 16:51:32 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 14 (Pipeline 14) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:52:02 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 14 completed shard 2 (1 batches, 25.66s)
+2026-05-01 16:52:02 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 15 (Pipeline 15) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:52:36 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 15 completed shard 2 (1 batches, 31.12s)
+2026-05-01 16:52:36 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 16 (Pipeline 16) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:53:02 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 16 completed shard 2 (1 batches, 21.62s)
+2026-05-01 16:53:02 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 17 (Pipeline 17) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:53:28 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 17 completed shard 2 (1 batches, 22.13s)
+2026-05-01 16:53:28 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 18 (Pipeline 18) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:53:53 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 18 completed shard 2 (1 batches, 21.57s)
+2026-05-01 16:53:53 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 19 (Pipeline 19) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:54:19 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 19 completed shard 2 (1 batches, 23.11s)
+2026-05-01 16:54:20 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 20 (Pipeline 20) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:54:47 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 20 completed shard 2 (1 batches, 23.57s)
+2026-05-01 16:54:47 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 21 (Pipeline 21) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:55:16 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 21 completed shard 2 (1 batches, 25.64s)
+2026-05-01 16:55:16 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 22 (Pipeline 22) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:55:40 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 22 completed shard 2 (1 batches, 20.59s)
+2026-05-01 16:55:40 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 23 (Pipeline 23) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:56:04 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 23 completed shard 2 (1 batches, 20.64s)
+2026-05-01 16:56:04 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 24 (Pipeline 24) on actor 0 for shard 2 (1 batches)
+2026-05-01 16:56:29 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 24 completed shard 2 (1 batches, 21.58s)
+2026-05-01 16:56:29 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 3 (1 batches)
+2026-05-01 16:56:56 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 1 completed all 4 shards
+2026-05-01 16:56:56 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 1 completed shard 3 (1 batches, 23.16s)
+2026-05-01 16:56:56 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 3 (1 batches)
+2026-05-01 16:57:22 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 2 completed all 4 shards
+2026-05-01 16:57:23 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 2 completed shard 3 (1 batches, 23.15s)
+2026-05-01 16:57:23 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 3 (1 batches)
+2026-05-01 16:57:51 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 3 completed all 4 shards
+2026-05-01 16:57:51 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 3 completed shard 3 (1 batches, 25.07s)
+2026-05-01 16:57:51 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 3 (1 batches)
+2026-05-01 16:58:26 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 4 completed all 4 shards
+2026-05-01 16:58:26 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 4 completed shard 3 (1 batches, 31.65s)
+2026-05-01 16:58:26 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 3 (1 batches)
+2026-05-01 16:58:51 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 5 completed all 4 shards
+2026-05-01 16:58:52 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 5 completed shard 3 (1 batches, 21.63s)
+2026-05-01 16:58:52 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 3 (1 batches)
+2026-05-01 16:59:16 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 6 completed all 4 shards
+2026-05-01 16:59:16 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 6 completed shard 3 (1 batches, 21.06s)
+2026-05-01 16:59:16 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 3 (1 batches)
+2026-05-01 16:59:42 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 7 completed all 4 shards
+2026-05-01 16:59:43 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 7 completed shard 3 (1 batches, 22.60s)
+2026-05-01 16:59:43 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:00:08 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 8 completed all 4 shards
+2026-05-01 17:00:08 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 8 completed shard 3 (1 batches, 22.11s)
+2026-05-01 17:00:08 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:00:36 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 9 completed all 4 shards
+2026-05-01 17:00:36 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 9 completed shard 3 (1 batches, 24.08s)
+2026-05-01 17:00:36 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:01:05 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 10 completed all 4 shards
+2026-05-01 17:01:06 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 10 completed shard 3 (1 batches, 25.60s)
+2026-05-01 17:01:06 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:01:30 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 11 completed all 4 shards
+2026-05-01 17:01:30 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 11 completed shard 3 (1 batches, 21.16s)
+2026-05-01 17:01:30 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:01:54 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 12 completed all 4 shards
+2026-05-01 17:01:55 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 12 completed shard 3 (1 batches, 20.60s)
+2026-05-01 17:01:55 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 13 (Pipeline 13) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:02:20 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 13 completed all 4 shards
+2026-05-01 17:02:21 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 13 completed shard 3 (1 batches, 22.11s)
+2026-05-01 17:02:21 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 14 (Pipeline 14) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:02:47 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 14 completed all 4 shards
+2026-05-01 17:02:47 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 14 completed shard 3 (1 batches, 23.07s)
+2026-05-01 17:02:47 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 15 (Pipeline 15) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:03:17 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 15 completed all 4 shards
+2026-05-01 17:03:17 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 15 completed shard 3 (1 batches, 26.11s)
+2026-05-01 17:03:17 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 16 (Pipeline 16) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:03:42 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 16 completed all 4 shards
+2026-05-01 17:03:43 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 16 completed shard 3 (1 batches, 21.62s)
+2026-05-01 17:03:43 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 17 (Pipeline 17) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:04:08 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 17 completed all 4 shards
+2026-05-01 17:04:08 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 17 completed shard 3 (1 batches, 21.59s)
+2026-05-01 17:04:08 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 18 (Pipeline 18) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:04:33 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 18 completed all 4 shards
+2026-05-01 17:04:33 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 18 completed shard 3 (1 batches, 21.64s)
+2026-05-01 17:04:33 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 19 (Pipeline 19) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:04:58 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 19 completed all 4 shards
+2026-05-01 17:04:59 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 19 completed shard 3 (1 batches, 21.59s)
+2026-05-01 17:04:59 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 20 (Pipeline 20) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:05:27 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 20 completed all 4 shards
+2026-05-01 17:05:27 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 20 completed shard 3 (1 batches, 24.60s)
+2026-05-01 17:05:27 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 21 (Pipeline 21) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:05:57 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 21 completed all 4 shards
+2026-05-01 17:05:57 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 21 completed shard 3 (1 batches, 26.14s)
+2026-05-01 17:05:57 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 22 (Pipeline 22) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:06:24 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 22 completed all 4 shards
+2026-05-01 17:06:24 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 22 completed shard 3 (1 batches, 23.61s)
+2026-05-01 17:06:24 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 23 (Pipeline 23) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:06:49 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 23 completed all 4 shards
+2026-05-01 17:06:49 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 23 completed shard 3 (1 batches, 21.14s)
+2026-05-01 17:06:49 | Controller | INFO | controller.py:1422 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Scheduling pipeline 24 (Pipeline 24) on actor 0 for shard 3 (1 batches)
+2026-05-01 17:07:14 | Controller | INFO | controller.py:1192 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 24 completed all 4 shards
+2026-05-01 17:07:14 | Controller | INFO | controller.py:1299 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 24 completed shard 3 (1 batches, 21.08s)
+2026-05-01 17:07:14 | Controller | INFO | controller.py:1386 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] All pipelines completed all shards!
+2026-05-01 17:07:14 | Controller | INFO | controller.py:695 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Computing final metrics for all pipelines...
+2026-05-01 17:07:14 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 3b1c4a01dcae464194b3cc5a44d4c5f9, 1 in rf_mlflow
+2026-05-01 17:07:14 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 3b1c4a01dcae464194b3cc5a44d4c5f9 is not the active run, no local context to clear
+2026-05-01 17:07:14 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 1 (Pipeline 1) completed successfully
+2026-05-01 17:07:15 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 77a02404e6da407b8f3562d5b16232b0, 2 in rf_mlflow
+2026-05-01 17:07:15 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 77a02404e6da407b8f3562d5b16232b0 is not the active run, no local context to clear
+2026-05-01 17:07:15 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 2 (Pipeline 2) completed successfully
+2026-05-01 17:07:15 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: ec60b568c26b4131a5aeaf9377e1b373, 3 in rf_mlflow
+2026-05-01 17:07:15 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run ec60b568c26b4131a5aeaf9377e1b373 is not the active run, no local context to clear
+2026-05-01 17:07:15 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 3 (Pipeline 3) completed successfully
+2026-05-01 17:07:15 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: d3bc599c1bde40458aa6db166eb3aa83, 4 in rf_mlflow
+2026-05-01 17:07:15 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run d3bc599c1bde40458aa6db166eb3aa83 is not the active run, no local context to clear
+2026-05-01 17:07:15 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 4 (Pipeline 4) completed successfully
+2026-05-01 17:07:16 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: dfc9fd74bcb449acb43d38ac45790e48, 5 in rf_mlflow
+2026-05-01 17:07:16 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run dfc9fd74bcb449acb43d38ac45790e48 is not the active run, no local context to clear
+2026-05-01 17:07:16 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 5 (Pipeline 5) completed successfully
+2026-05-01 17:07:16 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 034ea2bfa28740dca2e7c304dec8ec1f, 6 in rf_mlflow
+2026-05-01 17:07:16 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 034ea2bfa28740dca2e7c304dec8ec1f is not the active run, no local context to clear
+2026-05-01 17:07:16 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 6 (Pipeline 6) completed successfully
+2026-05-01 17:07:16 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: a98552fbbf574c63ba4e9f03be25d961, 7 in rf_mlflow
+2026-05-01 17:07:17 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run a98552fbbf574c63ba4e9f03be25d961 is not the active run, no local context to clear
+2026-05-01 17:07:17 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 7 (Pipeline 7) completed successfully
+2026-05-01 17:07:17 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 13a25f423d464a45a5a9fc1b9c482ab2, 8 in rf_mlflow
+2026-05-01 17:07:17 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 13a25f423d464a45a5a9fc1b9c482ab2 is not the active run, no local context to clear
+2026-05-01 17:07:17 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 8 (Pipeline 8) completed successfully
+2026-05-01 17:07:17 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 0470bdbfd9454f04af54343a56e72ba7, 9 in rf_mlflow
+2026-05-01 17:07:17 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 0470bdbfd9454f04af54343a56e72ba7 is not the active run, no local context to clear
+2026-05-01 17:07:17 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 9 (Pipeline 9) completed successfully
+2026-05-01 17:07:18 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 76a30b5df2b646a28ab9498b8b641b23, 10 in rf_mlflow
+2026-05-01 17:07:18 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 76a30b5df2b646a28ab9498b8b641b23 is not the active run, no local context to clear
+2026-05-01 17:07:18 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 10 (Pipeline 10) completed successfully
+2026-05-01 17:07:18 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: dee40e7da83a444baa81775ee3742b49, 11 in rf_mlflow
+2026-05-01 17:07:18 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run dee40e7da83a444baa81775ee3742b49 is not the active run, no local context to clear
+2026-05-01 17:07:18 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 11 (Pipeline 11) completed successfully
+2026-05-01 17:07:18 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 8efed3c562a0446cabd0cc6c1bef8bcc, 12 in rf_mlflow
+2026-05-01 17:07:18 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 8efed3c562a0446cabd0cc6c1bef8bcc is not the active run, no local context to clear
+2026-05-01 17:07:18 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 12 (Pipeline 12) completed successfully
+2026-05-01 17:07:19 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 19ce073dbe0545908017589ab20b6888, 13 in rf_mlflow
+2026-05-01 17:07:19 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 19ce073dbe0545908017589ab20b6888 is not the active run, no local context to clear
+2026-05-01 17:07:19 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 13 (Pipeline 13) completed successfully
+2026-05-01 17:07:19 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 4a210da83e84467d885ad022f00c7da6, 14 in rf_mlflow
+2026-05-01 17:07:19 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 4a210da83e84467d885ad022f00c7da6 is not the active run, no local context to clear
+2026-05-01 17:07:19 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 14 (Pipeline 14) completed successfully
+2026-05-01 17:07:19 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 63dae2b6d7ce43d4b57a8bff6bd466de, 15 in rf_mlflow
+2026-05-01 17:07:19 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 63dae2b6d7ce43d4b57a8bff6bd466de is not the active run, no local context to clear
+2026-05-01 17:07:19 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 15 (Pipeline 15) completed successfully
+2026-05-01 17:07:20 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 82ded91a62bd441cb3f1ea3f2cde2878, 16 in rf_mlflow
+2026-05-01 17:07:20 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 82ded91a62bd441cb3f1ea3f2cde2878 is not the active run, no local context to clear
+2026-05-01 17:07:20 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 16 (Pipeline 16) completed successfully
+2026-05-01 17:07:20 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 01f9f5c4327341c9a529317ef5f85afb, 17 in rf_mlflow
+2026-05-01 17:07:20 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 01f9f5c4327341c9a529317ef5f85afb is not the active run, no local context to clear
+2026-05-01 17:07:20 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 17 (Pipeline 17) completed successfully
+2026-05-01 17:07:20 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 3e0371ee51884092ac9682ff0093b693, 18 in rf_mlflow
+2026-05-01 17:07:21 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 3e0371ee51884092ac9682ff0093b693 is not the active run, no local context to clear
+2026-05-01 17:07:21 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 18 (Pipeline 18) completed successfully
+2026-05-01 17:07:21 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 58ff63facf664c46974dde8fad9fc094, 19 in rf_mlflow
+2026-05-01 17:07:21 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 58ff63facf664c46974dde8fad9fc094 is not the active run, no local context to clear
+2026-05-01 17:07:21 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 19 (Pipeline 19) completed successfully
+2026-05-01 17:07:21 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 907570e0b5e14d0480cff5097b542ec9, 20 in rf_mlflow
+2026-05-01 17:07:21 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 907570e0b5e14d0480cff5097b542ec9 is not the active run, no local context to clear
+2026-05-01 17:07:21 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 20 (Pipeline 20) completed successfully
+2026-05-01 17:07:22 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 962c46e31eb444f4bd40e19381cb690b, 21 in rf_mlflow
+2026-05-01 17:07:22 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 962c46e31eb444f4bd40e19381cb690b is not the active run, no local context to clear
+2026-05-01 17:07:22 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 21 (Pipeline 21) completed successfully
+2026-05-01 17:07:22 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 8b0cb0c4a0ad4a37b1e0f332482ec0de, 22 in rf_mlflow
+2026-05-01 17:07:22 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 8b0cb0c4a0ad4a37b1e0f332482ec0de is not the active run, no local context to clear
+2026-05-01 17:07:22 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 22 (Pipeline 22) completed successfully
+2026-05-01 17:07:22 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 0aa5203fbf7b45d3a113ec4f35cf74d4, 23 in rf_mlflow
+2026-05-01 17:07:22 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 0aa5203fbf7b45d3a113ec4f35cf74d4 is not the active run, no local context to clear
+2026-05-01 17:07:22 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 23 (Pipeline 23) completed successfully
+2026-05-01 17:07:23 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Ending run: 97b6261f526d4c5ea7ffd1b80bb45cc0, 24 in rf_mlflow
+2026-05-01 17:07:23 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Run 97b6261f526d4c5ea7ffd1b80bb45cc0 is not the active run, no local context to clear
+2026-05-01 17:07:23 | Controller | INFO | controller.py:853 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Controller] Pipeline 24 (Pipeline 24) completed successfully
+2026-05-01 17:07:23 | ExperimentUtils | INFO | experiment_utils.py:180 | [exp2-rag-pipeline-text-splitter-search-cfg_2:ExperimentUtils] Reset experiment states - marked ongoing pipelines, contexts, and tasks as failed
+2026-05-01 17:07:23 | ExperimentUtils | INFO | experiment_utils.py:188 | [exp2-rag-pipeline-text-splitter-search-cfg_2:ExperimentUtils] Experiment marked as cancelled. Ongoing pipelines, contexts, and tasks have been marked as failed.
+2026-05-01 17:07:23 | ExperimentUtils | INFO | experiment_utils.py:154 | [exp2-rag-pipeline-text-splitter-search-cfg_2:ExperimentUtils] Experiment exp2-rag-pipeline-text-splitter-search-cfg_2 ended
+2026-05-01 17:07:25 | Experiment | INFO | experiment.py:574 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] All actors shut down
+2026-05-01 17:07:25 | Experiment | INFO | experiment.py:575 | [exp2-rag-pipeline-text-splitter-search-cfg_2:Experiment] Dispatcher will automatically shut down (daemon thread)
