@@ -263,8 +263,8 @@ def load_and_split_documents() -> List[Document]:
     # Use the regular recursive character splitter so this script does not depend on
     # any model tokenizer. The 2,000-token budget is enforced separately with
     # whitespace-based counting, matching the instructor clarification.
-    splitter = RecursiveCharacterTextSplitter(
-        chunk_size=CHUNK_SIZE, chunk_overlap=CHUNK_OVERLAP
+    splitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(
+        encoding_name="gpt2", chunk_size=CHUNK_SIZE, chunk_overlap=CHUNK_OVERLAP
     )
     return splitter.split_documents(raw_docs)
 
