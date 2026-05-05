@@ -1,0 +1,901 @@
+2026-05-04 21:54:54 | Experiment | INFO | experiment.py:165 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Experiment exp3-rag-pipeline-embds-search-reranker created with Experiment ID: 17 at /home/k4he/rapidfireai/rapidfire_experiments/exp3-rag-pipeline-embds-search-reranker
+2026-05-04 21:55:11 | Experiment | INFO | metric_rfmetric_manager.py:55 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Initialized MLflowMetricLogger: rf_mlflow
+2026-05-04 21:55:11 | Experiment | INFO | metric_rfmetric_manager.py:119 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Creating MLflow experiment: exp3-rag-pipeline-embds-search-reranker
+2026-05-04 21:55:11 | Experiment | INFO | experiment.py:210 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Initialized MetricLogger experiment: 8
+2026-05-04 21:55:11 | Experiment | INFO | experiment.py:226 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Using existing dispatcher/api server at 127.0.0.1:8851.
+2026-05-04 22:31:56 | ExperimentUtils | INFO | experiment_utils.py:180 | [exp3-rag-pipeline-embds-search-reranker:ExperimentUtils] Reset experiment states - marked ongoing pipelines, contexts, and tasks as failed
+2026-05-04 22:31:56 | ExperimentUtils | INFO | experiment_utils.py:188 | [exp3-rag-pipeline-embds-search-reranker:ExperimentUtils] Experiment marked as cancelled. Ongoing pipelines, contexts, and tasks have been marked as failed.
+2026-05-04 22:31:56 | Experiment | INFO | experiment.py:165 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Experiment exp3-rag-pipeline-embds-search-reranker is currently running. Returning the same experiment object.
+2026-05-04 22:31:56 | Experiment | INFO | experiment.py:165 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Any running tasks have been cancelled.
+2026-05-04 22:31:56 | Experiment | INFO | metric_rfmetric_manager.py:55 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Initialized MLflowMetricLogger: rf_mlflow
+2026-05-04 22:31:56 | Experiment | INFO | metric_rfmetric_manager.py:119 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Creating MLflow experiment: exp3-rag-pipeline-embds-search-reranker
+2026-05-04 22:31:57 | Experiment | WARNING | experiment.py:212 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Failed to initialize MetricLogger: RESOURCE_ALREADY_EXISTS: Experiment(name=exp3-rag-pipeline-embds-search-reranker) already exists. Error: (sqlite3.IntegrityError) UNIQUE constraint failed: experiments.workspace, experiments.name
+[SQL: INSERT INTO experiments (name, workspace, artifact_location, lifecycle_stage, creation_time, last_update_time) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('exp3-rag-pipeline-embds-search-reranker', 'default', '', 'active', 1777959117476, 1777959117476)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj). MetricLogger logging will be disabled.
+2026-05-04 22:31:57 | Experiment | INFO | experiment.py:226 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Using existing dispatcher/api server at 127.0.0.1:8851.
+2026-05-04 22:32:00 | Experiment | WARNING | experiment.py:381 | [exp3-rag-pipeline-embds-search-reranker:Experiment] No GPUs available. Be sure to use external APIs for inference.
+2026-05-04 22:32:00 | Experiment | INFO | experiment.py:383 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Running multi-config experiment with 4 shard(s), (0.0 GPUs per actor, 8.0 CPUs per actor, 1 actors)
+2026-05-04 22:32:00 | Experiment | INFO | experiment.py:392 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Reset states of existing pipelines/contexts/tasks (marked as failed)
+2026-05-04 22:32:01 | Controller | INFO | controller.py:895 | [exp3-rag-pipeline-embds-search-reranker:Controller] Dataset sharded into 4 shard(s). Shard sizes: [12, 11, 11, 11]
+2026-05-04 22:32:01 | Controller | INFO | controller.py:900 | [exp3-rag-pipeline-embds-search-reranker:Controller] Received 12 pipeline configuration(s)
+2026-05-04 22:32:01 | Controller | INFO | controller.py:309 | [exp3-rag-pipeline-embds-search-reranker:Controller] Found 2 unique RAG context(s)
+2026-05-04 22:32:01 | Controller | INFO | controller.py:320 | [exp3-rag-pipeline-embds-search-reranker:Controller] Will build new context 7954550f...
+2026-05-04 22:32:01 | Controller | INFO | controller.py:320 | [exp3-rag-pipeline-embds-search-reranker:Controller] Will build new context 949636f9...
+2026-05-04 22:32:01 | Controller | INFO | controller.py:346 | [exp3-rag-pipeline-embds-search-reranker:Controller] Building 2 context(s) in parallel...
+2026-05-04 22:32:01 | Controller | INFO | controller.py:373 | [exp3-rag-pipeline-embds-search-reranker:Controller] Creating 2 DocProcessingActor(s) for parallel processing
+2026-05-04 22:32:03 | matplotlib.font_manager | INFO | font_manager.py:1639 | generated new fontManager
+2026-05-04 22:32:04 | Controller | INFO | controller.py:461 | [exp3-rag-pipeline-embds-search-reranker:Controller] Submitted 2 build task(s) in parallel
+2026-05-04 22:32:24 | DocProcessingActor | INFO | doc_actor.py:59 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] DocProcessingActor initialized
+2026-05-04 22:32:25 | DocProcessingActor | INFO | doc_actor.py:59 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] DocProcessingActor initialized
+2026-05-04 22:32:25 | DocProcessingActor | INFO | doc_actor.py:96 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-04 22:32:25 | DocProcessingActor | INFO | doc_actor.py:107 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] Building document index...
+2026-05-04 22:32:26 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:32:26 | DocProcessingActor | INFO | doc_actor.py:96 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-04 22:32:26 | DocProcessingActor | INFO | doc_actor.py:107 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] Building document index...
+2026-05-04 22:32:26 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:32:30 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:32:30 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:32:40 | DocProcessingActor | INFO | doc_actor.py:109 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] Document index built successfully
+2026-05-04 22:32:40 | DocProcessingActor | INFO | doc_actor.py:134 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] Serializing FAISS index for cross-actor sharing...
+2026-05-04 22:32:40 | DocProcessingActor | INFO | doc_actor.py:144 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] FAISS index serialized: 262428 bytes
+2026-05-04 22:32:40 | DocProcessingActor | INFO | doc_actor.py:189 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] DocProcessingActor: Context components ready for sharing
+2026-05-04 22:32:40 | Controller | INFO | controller.py:482 | [exp3-rag-pipeline-embds-search-reranker:Controller] Built context 1 (7954550f...) successfully in 39.08s
+2026-05-04 22:34:18 | DocProcessingActor | INFO | doc_actor.py:109 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] Document index built successfully
+2026-05-04 22:34:18 | DocProcessingActor | INFO | doc_actor.py:134 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] Serializing FAISS index for cross-actor sharing...
+2026-05-04 22:34:18 | DocProcessingActor | INFO | doc_actor.py:144 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] FAISS index serialized: 502044 bytes
+2026-05-04 22:34:18 | DocProcessingActor | INFO | doc_actor.py:189 | [exp3-rag-pipeline-embds-search-reranker:DocProcessingActor] DocProcessingActor: Context components ready for sharing
+2026-05-04 22:34:18 | Controller | INFO | controller.py:482 | [exp3-rag-pipeline-embds-search-reranker:Controller] Built context 2 (949636f9...) successfully in 137.07s
+2026-05-04 22:34:18 | Controller | INFO | controller.py:523 | [exp3-rag-pipeline-embds-search-reranker:Controller] Completed parallel context building for 2 context(s)
+2026-05-04 22:34:18 | Controller | INFO | controller.py:920 | [exp3-rag-pipeline-embds-search-reranker:Controller] Created 1 query processing actors (generic pool)
+2026-05-04 22:34:19 | Controller | INFO | controller.py:931 | [exp3-rag-pipeline-embds-search-reranker:Controller] Initialized scheduler with 12 pipelines, 1 actors, 4 shards
+2026-05-04 22:34:19 | Controller | INFO | controller.py:1118 | [exp3-rag-pipeline-embds-search-reranker:Controller] Created experiment-wide rate limiter actor for 12 OpenAI pipeline(s) with per-model limits (api-mistral-small-3.2-2506: 120 RPM, 1000000 TPM)
+2026-05-04 22:34:19 | Controller | INFO | controller.py:1124 | [exp3-rag-pipeline-embds-search-reranker:Controller] Starting multi-pipeline inference scheduling...
+2026-05-04 22:34:19 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:34:42 | QueryProcessingActor-0 | INFO | query_actor.py:165 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Initializing new inference engine (config hash: e330372c)
+2026-05-04 22:34:42 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:34:44 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:34:44 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:34:44 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:34:44 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:34:44 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:34:44 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:34:45 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:35:26 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 1 completed shard 0 (1 batches, 41.08s)
+2026-05-04 22:35:26 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:35:26 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:35:26 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:35:28 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:35:28 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:35:28 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:35:28 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:35:28 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:35:28 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:35:32 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:36:14 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 2 completed shard 0 (1 batches, 42.17s)
+2026-05-04 22:36:14 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:36:14 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:36:14 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:36:16 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:36:16 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:36:16 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:36:16 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:36:16 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:36:16 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:36:17 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:36:45 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 3 completed shard 0 (1 batches, 27.14s)
+2026-05-04 22:36:45 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:36:45 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:36:45 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:36:47 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:36:47 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:36:47 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:36:47 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:36:47 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:36:47 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:36:48 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:37:11 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 4 completed shard 0 (1 batches, 22.46s)
+2026-05-04 22:37:11 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:37:11 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:37:11 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:37:13 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:37:13 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:37:13 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:37:13 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:37:13 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:37:13 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:37:14 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:37:34 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 5 completed shard 0 (1 batches, 20.22s)
+2026-05-04 22:37:34 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:37:34 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:37:35 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:37:36 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:37:36 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:37:36 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:37:36 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:37:36 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:37:36 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:37:38 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:38:01 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 6 completed shard 0 (1 batches, 22.71s)
+2026-05-04 22:38:01 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:38:01 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:38:01 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:38:03 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:38:03 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:38:03 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:38:03 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:38:03 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:38:03 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:38:04 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:38:36 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 7 completed shard 0 (1 batches, 31.42s)
+2026-05-04 22:38:36 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:38:36 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:38:36 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:38:38 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:38:38 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:38:38 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:38:38 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:38:38 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:38:38 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:38:39 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:39:26 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 8 completed shard 0 (1 batches, 46.43s)
+2026-05-04 22:39:26 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:39:26 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:39:26 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:39:28 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:39:28 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:39:28 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:39:28 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:39:28 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:39:28 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:39:29 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:39:59 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 9 completed shard 0 (1 batches, 29.33s)
+2026-05-04 22:39:59 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:39:59 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:39:59 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:40:02 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:40:02 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:40:02 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:40:02 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:40:02 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:40:02 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:40:03 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:40:39 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 10 completed shard 0 (1 batches, 35.24s)
+2026-05-04 22:40:39 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:40:39 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:40:39 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:40:41 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:40:41 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:40:41 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:40:41 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:40:41 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:40:41 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:40:42 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:41:09 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 11 completed shard 0 (1 batches, 26.88s)
+2026-05-04 22:41:09 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 0 (1 batches)
+2026-05-04 22:41:09 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:41:09 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:41:11 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:41:11 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:41:11 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:41:11 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:41:11 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:41:11 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:41:12 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:41:41 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 12 completed shard 0 (1 batches, 28.86s)
+2026-05-04 22:41:41 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:41:41 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:41:42 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:41:43 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:41:43 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:41:43 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:41:43 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:41:43 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:41:43 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:41:45 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:42:17 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 1 completed shard 1 (1 batches, 31.72s)
+2026-05-04 22:42:17 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:42:17 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:42:17 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:42:19 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:42:19 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:42:19 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:42:19 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:42:19 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:42:19 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:42:20 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:42:57 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 2 completed shard 1 (1 batches, 36.50s)
+2026-05-04 22:42:57 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:42:57 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:42:57 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:42:59 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:42:59 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:42:59 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:42:59 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:42:59 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:42:59 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:43:00 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:43:20 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 3 completed shard 1 (1 batches, 19.77s)
+2026-05-04 22:43:20 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:43:20 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:43:20 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:43:22 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:43:22 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:43:22 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:43:22 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:43:22 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:43:22 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:43:23 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:43:47 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 4 completed shard 1 (1 batches, 23.93s)
+2026-05-04 22:43:47 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:43:47 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:43:47 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:43:49 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:43:49 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:43:49 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:43:49 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:43:49 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:43:49 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:43:51 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:44:13 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 5 completed shard 1 (1 batches, 21.83s)
+2026-05-04 22:44:13 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:44:13 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:44:13 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:44:14 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:44:14 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:44:14 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:44:14 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:44:14 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:44:15 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:44:16 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:44:34 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 6 completed shard 1 (1 batches, 17.87s)
+2026-05-04 22:44:34 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:44:34 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:44:35 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:44:36 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:44:36 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:44:38 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:45:10 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 7 completed shard 1 (1 batches, 31.84s)
+2026-05-04 22:45:10 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:45:10 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:45:10 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:45:12 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:45:12 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:45:12 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:45:12 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:45:12 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:45:12 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:45:13 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:45:50 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 8 completed shard 1 (1 batches, 36.04s)
+2026-05-04 22:45:50 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:45:50 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:45:50 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:45:51 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:45:51 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:45:51 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:45:51 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:45:51 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:45:52 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:45:53 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:46:25 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 9 completed shard 1 (1 batches, 31.72s)
+2026-05-04 22:46:25 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:46:25 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:46:25 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:46:27 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:46:27 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:46:27 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:46:27 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:46:27 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:46:27 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:46:28 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:47:03 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 10 completed shard 1 (1 batches, 35.26s)
+2026-05-04 22:47:03 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:47:03 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:47:04 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:47:06 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:47:06 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:47:06 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:47:06 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:47:06 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:47:06 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:47:07 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:48:53 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 11 completed shard 1 (1 batches, 105.63s)
+2026-05-04 22:48:54 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 1 (1 batches)
+2026-05-04 22:48:55 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:48:55 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:48:57 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:48:57 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:48:57 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:48:57 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:48:57 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:48:57 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:48:59 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:50:45 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 12 completed shard 1 (1 batches, 105.78s)
+2026-05-04 22:50:45 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:50:45 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:50:45 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:50:47 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:50:47 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:50:47 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:50:47 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:50:47 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:50:47 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:50:49 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:52:01 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 1 completed shard 2 (1 batches, 71.47s)
+2026-05-04 22:52:01 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:52:01 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:52:01 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:52:03 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:52:03 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:52:03 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:52:03 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:52:03 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:52:03 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:52:05 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:53:13 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 2 completed shard 2 (1 batches, 68.44s)
+2026-05-04 22:53:13 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:53:13 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:53:13 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:53:15 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:53:15 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:53:15 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:53:15 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:53:15 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:53:15 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:53:16 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:54:18 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 3 completed shard 2 (1 batches, 61.41s)
+2026-05-04 22:54:18 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:54:18 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:54:18 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:54:20 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:54:20 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:54:20 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:54:20 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:54:20 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:54:20 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:54:21 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:55:29 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 4 completed shard 2 (1 batches, 67.39s)
+2026-05-04 22:55:29 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:55:29 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:55:29 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:55:31 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:55:31 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:55:31 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:55:31 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:55:31 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:55:31 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:55:32 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:56:14 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 5 completed shard 2 (1 batches, 41.96s)
+2026-05-04 22:56:14 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:56:14 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:56:14 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 22:56:16 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:56:16 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:56:16 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:56:16 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:56:16 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:56:16 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:56:17 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:56:38 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 6 completed shard 2 (1 batches, 20.76s)
+2026-05-04 22:56:38 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:56:38 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:56:38 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:56:40 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:56:40 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:56:40 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:56:40 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:56:40 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:56:40 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:56:41 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:57:21 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 7 completed shard 2 (1 batches, 39.04s)
+2026-05-04 22:57:21 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:57:21 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:57:21 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:57:22 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:57:22 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:57:22 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:57:22 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:57:22 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 22:57:23 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:57:24 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:58:04 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 8 completed shard 2 (1 batches, 39.90s)
+2026-05-04 22:58:04 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:58:04 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:58:04 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:58:06 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:58:06 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:58:06 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:58:06 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:58:06 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:58:06 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 22:58:07 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 22:59:27 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 9 completed shard 2 (1 batches, 80.41s)
+2026-05-04 22:59:27 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 2 (1 batches)
+2026-05-04 22:59:27 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 22:59:28 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 22:59:29 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 22:59:29 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 22:59:29 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 22:59:29 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 22:59:29 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 22:59:30 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 22:59:31 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:00:27 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 10 completed shard 2 (1 batches, 55.98s)
+2026-05-04 23:00:27 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 2 (1 batches)
+2026-05-04 23:00:27 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:00:27 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 23:00:29 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:00:29 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:00:29 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:00:29 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:00:29 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:00:29 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 23:00:30 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:02:12 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 11 completed shard 2 (1 batches, 101.20s)
+2026-05-04 23:02:12 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 2 (1 batches)
+2026-05-04 23:02:12 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:02:12 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 23:02:14 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:02:14 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:02:14 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:02:14 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:02:14 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:02:14 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 23:02:15 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:02:37 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 12 completed shard 2 (1 batches, 21.95s)
+2026-05-04 23:02:37 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:02:37 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:02:37 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 23:02:39 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:02:39 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:02:39 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:02:39 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:02:39 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 23:02:39 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 23:02:40 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:03:24 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 1 completed all 4 shards
+2026-05-04 23:03:24 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 1 completed shard 3 (1 batches, 43.47s)
+2026-05-04 23:03:24 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:03:24 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:03:24 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 23:03:26 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:03:26 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:03:26 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:03:26 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:03:26 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 23:03:26 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 23:03:27 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:04:06 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 2 completed all 4 shards
+2026-05-04 23:04:06 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 2 completed shard 3 (1 batches, 38.30s)
+2026-05-04 23:04:06 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:04:06 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:04:06 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 23:04:08 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:04:08 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:04:08 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:04:08 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:04:08 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:04:08 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 23:04:09 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:04:26 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 3 completed all 4 shards
+2026-05-04 23:04:26 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 3 completed shard 3 (1 batches, 16.63s)
+2026-05-04 23:04:26 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:04:26 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:04:26 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 23:04:28 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:04:28 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:04:28 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:04:28 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:04:28 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:04:28 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 23:04:29 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:05:02 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 4 completed all 4 shards
+2026-05-04 23:05:02 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 4 completed shard 3 (1 batches, 33.32s)
+2026-05-04 23:05:02 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:05:02 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:05:03 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 23:05:05 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:05:05 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:05:05 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:05:05 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:05:05 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:05:05 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 23:05:06 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:05:36 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 5 completed all 4 shards
+2026-05-04 23:05:36 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 5 completed shard 3 (1 batches, 29.54s)
+2026-05-04 23:05:36 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:05:36 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:05:36 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-04 23:05:38 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:05:38 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:05:38 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:05:38 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:05:38 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:05:38 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 23:05:39 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:06:01 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 6 completed all 4 shards
+2026-05-04 23:06:01 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 6 completed shard 3 (1 batches, 22.19s)
+2026-05-04 23:06:01 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:06:01 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:06:02 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 23:06:03 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:06:03 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:06:03 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:06:03 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:06:03 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 23:06:03 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 23:06:05 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:06:53 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 7 completed all 4 shards
+2026-05-04 23:06:53 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 7 completed shard 3 (1 batches, 48.70s)
+2026-05-04 23:06:53 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:06:53 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:06:54 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 23:06:55 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:06:55 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:06:55 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:06:55 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:06:55 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity
+2026-05-04 23:06:55 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 23:06:57 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:08:00 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 8 completed all 4 shards
+2026-05-04 23:08:00 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 8 completed shard 3 (1 batches, 63.39s)
+2026-05-04 23:08:00 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:08:00 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:08:01 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 23:08:02 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:08:02 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:08:02 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:08:02 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:08:02 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:08:02 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 23:08:04 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:08:48 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 9 completed all 4 shards
+2026-05-04 23:08:48 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 9 completed shard 3 (1 batches, 43.79s)
+2026-05-04 23:08:48 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:08:48 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:08:48 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 23:08:50 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:08:50 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:08:50 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:08:50 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:08:50 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:08:50 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 23:08:52 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:09:47 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 10 completed all 4 shards
+2026-05-04 23:09:47 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 10 completed shard 3 (1 batches, 55.27s)
+2026-05-04 23:09:47 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:09:47 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:09:47 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 23:09:49 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:09:49 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:09:49 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:09:49 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:09:49 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:09:49 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-05-04 23:09:51 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:10:28 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 11 completed all 4 shards
+2026-05-04 23:10:28 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 11 completed shard 3 (1 batches, 37.10s)
+2026-05-04 23:10:28 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:10:28 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Reusing existing inference engine (config hash: e330372c)
+2026-05-04 23:10:28 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-04 23:10:30 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-04 23:10:30 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-04 23:10:30 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-04 23:10:30 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-04 23:10:30 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-04 23:10:30 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-04 23:10:31 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp3-rag-pipeline-embds-search-reranker:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-04 23:11:21 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 12 completed all 4 shards
+2026-05-04 23:11:21 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 12 completed shard 3 (1 batches, 50.28s)
+2026-05-04 23:11:21 | Controller | INFO | controller.py:1386 | [exp3-rag-pipeline-embds-search-reranker:Controller] All pipelines completed all shards!
+2026-05-04 23:11:21 | Controller | INFO | controller.py:695 | [exp3-rag-pipeline-embds-search-reranker:Controller] Computing final metrics for all pipelines...
+2026-05-04 23:11:21 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 1 (Pipeline 1) completed successfully
+2026-05-04 23:11:21 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 2 (Pipeline 2) completed successfully
+2026-05-04 23:11:21 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 3 (Pipeline 3) completed successfully
+2026-05-04 23:11:22 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 4 (Pipeline 4) completed successfully
+2026-05-04 23:11:22 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 5 (Pipeline 5) completed successfully
+2026-05-04 23:11:22 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 6 (Pipeline 6) completed successfully
+2026-05-04 23:11:22 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 7 (Pipeline 7) completed successfully
+2026-05-04 23:11:22 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 8 (Pipeline 8) completed successfully
+2026-05-04 23:11:22 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 9 (Pipeline 9) completed successfully
+2026-05-04 23:11:22 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 10 (Pipeline 10) completed successfully
+2026-05-04 23:11:22 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 11 (Pipeline 11) completed successfully
+2026-05-04 23:11:22 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker:Controller] Pipeline 12 (Pipeline 12) completed successfully
+2026-05-04 23:11:25 | Experiment | INFO | experiment.py:574 | [exp3-rag-pipeline-embds-search-reranker:Experiment] All actors shut down
+2026-05-04 23:11:25 | Experiment | INFO | experiment.py:575 | [exp3-rag-pipeline-embds-search-reranker:Experiment] Dispatcher will automatically shut down (daemon thread)
+2026-05-04 23:45:03 | Experiment | INFO | experiment.py:165 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] An experiment with the same name already exists. Created a new experiment 'exp3-rag-pipeline-embds-search-reranker_1' with Experiment ID: 18 at /home/k4he/rapidfireai/rapidfire_experiments/exp3-rag-pipeline-embds-search-reranker_1
+2026-05-04 23:45:20 | Experiment | INFO | metric_rfmetric_manager.py:55 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Initialized MLflowMetricLogger: rf_mlflow
+2026-05-04 23:45:20 | Experiment | INFO | metric_rfmetric_manager.py:119 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Creating MLflow experiment: exp3-rag-pipeline-embds-search-reranker_1
+2026-05-04 23:45:20 | Experiment | INFO | experiment.py:210 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Initialized MetricLogger experiment: 9
+2026-05-04 23:45:20 | Experiment | INFO | experiment.py:226 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Using existing dispatcher/api server at 127.0.0.1:8851.
+2026-05-04 23:45:20 | Experiment | WARNING | experiment.py:381 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] No GPUs available. Be sure to use external APIs for inference.
+2026-05-04 23:45:20 | Experiment | INFO | experiment.py:383 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Running multi-config experiment with 4 shard(s), (0.0 GPUs per actor, 8.0 CPUs per actor, 1 actors)
+2026-05-04 23:45:20 | Experiment | INFO | experiment.py:392 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Reset states of existing pipelines/contexts/tasks (marked as failed)
+2026-05-04 23:45:21 | Controller | INFO | controller.py:895 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Dataset sharded into 4 shard(s). Shard sizes: [12, 11, 11, 11]
+2026-05-04 23:45:21 | Controller | INFO | controller.py:900 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Received 6 pipeline configuration(s)
+2026-05-04 23:45:21 | Controller | INFO | controller.py:309 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Found 2 unique RAG context(s)
+2026-05-04 23:45:21 | Controller | INFO | controller.py:320 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Will build new context 86877a1a...
+2026-05-04 23:45:21 | Controller | INFO | controller.py:320 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Will build new context ffda32af...
+2026-05-04 23:45:21 | Controller | INFO | controller.py:346 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Building 2 context(s) in parallel...
+2026-05-04 23:45:21 | Controller | INFO | controller.py:373 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Creating 2 DocProcessingActor(s) for parallel processing
+2026-05-04 23:45:21 | Controller | INFO | controller.py:461 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Submitted 2 build task(s) in parallel
+2026-05-04 23:45:55 | Controller | INFO | controller.py:482 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Built context 1 (86877a1a...) successfully in 34.18s
+2026-05-04 23:47:42 | Controller | INFO | controller.py:482 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Built context 2 (ffda32af...) successfully in 140.82s
+2026-05-04 23:47:42 | Controller | INFO | controller.py:523 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Completed parallel context building for 2 context(s)
+2026-05-04 23:47:42 | Controller | INFO | controller.py:920 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Created 1 query processing actors (generic pool)
+2026-05-04 23:47:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Created MLflow run: f3854ff6e8844498aedca71b6513eece, 1
+2026-05-04 23:47:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Created MLflow run: 7a87a8d13dcb48978b593945ce34e413, 2
+2026-05-04 23:47:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Created MLflow run: 0b99d26ee3d74926b5cb2baf4b76e990, 3
+2026-05-04 23:47:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Created MLflow run: e79fb22e29494e01a2639b36d4f2e429, 4
+2026-05-04 23:47:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Created MLflow run: d658d8cffd74439a90265fe3bec972da, 5
+2026-05-04 23:47:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Created MLflow run: a8f26cdf5f6d4a14aad3ba00e75a2f85, 6
+2026-05-04 23:47:42 | Controller | INFO | controller.py:931 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Initialized scheduler with 6 pipelines, 1 actors, 4 shards
+2026-05-04 23:47:42 | Controller | INFO | controller.py:1118 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Created experiment-wide rate limiter actor for 6 OpenAI pipeline(s) with per-model limits (api-mistral-small-3.2-2506: 120 RPM, 1000000 TPM)
+2026-05-04 23:47:42 | Controller | INFO | controller.py:1124 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Starting multi-pipeline inference scheduling...
+2026-05-04 23:47:42 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 0 (1 batches)
+2026-05-04 23:48:40 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 1 completed shard 0 (1 batches, 33.12s)
+2026-05-04 23:48:40 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 0 (1 batches)
+2026-05-04 23:49:12 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 2 completed shard 0 (1 batches, 28.14s)
+2026-05-04 23:49:12 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 0 (1 batches)
+2026-05-04 23:49:41 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 3 completed shard 0 (1 batches, 25.63s)
+2026-05-04 23:49:41 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 0 (1 batches)
+2026-05-04 23:50:20 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 4 completed shard 0 (1 batches, 34.78s)
+2026-05-04 23:50:20 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 0 (1 batches)
+2026-05-04 23:50:55 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 5 completed shard 0 (1 batches, 31.77s)
+2026-05-04 23:50:55 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 0 (1 batches)
+2026-05-04 23:51:32 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 6 completed shard 0 (1 batches, 32.79s)
+2026-05-04 23:51:32 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 1 (1 batches)
+2026-05-04 23:52:05 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 1 completed shard 1 (1 batches, 29.14s)
+2026-05-04 23:52:05 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 1 (1 batches)
+2026-05-04 23:52:35 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 2 completed shard 1 (1 batches, 26.65s)
+2026-05-04 23:52:35 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 1 (1 batches)
+2026-05-04 23:53:00 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 3 completed shard 1 (1 batches, 21.06s)
+2026-05-04 23:53:00 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 1 (1 batches)
+2026-05-04 23:53:36 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 4 completed shard 1 (1 batches, 32.21s)
+2026-05-04 23:53:36 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 1 (1 batches)
+2026-05-04 23:54:08 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 5 completed shard 1 (1 batches, 28.83s)
+2026-05-04 23:54:08 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 1 (1 batches)
+2026-05-04 23:54:40 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 6 completed shard 1 (1 batches, 28.73s)
+2026-05-04 23:54:40 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 2 (1 batches)
+2026-05-04 23:55:11 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 1 completed shard 2 (1 batches, 27.22s)
+2026-05-04 23:55:11 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 2 (1 batches)
+2026-05-04 23:55:39 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 2 completed shard 2 (1 batches, 24.62s)
+2026-05-04 23:55:39 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 2 (1 batches)
+2026-05-04 23:56:04 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 3 completed shard 2 (1 batches, 21.15s)
+2026-05-04 23:56:04 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 2 (1 batches)
+2026-05-04 23:56:40 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 4 completed shard 2 (1 batches, 32.73s)
+2026-05-04 23:56:40 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 2 (1 batches)
+2026-05-04 23:57:12 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 5 completed shard 2 (1 batches, 28.10s)
+2026-05-04 23:57:12 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 2 (1 batches)
+2026-05-04 23:57:43 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 6 completed shard 2 (1 batches, 27.61s)
+2026-05-04 23:57:43 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:58:16 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 1 completed all 4 shards
+2026-05-04 23:58:17 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 1 completed shard 3 (1 batches, 30.16s)
+2026-05-04 23:58:17 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:58:46 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 2 completed all 4 shards
+2026-05-04 23:58:46 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 2 completed shard 3 (1 batches, 26.09s)
+2026-05-04 23:58:46 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:59:12 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 3 completed all 4 shards
+2026-05-04 23:59:13 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 3 completed shard 3 (1 batches, 22.65s)
+2026-05-04 23:59:13 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 3 (1 batches)
+2026-05-04 23:59:45 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 4 completed all 4 shards
+2026-05-04 23:59:46 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 4 completed shard 3 (1 batches, 29.20s)
+2026-05-04 23:59:46 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:00:18 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 5 completed all 4 shards
+2026-05-05 00:00:18 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 5 completed shard 3 (1 batches, 29.20s)
+2026-05-05 00:00:18 | Controller | INFO | controller.py:1422 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:00:51 | Controller | INFO | controller.py:1192 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 6 completed all 4 shards
+2026-05-05 00:00:51 | Controller | INFO | controller.py:1299 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 6 completed shard 3 (1 batches, 29.09s)
+2026-05-05 00:00:51 | Controller | INFO | controller.py:1386 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] All pipelines completed all shards!
+2026-05-05 00:00:51 | Controller | INFO | controller.py:695 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Computing final metrics for all pipelines...
+2026-05-05 00:00:52 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Ending run: f3854ff6e8844498aedca71b6513eece, 1 in rf_mlflow
+2026-05-05 00:00:52 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Run f3854ff6e8844498aedca71b6513eece is not the active run, no local context to clear
+2026-05-05 00:00:52 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 1 (Pipeline 1) completed successfully
+2026-05-05 00:00:52 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Ending run: 7a87a8d13dcb48978b593945ce34e413, 2 in rf_mlflow
+2026-05-05 00:00:52 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Run 7a87a8d13dcb48978b593945ce34e413 is not the active run, no local context to clear
+2026-05-05 00:00:52 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 2 (Pipeline 2) completed successfully
+2026-05-05 00:00:52 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Ending run: 0b99d26ee3d74926b5cb2baf4b76e990, 3 in rf_mlflow
+2026-05-05 00:00:52 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Run 0b99d26ee3d74926b5cb2baf4b76e990 is not the active run, no local context to clear
+2026-05-05 00:00:52 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 3 (Pipeline 3) completed successfully
+2026-05-05 00:00:52 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Ending run: e79fb22e29494e01a2639b36d4f2e429, 4 in rf_mlflow
+2026-05-05 00:00:53 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Run e79fb22e29494e01a2639b36d4f2e429 is not the active run, no local context to clear
+2026-05-05 00:00:53 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 4 (Pipeline 4) completed successfully
+2026-05-05 00:00:53 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Ending run: d658d8cffd74439a90265fe3bec972da, 5 in rf_mlflow
+2026-05-05 00:00:53 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Run d658d8cffd74439a90265fe3bec972da is not the active run, no local context to clear
+2026-05-05 00:00:53 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 5 (Pipeline 5) completed successfully
+2026-05-05 00:00:53 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Ending run: a8f26cdf5f6d4a14aad3ba00e75a2f85, 6 in rf_mlflow
+2026-05-05 00:00:53 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Run a8f26cdf5f6d4a14aad3ba00e75a2f85 is not the active run, no local context to clear
+2026-05-05 00:00:53 | Controller | INFO | controller.py:853 | [exp3-rag-pipeline-embds-search-reranker_1:Controller] Pipeline 6 (Pipeline 6) completed successfully
+2026-05-05 00:00:53 | ExperimentUtils | INFO | experiment_utils.py:180 | [exp3-rag-pipeline-embds-search-reranker_1:ExperimentUtils] Reset experiment states - marked ongoing pipelines, contexts, and tasks as failed
+2026-05-05 00:00:53 | ExperimentUtils | INFO | experiment_utils.py:188 | [exp3-rag-pipeline-embds-search-reranker_1:ExperimentUtils] Experiment marked as cancelled. Ongoing pipelines, contexts, and tasks have been marked as failed.
+2026-05-05 00:00:53 | ExperimentUtils | INFO | experiment_utils.py:154 | [exp3-rag-pipeline-embds-search-reranker_1:ExperimentUtils] Experiment exp3-rag-pipeline-embds-search-reranker_1 ended
+2026-05-05 00:00:56 | Experiment | INFO | experiment.py:574 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] All actors shut down
+2026-05-05 00:00:56 | Experiment | INFO | experiment.py:575 | [exp3-rag-pipeline-embds-search-reranker_1:Experiment] Dispatcher will automatically shut down (daemon thread)
+2026-05-05 00:20:13 | Experiment | INFO | experiment.py:165 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Experiment exp4-rag-pipeline-search-reranker-topn created with Experiment ID: 19 at /home/k4he/rapidfireai/rapidfire_experiments/exp4-rag-pipeline-search-reranker-topn
+2026-05-05 00:20:30 | Experiment | INFO | metric_rfmetric_manager.py:55 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Initialized MLflowMetricLogger: rf_mlflow
+2026-05-05 00:20:30 | Experiment | INFO | metric_rfmetric_manager.py:119 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Creating MLflow experiment: exp4-rag-pipeline-search-reranker-topn
+2026-05-05 00:20:30 | Experiment | INFO | experiment.py:210 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Initialized MetricLogger experiment: 10
+2026-05-05 00:20:30 | Experiment | INFO | experiment.py:226 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Using existing dispatcher/api server at 127.0.0.1:8851.
+2026-05-05 00:20:30 | Experiment | WARNING | experiment.py:381 | [exp4-rag-pipeline-search-reranker-topn:Experiment] No GPUs available. Be sure to use external APIs for inference.
+2026-05-05 00:20:30 | Experiment | INFO | experiment.py:383 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Running multi-config experiment with 4 shard(s), (0.0 GPUs per actor, 8.0 CPUs per actor, 1 actors)
+2026-05-05 00:20:30 | Experiment | INFO | experiment.py:392 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Reset states of existing pipelines/contexts/tasks (marked as failed)
+2026-05-05 00:20:30 | Controller | INFO | controller.py:895 | [exp4-rag-pipeline-search-reranker-topn:Controller] Dataset sharded into 4 shard(s). Shard sizes: [12, 11, 11, 11]
+2026-05-05 00:20:30 | Controller | INFO | controller.py:900 | [exp4-rag-pipeline-search-reranker-topn:Controller] Received 12 pipeline configuration(s)
+2026-05-05 00:20:30 | Controller | INFO | controller.py:309 | [exp4-rag-pipeline-search-reranker-topn:Controller] Found 1 unique RAG context(s)
+2026-05-05 00:20:30 | Controller | INFO | controller.py:320 | [exp4-rag-pipeline-search-reranker-topn:Controller] Will build new context 0adbd42c...
+2026-05-05 00:20:31 | Controller | INFO | controller.py:346 | [exp4-rag-pipeline-search-reranker-topn:Controller] Building 1 context(s) in parallel...
+2026-05-05 00:20:31 | Controller | INFO | controller.py:373 | [exp4-rag-pipeline-search-reranker-topn:Controller] Creating 1 DocProcessingActor(s) for parallel processing
+2026-05-05 00:20:31 | Controller | INFO | controller.py:461 | [exp4-rag-pipeline-search-reranker-topn:Controller] Submitted 1 build task(s) in parallel
+2026-05-05 00:22:41 | Controller | INFO | controller.py:482 | [exp4-rag-pipeline-search-reranker-topn:Controller] Built context 1 (0adbd42c...) successfully in 130.55s
+2026-05-05 00:22:41 | Controller | INFO | controller.py:523 | [exp4-rag-pipeline-search-reranker-topn:Controller] Completed parallel context building for 1 context(s)
+2026-05-05 00:22:41 | Controller | INFO | controller.py:920 | [exp4-rag-pipeline-search-reranker-topn:Controller] Created 1 query processing actors (generic pool)
+2026-05-05 00:22:41 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: 83846cd6621b4e47aa4165261feb9515, 1
+2026-05-05 00:22:41 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: 1ed6799eed8041cab42ba218b0985d35, 2
+2026-05-05 00:22:41 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: ad24dfe722a04e05a96ffe957bb6cd44, 3
+2026-05-05 00:22:41 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: 4120c1c679d04433a17aa74192bc1201, 4
+2026-05-05 00:22:41 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: 297436f14b994672b44f46ea33055388, 5
+2026-05-05 00:22:41 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: 62ccc8617e6e479d8d4f1e4f66112cbf, 6
+2026-05-05 00:22:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: 249825f7870a44bda80cfecdb3aac644, 7
+2026-05-05 00:22:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: 5b42ab083a294413a67a0e083de843d7, 8
+2026-05-05 00:22:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: 6148fc6c15514f169fc82868130ccd7e, 9
+2026-05-05 00:22:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: a58abc1cadc8435486507f54daaadde0, 10
+2026-05-05 00:22:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: 976778bbfa124abf91a844f2ef4cadd2, 11
+2026-05-05 00:22:42 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Created MLflow run: a928004f80bf4222a8fe45d069f2000e, 12
+2026-05-05 00:22:42 | Controller | INFO | controller.py:931 | [exp4-rag-pipeline-search-reranker-topn:Controller] Initialized scheduler with 12 pipelines, 1 actors, 4 shards
+2026-05-05 00:22:42 | Controller | INFO | controller.py:1118 | [exp4-rag-pipeline-search-reranker-topn:Controller] Created experiment-wide rate limiter actor for 12 OpenAI pipeline(s) with per-model limits (api-mistral-small-3.2-2506: 120 RPM, 1000000 TPM)
+2026-05-05 00:22:42 | Controller | INFO | controller.py:1124 | [exp4-rag-pipeline-search-reranker-topn:Controller] Starting multi-pipeline inference scheduling...
+2026-05-05 00:22:42 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:23:43 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 1 completed shard 0 (1 batches, 35.77s)
+2026-05-05 00:23:43 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:24:24 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 2 completed shard 0 (1 batches, 37.58s)
+2026-05-05 00:24:24 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:25:07 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 3 completed shard 0 (1 batches, 39.46s)
+2026-05-05 00:25:07 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:25:56 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 4 completed shard 0 (1 batches, 44.40s)
+2026-05-05 00:25:56 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:26:47 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 5 completed shard 0 (1 batches, 47.51s)
+2026-05-05 00:26:47 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:27:37 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 6 completed shard 0 (1 batches, 47.37s)
+2026-05-05 00:27:37 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:28:22 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 7 completed shard 0 (1 batches, 41.23s)
+2026-05-05 00:28:22 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:29:07 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 8 completed shard 0 (1 batches, 40.78s)
+2026-05-05 00:29:07 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:29:52 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 9 completed shard 0 (1 batches, 41.42s)
+2026-05-05 00:29:52 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:30:20 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 10 completed shard 0 (1 batches, 24.86s)
+2026-05-05 00:30:20 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:30:48 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 11 completed shard 0 (1 batches, 24.33s)
+2026-05-05 00:30:48 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 0 (1 batches)
+2026-05-05 00:31:17 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 12 completed shard 0 (1 batches, 25.24s)
+2026-05-05 00:31:17 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:31:54 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 1 completed shard 1 (1 batches, 33.74s)
+2026-05-05 00:31:54 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:32:30 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 2 completed shard 1 (1 batches, 33.23s)
+2026-05-05 00:32:30 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:33:08 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 3 completed shard 1 (1 batches, 34.24s)
+2026-05-05 00:33:08 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:33:52 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 4 completed shard 1 (1 batches, 40.27s)
+2026-05-05 00:33:52 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:34:38 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 5 completed shard 1 (1 batches, 42.78s)
+2026-05-05 00:34:38 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:35:29 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 6 completed shard 1 (1 batches, 47.21s)
+2026-05-05 00:35:29 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:36:11 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 7 completed shard 1 (1 batches, 37.84s)
+2026-05-05 00:36:11 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:36:53 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 8 completed shard 1 (1 batches, 39.22s)
+2026-05-05 00:36:53 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:37:40 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 9 completed shard 1 (1 batches, 43.27s)
+2026-05-05 00:37:40 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:38:05 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 10 completed shard 1 (1 batches, 21.22s)
+2026-05-05 00:38:05 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:38:30 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 11 completed shard 1 (1 batches, 21.67s)
+2026-05-05 00:38:30 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 1 (1 batches)
+2026-05-05 00:38:55 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 12 completed shard 1 (1 batches, 21.82s)
+2026-05-05 00:38:55 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:39:36 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 1 completed shard 2 (1 batches, 37.12s)
+2026-05-05 00:39:36 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:40:09 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 2 completed shard 2 (1 batches, 29.73s)
+2026-05-05 00:40:09 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:40:44 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 3 completed shard 2 (1 batches, 31.09s)
+2026-05-05 00:40:44 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:41:28 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 4 completed shard 2 (1 batches, 40.66s)
+2026-05-05 00:41:28 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:42:12 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 5 completed shard 2 (1 batches, 40.28s)
+2026-05-05 00:42:12 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:42:59 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 6 completed shard 2 (1 batches, 43.16s)
+2026-05-05 00:42:59 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:43:40 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 7 completed shard 2 (1 batches, 37.72s)
+2026-05-05 00:43:40 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:44:21 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 8 completed shard 2 (1 batches, 37.28s)
+2026-05-05 00:44:21 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:45:01 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 9 completed shard 2 (1 batches, 36.25s)
+2026-05-05 00:45:01 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:45:25 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 10 completed shard 2 (1 batches, 20.57s)
+2026-05-05 00:45:25 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:45:49 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 11 completed shard 2 (1 batches, 19.68s)
+2026-05-05 00:45:49 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 2 (1 batches)
+2026-05-05 00:46:12 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 12 completed shard 2 (1 batches, 19.66s)
+2026-05-05 00:46:12 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:46:48 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 1 completed all 4 shards
+2026-05-05 00:46:49 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 1 completed shard 3 (1 batches, 33.24s)
+2026-05-05 00:46:49 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:47:26 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 2 completed all 4 shards
+2026-05-05 00:47:26 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 2 completed shard 3 (1 batches, 33.69s)
+2026-05-05 00:47:26 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:48:01 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 3 completed all 4 shards
+2026-05-05 00:48:01 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 3 completed shard 3 (1 batches, 31.65s)
+2026-05-05 00:48:01 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:48:44 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 4 completed all 4 shards
+2026-05-05 00:48:44 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 4 completed shard 3 (1 batches, 39.35s)
+2026-05-05 00:48:44 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:49:28 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 5 completed all 4 shards
+2026-05-05 00:49:28 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 5 completed shard 3 (1 batches, 39.87s)
+2026-05-05 00:49:28 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:50:13 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 6 completed all 4 shards
+2026-05-05 00:50:13 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 6 completed shard 3 (1 batches, 41.84s)
+2026-05-05 00:50:13 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 7 (Pipeline 7) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:50:54 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 7 completed all 4 shards
+2026-05-05 00:50:54 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 7 completed shard 3 (1 batches, 37.41s)
+2026-05-05 00:50:54 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 8 (Pipeline 8) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:51:37 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 8 completed all 4 shards
+2026-05-05 00:51:37 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 8 completed shard 3 (1 batches, 38.83s)
+2026-05-05 00:51:37 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 9 (Pipeline 9) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:52:22 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 9 completed all 4 shards
+2026-05-05 00:52:22 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 9 completed shard 3 (1 batches, 41.78s)
+2026-05-05 00:52:22 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 10 (Pipeline 10) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:52:47 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 10 completed all 4 shards
+2026-05-05 00:52:47 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 10 completed shard 3 (1 batches, 21.16s)
+2026-05-05 00:52:47 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 11 (Pipeline 11) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:53:12 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 11 completed all 4 shards
+2026-05-05 00:53:12 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 11 completed shard 3 (1 batches, 21.20s)
+2026-05-05 00:53:12 | Controller | INFO | controller.py:1422 | [exp4-rag-pipeline-search-reranker-topn:Controller] Scheduling pipeline 12 (Pipeline 12) on actor 0 for shard 3 (1 batches)
+2026-05-05 00:53:37 | Controller | INFO | controller.py:1192 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 12 completed all 4 shards
+2026-05-05 00:53:37 | Controller | INFO | controller.py:1299 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 12 completed shard 3 (1 batches, 20.14s)
+2026-05-05 00:53:37 | Controller | INFO | controller.py:1386 | [exp4-rag-pipeline-search-reranker-topn:Controller] All pipelines completed all shards!
+2026-05-05 00:53:37 | Controller | INFO | controller.py:695 | [exp4-rag-pipeline-search-reranker-topn:Controller] Computing final metrics for all pipelines...
+2026-05-05 00:53:38 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: 83846cd6621b4e47aa4165261feb9515, 1 in rf_mlflow
+2026-05-05 00:53:38 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run 83846cd6621b4e47aa4165261feb9515 is not the active run, no local context to clear
+2026-05-05 00:53:38 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 1 (Pipeline 1) completed successfully
+2026-05-05 00:53:38 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: 1ed6799eed8041cab42ba218b0985d35, 2 in rf_mlflow
+2026-05-05 00:53:38 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run 1ed6799eed8041cab42ba218b0985d35 is not the active run, no local context to clear
+2026-05-05 00:53:38 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 2 (Pipeline 2) completed successfully
+2026-05-05 00:53:38 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: ad24dfe722a04e05a96ffe957bb6cd44, 3 in rf_mlflow
+2026-05-05 00:53:38 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run ad24dfe722a04e05a96ffe957bb6cd44 is not the active run, no local context to clear
+2026-05-05 00:53:38 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 3 (Pipeline 3) completed successfully
+2026-05-05 00:53:39 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: 4120c1c679d04433a17aa74192bc1201, 4 in rf_mlflow
+2026-05-05 00:53:39 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run 4120c1c679d04433a17aa74192bc1201 is not the active run, no local context to clear
+2026-05-05 00:53:39 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 4 (Pipeline 4) completed successfully
+2026-05-05 00:53:39 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: 297436f14b994672b44f46ea33055388, 5 in rf_mlflow
+2026-05-05 00:53:39 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run 297436f14b994672b44f46ea33055388 is not the active run, no local context to clear
+2026-05-05 00:53:39 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 5 (Pipeline 5) completed successfully
+2026-05-05 00:53:39 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: 62ccc8617e6e479d8d4f1e4f66112cbf, 6 in rf_mlflow
+2026-05-05 00:53:39 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run 62ccc8617e6e479d8d4f1e4f66112cbf is not the active run, no local context to clear
+2026-05-05 00:53:39 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 6 (Pipeline 6) completed successfully
+2026-05-05 00:53:40 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: 249825f7870a44bda80cfecdb3aac644, 7 in rf_mlflow
+2026-05-05 00:53:40 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run 249825f7870a44bda80cfecdb3aac644 is not the active run, no local context to clear
+2026-05-05 00:53:40 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 7 (Pipeline 7) completed successfully
+2026-05-05 00:53:40 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: 5b42ab083a294413a67a0e083de843d7, 8 in rf_mlflow
+2026-05-05 00:53:40 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run 5b42ab083a294413a67a0e083de843d7 is not the active run, no local context to clear
+2026-05-05 00:53:40 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 8 (Pipeline 8) completed successfully
+2026-05-05 00:53:40 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: 6148fc6c15514f169fc82868130ccd7e, 9 in rf_mlflow
+2026-05-05 00:53:40 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run 6148fc6c15514f169fc82868130ccd7e is not the active run, no local context to clear
+2026-05-05 00:53:40 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 9 (Pipeline 9) completed successfully
+2026-05-05 00:53:41 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: a58abc1cadc8435486507f54daaadde0, 10 in rf_mlflow
+2026-05-05 00:53:41 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run a58abc1cadc8435486507f54daaadde0 is not the active run, no local context to clear
+2026-05-05 00:53:41 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 10 (Pipeline 10) completed successfully
+2026-05-05 00:53:41 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: 976778bbfa124abf91a844f2ef4cadd2, 11 in rf_mlflow
+2026-05-05 00:53:41 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run 976778bbfa124abf91a844f2ef4cadd2 is not the active run, no local context to clear
+2026-05-05 00:53:41 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 11 (Pipeline 11) completed successfully
+2026-05-05 00:53:41 | Experiment | INFO | metric_rfmetric_manager.py:190 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Ending run: a928004f80bf4222a8fe45d069f2000e, 12 in rf_mlflow
+2026-05-05 00:53:41 | Experiment | WARNING | metric_mlflow_manager.py:101 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Run a928004f80bf4222a8fe45d069f2000e is not the active run, no local context to clear
+2026-05-05 00:53:41 | Controller | INFO | controller.py:853 | [exp4-rag-pipeline-search-reranker-topn:Controller] Pipeline 12 (Pipeline 12) completed successfully
+2026-05-05 00:53:41 | ExperimentUtils | INFO | experiment_utils.py:180 | [exp4-rag-pipeline-search-reranker-topn:ExperimentUtils] Reset experiment states - marked ongoing pipelines, contexts, and tasks as failed
+2026-05-05 00:53:41 | ExperimentUtils | INFO | experiment_utils.py:188 | [exp4-rag-pipeline-search-reranker-topn:ExperimentUtils] Experiment marked as cancelled. Ongoing pipelines, contexts, and tasks have been marked as failed.
+2026-05-05 00:53:42 | ExperimentUtils | INFO | experiment_utils.py:154 | [exp4-rag-pipeline-search-reranker-topn:ExperimentUtils] Experiment exp4-rag-pipeline-search-reranker-topn ended
+2026-05-05 00:53:44 | Experiment | INFO | experiment.py:574 | [exp4-rag-pipeline-search-reranker-topn:Experiment] All actors shut down
+2026-05-05 00:53:44 | Experiment | INFO | experiment.py:575 | [exp4-rag-pipeline-search-reranker-topn:Experiment] Dispatcher will automatically shut down (daemon thread)
