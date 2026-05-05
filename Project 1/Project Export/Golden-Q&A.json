@@ -116,7 +116,7 @@
 
   {
     "question_id": 61,
-    "question": "How do I retrieve context for a batch of queries using RFLangChainRagSpec?",
+    "question": "How can a user enable one or more tracking backends for RapidFire AI metric logging?",
     "reference_answer": "To retrieve context for a batch of queries using RFLangChainRagSpec, call the get_context method with batch_queries set to a list of query strings. You can set use_reranker to control whether an available reranker is applied, and set serialize to control whether the method returns formatted context strings or raw Document objects.",
     "source_evidence": [
       {
