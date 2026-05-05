@@ -1,0 +1,9 @@
+run_id,experiment_id,status,artifact_uri,start_time,end_time,params.model,params.rag_search_type,params.rag_k,tags.mlflow.runName
+74f27de6dbac4497bef1cee972df11cf,2,RUNNING,mlflow-artifacts:/2/74f27de6dbac4497bef1cee972df11cf/artifacts,2026-05-01 07:13:58.623000+00:00,,api-mistral-small-3.2-2506,similarity,5,1
+04c8ae1d976445509114138f4ee17e65,2,RUNNING,mlflow-artifacts:/2/04c8ae1d976445509114138f4ee17e65/artifacts,2026-05-01 07:13:58.699000+00:00,,api-mistral-small-3.2-2506,similarity,8,2
+860b2e925c7f450398591bc0bf5f9632,2,RUNNING,mlflow-artifacts:/2/860b2e925c7f450398591bc0bf5f9632/artifacts,2026-05-01 07:13:58.759000+00:00,,api-mistral-small-3.2-2506,mmr,5,3
+d2756e6c4a074ad19ddb3106640f2a53,2,RUNNING,mlflow-artifacts:/2/d2756e6c4a074ad19ddb3106640f2a53/artifacts,2026-05-01 07:13:58.809000+00:00,,api-mistral-small-3.2-2506,mmr,8,4
+259f98cd3fb24d7094a915639a1ef6f7,2,RUNNING,mlflow-artifacts:/2/259f98cd3fb24d7094a915639a1ef6f7/artifacts,2026-05-01 07:13:58.860000+00:00,,api-mistral-small-3.2-2506,similarity,5,5
+f7233965737244d195a9cc9a113dcd20,2,RUNNING,mlflow-artifacts:/2/f7233965737244d195a9cc9a113dcd20/artifacts,2026-05-01 07:13:58.911000+00:00,,api-mistral-small-3.2-2506,similarity,8,6
+d3a69b999300485bbb4efa10832b90bf,2,RUNNING,mlflow-artifacts:/2/d3a69b999300485bbb4efa10832b90bf/artifacts,2026-05-01 07:13:58.968000+00:00,,api-mistral-small-3.2-2506,mmr,5,7
+44f766fa577344ccb618555433678c49,2,RUNNING,mlflow-artifacts:/2/44f766fa577344ccb618555433678c49/artifacts,2026-05-01 07:13:59.013000+00:00,,api-mistral-small-3.2-2506,mmr,8,8
