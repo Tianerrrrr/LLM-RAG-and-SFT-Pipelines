@@ -28,12 +28,8 @@ from langchain_community.vectorstores import FAISS
 from langchain_core.documents import Document
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
+from langchain_classic.retrievers.document_compressors import CrossEncoderReranker
 from openai import OpenAI
-
-try:
-    from sentence_transformers import CrossEncoder
-except Exception:
-    CrossEncoder = None
 
 
 # -----------------------------
@@ -275,26 +271,25 @@ def build_vector_store(docs: List[Document]) -> FAISS:
     return FAISS.from_documents(docs, embeddings)
 
 
-def build_reranker() -> Optional[Any]:
-    if RERANK_TOP_N <= 0 or CrossEncoder is None:
+def build_reranker() -> Optional[CrossEncoderReranker]:
+    if RERANK_TOP_N <= 0:
         return None
     try:
-        return CrossEncoder(RERANKER_MODEL, device="cpu")
+        return CrossEncoderReranker(
+            model_name=RERANKER_MODEL, top_n=RERANK_TOP_N, model_kwargs={"device": "cpu"}
+        )
     except Exception:
         return None
 
 
-def rerank_docs(question: str, docs: List[Document], reranker: Optional[Any]) -> List[Document]:
+def rerank_docs(question: str, docs: List[Document], reranker: Optional[CrossEncoderReranker]) -> List[Document]:
     if not docs:
         return docs
     if reranker is None:
         return docs[:RERANK_TOP_N] if RERANK_TOP_N > 0 else docs
 
     try:
-        pairs = [(question, doc.page_content) for doc in docs]
-        scores = reranker.predict(pairs)
-        ranked = [doc for _, doc in sorted(zip(scores, docs), key=lambda x: x[0], reverse=True)]
-        return ranked[:RERANK_TOP_N]
+        return reranker.compress_documents(docs, question)
     except Exception:
         return docs[:RERANK_TOP_N]
 
