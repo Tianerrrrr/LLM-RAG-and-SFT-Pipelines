@@ -44,18 +44,17 @@ MAX_INPUT_TOKENS = int(os.environ.get("MAX_INPUT_TOKENS", "2000"))
 # because the submitted main.py must be deterministic.
 CHUNK_SIZE = int(os.environ.get("CHUNK_SIZE", "512"))
 CHUNK_OVERLAP = int(os.environ.get("CHUNK_OVERLAP", "128"))
-SEARCH_TYPE = os.environ.get("SEARCH_TYPE", "similarity")  # "mmr" or "similarity"
-K = int(os.environ.get("K", "10"))
-FETCH_K = int(os.environ.get("FETCH_K", "20"))
-MMR_LAMBDA = float(os.environ.get("MMR_LAMBDA", "0.5"))
-RERANK_TOP_N = int(os.environ.get("RERANK_TOP_N", "5"))
+SEARCH_TYPE = os.getenv("SEARCH_TYPE", "similarity_score_threshold")
+K = int(os.environ.get("K", "50"))
 
-EMBEDDING_MODEL = os.environ.get(
-    "EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2"
-)
-RERANKER_MODEL = os.environ.get(
-    "RERANKER_MODEL", "cross-encoder/ms-marco-MiniLM-L6-v2"
-)
+SCORE_THRESHOLD = float(os.getenv("SCORE_THRESHOLD", "0.3"))
+
+RERANK_TOP_N = int(os.environ.get("RERANK_TOP_N", "3"))
+
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "BAAI/bge-base-en-v1.5")
+
+RERANKER_MODEL = os.getenv("RERANKER_MODEL", "BAAI/bge-reranker-v2-m3")
+
 GENERATOR_MODEL = os.environ.get("GENERATOR_MODEL", "api-mistral-small-3.2-2506")
 TRITON_BASE_URL = os.environ.get("TRITON_BASE_URL", "https://tritonai-api.ucsd.edu")
 
