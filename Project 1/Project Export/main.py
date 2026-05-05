@@ -95,10 +95,19 @@ def build_user_prompt(question: str, context: str) -> str:
     return f"Question: {question}\n\nContext:\n{context}\n\nYour response:"
 
 
-def context_budget_for(question: str) -> int:
-    # Keep a small buffer for separators/formatting. Token count is whitespace-based.
-    used = count_tokens(INSTRUCTIONS) + count_tokens(build_user_prompt(question, ""))
-    return max(0, MAX_INPUT_TOKENS - used - 50)
+def fit_context_to_budget(question: str, context: str) -> str:
+    """
+    Keep system prompt + user prompt + retrieved context within MAX_INPUT_TOKENS
+    Concat prompts and retrieved context, directly trim to 2000 words, consistent to experiment notebook
+    PROJECT DEFINES TOKENS USING WHITESPACE SEPARATION INSTEAD OF TOKENIZER TOKENS
+    """
+    empty_prompt = build_user_prompt(question, "")
+    used = count_tokens(INSTRUCTIONS) + count_tokens(empty_prompt)
+
+    # Small safety buffer for formatting/newlines/prompt wrapping.
+    remaining = MAX_INPUT_TOKENS - used - 50
+
+    return trim_to_tokens(context, remaining)
 
 
 # -----------------------------
@@ -111,23 +120,29 @@ def normalize_source_name(path: str) -> str:
     return re.sub(r"\(\d+\)(?=\.rst$)", "", name)
 
 
+def read_source_file(path: str) -> str:
+    return Path(path).read_text(encoding="utf-8", errors="ignore")
+
+
 def doc_to_source_evidence(doc: Document) -> Dict[str, Any]:
-    """Recover an approximate source line span for a retrieved document chunk."""
+    """Recover an approximate source line span for a retrieved LangChain Document."""
     source_path = doc.metadata.get("source", "")
     file_name = normalize_source_name(source_path)
     content = doc.page_content.strip()
 
+    # fallbacks
     if not source_path or not content:
         return {"file": file_name, "lines": [1, 1]}
 
     try:
-        full_text = Path(source_path).read_text(encoding="utf-8", errors="ignore")
+        full_text = read_source_file(source_path)
     except Exception:
         return {"file": file_name, "lines": [1, 1]}
 
     start_char = full_text.find(content)
+
     if start_char == -1:
-        # Fallback: match the first non-empty line of the chunk.
+        # Fallback: use a smaller exact anchor from the first non-empty line.
         non_empty = [line.strip() for line in content.splitlines() if line.strip()]
         anchor = non_empty[0][:120] if non_empty else content[:120]
         start_char = full_text.find(anchor)
@@ -138,51 +153,33 @@ def doc_to_source_evidence(doc: Document) -> Dict[str, Any]:
     end_char = min(len(full_text), start_char + len(content))
     start_line = full_text[:start_char].count("\n") + 1
     end_line = full_text[:end_char].count("\n") + 1
+
     return {"file": file_name, "lines": [start_line, end_line]}
 
 
-def unique_sources(docs: Iterable[Document]) -> List[Dict[str, Any]]:
-    evidence: List[Dict[str, Any]] = []
-    seen: set[Tuple[str, int, int]] = set()
+def docs_to_source_evidence(docs: List[Document]) -> List[Dict[str, Any]]:
+    evidence = []
+    seen = set()
+
     for doc in docs:
         item = doc_to_source_evidence(doc)
-        lines = item.get("lines", [1, 1])
-        key = (item.get("file", ""), int(lines[0]), int(lines[1]))
+        key = (item["file"], item["lines"][0], item["lines"][1])
+
         if key not in seen:
             seen.add(key)
             evidence.append(item)
+
     return evidence
 
 
-def document_to_context(doc: Document) -> str:
-    file_name = normalize_source_name(doc.metadata.get("source", ""))
-    return f"{file_name}: {doc.page_content.strip()}"
+def document_template_fn(doc: Document) -> str:
+    file = os.path.basename(doc.metadata.get("source", ""))
+    content = doc.page_content
+    return f"{file}: {content}\n"
 
 
-def build_budgeted_context(question: str, docs: List[Document]) -> Tuple[str, List[Document]]:
-    """Include retrieved docs until the 2,000-token input budget is reached."""
-    budget = context_budget_for(question)
-    pieces: List[str] = []
-    included_docs: List[Document] = []
-
-    for doc in docs:
-        piece = document_to_context(doc)
-        candidate = "\n\n---\n\n".join(pieces + [piece])
-        if count_tokens(candidate) <= budget:
-            pieces.append(piece)
-            included_docs.append(doc)
-            continue
-
-        used = count_tokens("\n\n---\n\n".join(pieces)) if pieces else 0
-        separator_tokens = count_tokens("\n\n---\n\n") if pieces else 0
-        remaining = budget - used - separator_tokens
-        trimmed = trim_to_tokens(piece, remaining)
-        if trimmed.strip():
-            pieces.append(trimmed)
-            included_docs.append(doc)
-        break
-
-    return "\n\n---\n\n".join(pieces), included_docs
+def serialize_documents(all_context: List[List[Document]]) -> List[str]:
+    return ["".join(document_template_fn(doc) for doc in docs) for docs in all_context]
 
 
 # -----------------------------
@@ -340,15 +337,20 @@ def run_pipeline(input_path: Path, output_path: Path) -> None:
         question = str(item["question"])
 
         retrieved_docs = retrieve_docs(vector_store, question, reranker)
-        retrieved_context, included_docs = build_budgeted_context(question, retrieved_docs)
-        answer = generate_answer(client, question, retrieved_context)
-        sources = unique_sources(included_docs)
+
+        raw_serialized_context = "".join(
+            document_template_fn(doc) for doc in retrieved_docs
+        )
+        serialized_context = fit_context_to_budget(question, raw_serialized_context)
+
+        answer = generate_answer(client, question, serialized_context)
+        sources = docs_to_source_evidence(retrieved_docs)
 
         outputs.append(
             {
                 "question_id": question_id,
                 "answer": answer,
-                "retrieved_context": retrieved_context,
+                "retrieved_context": serialized_context,
                 "sources": sources,
             }
         )
