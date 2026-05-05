@@ -1,0 +1,187 @@
+2026-05-05 11:15:00 | Experiment | INFO | experiment.py:165 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] An experiment with the same name already exists. Created a new experiment 'exp5-rag-pipeline-search-k-reranker_1' with Experiment ID: 22 at /home/k4he/rapidfireai/rapidfire_experiments/exp5-rag-pipeline-search-k-reranker_1
+2026-05-05 11:15:19 | Experiment | INFO | metric_rfmetric_manager.py:55 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Initialized MLflowMetricLogger: rf_mlflow
+2026-05-05 11:15:19 | Experiment | INFO | metric_rfmetric_manager.py:119 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Creating MLflow experiment: exp5-rag-pipeline-search-k-reranker_1
+2026-05-05 11:15:19 | Experiment | INFO | experiment.py:210 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Initialized MetricLogger experiment: 13
+2026-05-05 11:15:19 | Experiment | INFO | experiment.py:226 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Using existing dispatcher/api server at 127.0.0.1:8851.
+2026-05-05 11:15:20 | Experiment | WARNING | experiment.py:381 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] No GPUs available. Be sure to use external APIs for inference.
+2026-05-05 11:15:20 | Experiment | INFO | experiment.py:383 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Running multi-config experiment with 4 shard(s), (0.0 GPUs per actor, 8.0 CPUs per actor, 1 actors)
+2026-05-05 11:15:20 | Experiment | INFO | experiment.py:392 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Reset states of existing pipelines/contexts/tasks (marked as failed)
+2026-05-05 11:15:20 | Controller | INFO | controller.py:895 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Dataset sharded into 4 shard(s). Shard sizes: [12, 11, 11, 11]
+2026-05-05 11:15:20 | Controller | INFO | controller.py:900 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Received 6 pipeline configuration(s)
+2026-05-05 11:15:20 | Controller | INFO | controller.py:309 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Found 1 unique RAG context(s)
+2026-05-05 11:15:20 | Controller | INFO | controller.py:320 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Will build new context cf69c85a...
+2026-05-05 11:15:20 | Controller | INFO | controller.py:346 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Building 1 context(s) in parallel...
+2026-05-05 11:15:20 | Controller | INFO | controller.py:373 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Creating 1 DocProcessingActor(s) for parallel processing
+2026-05-05 11:15:22 | Controller | INFO | controller.py:461 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Submitted 1 build task(s) in parallel
+2026-05-05 11:15:42 | DocProcessingActor | INFO | doc_actor.py:59 | [exp5-rag-pipeline-search-k-reranker_1:DocProcessingActor] DocProcessingActor initialized
+2026-05-05 11:15:43 | DocProcessingActor | INFO | doc_actor.py:96 | [exp5-rag-pipeline-search-k-reranker_1:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-05 11:15:43 | DocProcessingActor | INFO | doc_actor.py:107 | [exp5-rag-pipeline-search-k-reranker_1:DocProcessingActor] Building document index...
+2026-05-05 11:15:43 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:15:45 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 11:17:40 | DocProcessingActor | INFO | doc_actor.py:109 | [exp5-rag-pipeline-search-k-reranker_1:DocProcessingActor] Document index built successfully
+2026-05-05 11:17:40 | DocProcessingActor | INFO | doc_actor.py:134 | [exp5-rag-pipeline-search-k-reranker_1:DocProcessingActor] Serializing FAISS index for cross-actor sharing...
+2026-05-05 11:17:40 | DocProcessingActor | INFO | doc_actor.py:144 | [exp5-rag-pipeline-search-k-reranker_1:DocProcessingActor] FAISS index serialized: 502044 bytes
+2026-05-05 11:17:40 | DocProcessingActor | INFO | doc_actor.py:189 | [exp5-rag-pipeline-search-k-reranker_1:DocProcessingActor] DocProcessingActor: Context components ready for sharing
+2026-05-05 11:17:40 | Controller | INFO | controller.py:482 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Built context 1 (cf69c85a...) successfully in 139.25s
+2026-05-05 11:17:40 | Controller | INFO | controller.py:523 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Completed parallel context building for 1 context(s)
+2026-05-05 11:17:40 | Controller | INFO | controller.py:920 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Created 1 query processing actors (generic pool)
+2026-05-05 11:17:40 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Created MLflow run: 21a53034839b42fb8d2cfa8c70bcd7c6, 1
+2026-05-05 11:17:40 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Created MLflow run: 6834dda4bbf74afb90a73b23bb3a52fd, 2
+2026-05-05 11:17:40 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Created MLflow run: d32111f8b07d4f91a53d03d12ed9d704, 3
+2026-05-05 11:17:40 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Created MLflow run: 88d1eabff05745219231c50d048b5725, 4
+2026-05-05 11:17:40 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Created MLflow run: 8d2c179979d34f8c854a1bc4aae6da9d, 5
+2026-05-05 11:17:40 | Experiment | INFO | metric_rfmetric_manager.py:141 | [exp5-rag-pipeline-search-k-reranker_1:Experiment] Created MLflow run: e01a893d2e244b30b851d15039956e28, 6
+2026-05-05 11:17:40 | Controller | INFO | controller.py:931 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Initialized scheduler with 6 pipelines, 1 actors, 4 shards
+2026-05-05 11:17:40 | Controller | INFO | controller.py:1118 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Created experiment-wide rate limiter actor for 6 OpenAI pipeline(s) with per-model limits (api-mistral-small-3.2-2506: 120 RPM, 1000000 TPM)
+2026-05-05 11:17:40 | Controller | INFO | controller.py:1124 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Starting multi-pipeline inference scheduling...
+2026-05-05 11:17:40 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 0 (1 batches)
+2026-05-05 11:18:02 | QueryProcessingActor-0 | INFO | query_actor.py:165 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Initializing new inference engine (config hash: b6f37c88)
+2026-05-05 11:18:02 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:18:04 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:18:04 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:18:04 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:18:04 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:18:04 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:18:04 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 11:18:05 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 11:18:48 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 1 completed shard 0 (1 batches, 42.36s)
+2026-05-05 11:18:48 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 0 (1 batches)
+2026-05-05 11:18:48 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 11:18:48 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:18:50 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:18:50 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:18:50 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:18:50 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:18:50 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:18:50 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for BAAI/bge-reranker-v2-m3, initializing a new CrossEncoder model.
+2026-05-05 11:18:58 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 11:23:20 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 2 completed shard 0 (1 batches, 262.39s)
+2026-05-05 11:23:20 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 0 (1 batches)
+2026-05-05 11:23:21 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 11:23:21 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:23:22 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:23:22 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:23:22 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:23:22 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:23:22 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:23:23 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 11:23:24 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 11:24:31 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 3 completed shard 0 (1 batches, 66.93s)
+2026-05-05 11:24:31 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 0 (1 batches)
+2026-05-05 11:24:31 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 11:24:31 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:24:33 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:24:33 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:24:33 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:24:33 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:24:33 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:24:33 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for BAAI/bge-reranker-v2-m3, initializing a new CrossEncoder model.
+2026-05-05 11:24:35 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 11:33:47 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 4 completed shard 0 (1 batches, 551.57s)
+2026-05-05 11:33:47 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 0 (1 batches)
+2026-05-05 11:33:47 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 11:33:48 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:33:49 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:33:49 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:33:49 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:33:49 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:33:49 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:33:49 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 11:33:51 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 11:35:40 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 5 completed shard 0 (1 batches, 109.46s)
+2026-05-05 11:35:40 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 0 (1 batches)
+2026-05-05 11:35:40 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 11:35:41 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:35:42 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:35:42 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:35:42 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:35:42 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:35:42 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:35:42 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for BAAI/bge-reranker-v2-m3, initializing a new CrossEncoder model.
+2026-05-05 11:35:44 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 11:53:31 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 6 completed shard 0 (1 batches, 1066.51s)
+2026-05-05 11:53:31 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 1 (Pipeline 1) on actor 0 for shard 1 (1 batches)
+2026-05-05 11:53:31 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 11:53:31 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:53:33 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:53:33 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:53:33 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:53:33 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:53:33 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:53:33 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 11:53:35 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 11:54:13 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 1 completed shard 1 (1 batches, 38.30s)
+2026-05-05 11:54:13 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 2 (Pipeline 2) on actor 0 for shard 1 (1 batches)
+2026-05-05 11:54:13 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 11:54:14 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:54:15 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:54:15 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:54:15 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:54:15 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:54:15 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:54:15 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for BAAI/bge-reranker-v2-m3, initializing a new CrossEncoder model.
+2026-05-05 11:54:17 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 11:58:24 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 2 completed shard 1 (1 batches, 246.40s)
+2026-05-05 11:58:24 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 3 (Pipeline 3) on actor 0 for shard 1 (1 batches)
+2026-05-05 11:58:24 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 11:58:24 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:58:26 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:58:26 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:58:26 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:58:26 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:58:26 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:58:26 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 11:58:28 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 11:59:28 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 3 completed shard 1 (1 batches, 60.29s)
+2026-05-05 11:59:28 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 4 (Pipeline 4) on actor 0 for shard 1 (1 batches)
+2026-05-05 11:59:28 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 11:59:28 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 11:59:30 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 11:59:30 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 11:59:30 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 11:59:30 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 11:59:30 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 11:59:30 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for BAAI/bge-reranker-v2-m3, initializing a new CrossEncoder model.
+2026-05-05 11:59:33 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 12:08:11 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 4 completed shard 1 (1 batches, 518.12s)
+2026-05-05 12:08:11 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 5 (Pipeline 5) on actor 0 for shard 1 (1 batches)
+2026-05-05 12:08:11 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 12:08:12 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 12:08:13 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 12:08:13 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 12:08:13 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 12:08:13 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 12:08:13 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 12:08:14 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 12:08:15 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 12:09:52 | Controller | INFO | controller.py:1299 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Pipeline 5 completed shard 1 (1 batches, 96.79s)
+2026-05-05 12:09:52 | Controller | INFO | controller.py:1422 | [exp5-rag-pipeline-search-k-reranker_1:Controller] Scheduling pipeline 6 (Pipeline 6) on actor 0 for shard 1 (1 batches)
+2026-05-05 12:09:52 | QueryProcessingActor-0 | INFO | query_actor.py:169 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Reusing existing inference engine (config hash: b6f37c88)
+2026-05-05 12:09:52 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+2026-05-05 12:09:54 | QueryProcessingActor-0 | INFO | query_actor.py:198 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated embedding function: HuggingFaceEmbeddings
+2026-05-05 12:09:54 | QueryProcessingActor-0 | INFO | query_actor.py:211 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Using CPU-based FAISS for retrieval (avoids GPU memory conflicts)
+2026-05-05 12:09:54 | QueryProcessingActor-0 | INFO | query_actor.py:215 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Deserializing FAISS index for this actor...
+2026-05-05 12:09:54 | QueryProcessingActor-0 | INFO | query_actor.py:230 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Created independent FAISS vector store for this actor
+2026-05-05 12:09:54 | QueryProcessingActor-0 | INFO | query_actor.py:260 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated retriever with search_type=similarity_score_threshold
+2026-05-05 12:09:55 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for BAAI/bge-reranker-v2-m3, initializing a new CrossEncoder model.
+2026-05-05 12:09:57 | QueryProcessingActor-0 | INFO | query_actor.py:277 | [exp5-rag-pipeline-search-k-reranker_1:QueryProcessingActor-0] Recreated RAG spec with retrieval mode
+2026-05-05 12:23:20 | ExperimentUtils | INFO | experiment_utils.py:180 | [exp5-rag-pipeline-search-k-reranker_1:ExperimentUtils] Reset experiment states - marked ongoing pipelines, contexts, and tasks as failed
+2026-05-05 12:23:20 | ExperimentUtils | INFO | experiment_utils.py:188 | [exp5-rag-pipeline-search-k-reranker_1:ExperimentUtils] Experiment marked as cancelled. Ongoing pipelines, contexts, and tasks have been marked as failed.
+2026-05-05 12:23:20 | ExperimentUtils | INFO | experiment_utils.py:154 | [exp5-rag-pipeline-search-k-reranker_1:ExperimentUtils] Experiment exp5-rag-pipeline-search-k-reranker_1 ended
+2026-05-05 12:23:20 | Experiment | INFO | experiment.py:165 | [exp5-rag-pipeline-search-k-reranker_2:Experiment] The previously running experiment exp5-rag-pipeline-search-k-reranker_1 was forcibly ended. Created a new experiment 'exp5-rag-pipeline-search-k-reranker_2' with Experiment ID: 23 at /home/k4he/rapidfireai/rapidfire_experiments/exp5-rag-pipeline-search-k-reranker_2
+2026-05-05 12:23:40 | Experiment | WARNING | metric_rfmetric_manager.py:57 | [exp5-rag-pipeline-search-k-reranker_2:Experiment] Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-05 12:23:40 | Experiment | INFO | experiment.py:210 | [exp5-rag-pipeline-search-k-reranker_2:Experiment] Initialized MetricLogger experiment: exp5-rag-pipeline-search-k-reranker_2
+2026-05-05 12:23:40 | Experiment | INFO | experiment.py:230 | [exp5-rag-pipeline-search-k-reranker_2:Experiment] Starting new dispatcher/api server at 127.0.0.1:8851.
+2026-05-05 12:23:40 | Experiment | INFO | dispatcher.py:1121 | [exp5-rag-pipeline-search-k-reranker_2:Experiment] Started interactive control dispatcher on http://127.0.0.1:8851
+2026-05-05 12:23:40 | Experiment | INFO | dispatcher.py:1122 | [exp5-rag-pipeline-search-k-reranker_2:Experiment] Use dispatcher API to dynamically stop/resume/delete/clone pipelines
+2026-05-05 12:23:44 | Experiment | WARNING | experiment.py:381 | [exp5-rag-pipeline-search-k-reranker_2:Experiment] No GPUs available. Be sure to use external APIs for inference.
+2026-05-05 12:23:44 | Experiment | INFO | experiment.py:383 | [exp5-rag-pipeline-search-k-reranker_2:Experiment] Running multi-config experiment with 4 shard(s), (0.0 GPUs per actor, 8.0 CPUs per actor, 1 actors)
+2026-05-05 12:23:44 | Experiment | INFO | experiment.py:392 | [exp5-rag-pipeline-search-k-reranker_2:Experiment] Reset states of existing pipelines/contexts/tasks (marked as failed)
+2026-05-05 12:23:44 | Controller | INFO | controller.py:895 | [exp5-rag-pipeline-search-k-reranker_2:Controller] Dataset sharded into 4 shard(s). Shard sizes: [12, 11, 11, 11]
+2026-05-05 12:23:44 | Controller | INFO | controller.py:900 | [exp5-rag-pipeline-search-k-reranker_2:Controller] Received 6 pipeline configuration(s)
+2026-05-05 12:23:44 | Controller | INFO | controller.py:309 | [exp5-rag-pipeline-search-k-reranker_2:Controller] Found 1 unique RAG context(s)
+2026-05-05 12:23:44 | Controller | INFO | controller.py:320 | [exp5-rag-pipeline-search-k-reranker_2:Controller] Will build new context b58c7cd8...
+2026-05-05 12:23:44 | Controller | INFO | controller.py:346 | [exp5-rag-pipeline-search-k-reranker_2:Controller] Building 1 context(s) in parallel...
+2026-05-05 12:23:44 | Controller | INFO | controller.py:373 | [exp5-rag-pipeline-search-k-reranker_2:Controller] Creating 1 DocProcessingActor(s) for parallel processing
+2026-05-05 12:23:46 | matplotlib.font_manager | INFO | font_manager.py:1639 | generated new fontManager
+2026-05-05 12:23:46 | Controller | INFO | controller.py:461 | [exp5-rag-pipeline-search-k-reranker_2:Controller] Submitted 1 build task(s) in parallel
