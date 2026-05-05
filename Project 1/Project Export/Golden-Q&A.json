@@ -126,14 +126,14 @@
     ]
   },
   {
-    "question_id": 62,
-    "question": "How do I serialize retrieved documents before passing them to a generator model?",
-    "reference_answer": "To serialize retrieved documents, call the serialize_documents method with batch_docs, a list of Document lists where each inner list contains the retrieved documents for one query. The method returns one formatted document string per query, with retrieved chunks separated by double newlines.",
-    "source_evidence": [
-      {
-        "file": "ragspecs.rst",
-        "lines": [150, 158]
-      }
+      "question_id": 62,
+      "question": "How can a user configure RapidFire AI to log metrics to MLflow, TensorBoard, or Trackio?",
+      "reference_answer": "A user can configure metric logging either from the server command or from Python. From the command line, start the server with 'rapidfireai start --tracking-backends [mlflow | tensorboard | trackio]' and select one or more supported backends. From Python or a notebook, set the corresponding environment variables, such as RF_MLFLOW_ENABLED, RF_TENSORBOARD_ENABLED, and RF_TRACKIO_ENABLED, to 'true'. After the server starts, the dashboard URI is printed and can be opened in a browser to view runs and metrics.",
+      "source_evidence": [
+        {
+          "file": "dashboard.rst",
+          "lines": [5, 31]
+        }
     ]
   },
   {
@@ -159,26 +159,26 @@
   ]
  },
   {
-    "question_id": 65,
-    "question": "What should users do if RapidFire AI runs into port conflicts when starting services?",
-    "reference_answer": "If RapidFire AI runs into port conflicts, users should identify and kill the processes occupying the relevant ports. The documentation gives commands for killing services on port 8852 for mlflow, port 8851 for the dispatcher, and port 8853 for the frontend server.",
-    "source_evidence": [
-      {
-        "file": "troubleshooting.rst",
-        "lines": [41, 50]
-      }
+      "question_id": 65,
+      "question": "How do you make the RapidFire AI dashboard show the latest metric updates and customize run colors?",
+      "reference_answer": "To view the latest metric updates in the RapidFire AI dashboard, open the Chart tab and refresh the browser page so the metrics reader can pull the newest entries from the metrics files. To customize run colors, click the color circle next to the run number in the Run Name column. A color palette will appear, and you can choose a different color for that run.",
+      "source_evidence": [
+        {
+          "file": "dashboard.rst",
+          "lines": [61, 81]
+        }
     ]
   },
 
 
   {
     "question_id": 66,
-    "question": "What is the difference between RapidFire AI's adaptive execution engine and traditional sequential execution for multi-config experiments?",
-    "reference_answer": "Traditional sequential execution runs one configuration at a time over the full dataset before moving to the next, delaying feedback on later configs. In contrast, RapidFire AI's adaptive execution engine shards the dataset into chunks and schedules all configurations across shards in a cyclic manner. This allows users to observe learning behavior for all configs early and enables concurrent progress across configurations. The approach improves efficiency and provides faster insight compared to strictly sequential workflows.",
+    "question": "What is the difference between providing instructions and instructions_file_path in RFPromptManager?",
+    "reference_answer": "In RFPromptManager, the instructions parameter directly provides the main instruction string that guides the generator's behavior and defines the task or assistant role. In contrast, instructions_file_path provides a path to a file containing the instructions, which is useful when the instructions are very long. Either instructions or instructions_file_path must be provided, so they serve the same purpose of supplying prompt instructions but differ in whether the instruction content is passed directly as a string or loaded from a file.",
     "source_evidence": [
       {
-        "file": "difference.rst",
-        "lines": [1, 29]
+        "file": "promptothers.rst",
+        "lines": [16, 20]
       }
     ]
   },
