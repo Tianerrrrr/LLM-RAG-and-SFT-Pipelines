@@ -1,0 +1,1 @@
+uv run "/home/k4he/CSE234-Group-Project-Repository/Project 1/Project Export/main.py" --input "/home/k4he/CSE234-Group-Project-Repository/Project 1/Project Export/validation-set-golden-qa-pairs.json" --output "/home/k4he/CSE234-Group-Project-Repository/Project 1/Project Export/rag-result-main.json"
