@@ -1,0 +1,767 @@
+2026-05-28 19:35:22 | exp1-sanity-check_7 | experiment | INFO | experiment.py:104 | An experiment with the same name already exists. Created a new experiment 'exp1-sanity-check_7' with Experiment ID: 8 and Metric Experiment ID: 8 at /home/k4he/rapidfireai/rapidfire_experiments/exp1-sanity-check_7
+2026-05-28 19:35:22 | exp1-sanity-check_7 | experiment | INFO | experiment.py:106 | Running RapidFire AI version 0.15.2
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | DEBUG | controller.py:67 | Found 1 workers/GPUs.
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | DEBUG | controller.py:95 | Controller initialized
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | DEBUG | controller.py:594 | Set experiment task to Create Models.
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | DEBUG | controller.py:607 | Saved datasets to /home/k4he/rapidfireai/rapidfire_experiments/exp1-sanity-check_7/datasets.dill
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | INFO | controller.py:613 | Set seed to 42
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | INFO | metric_rfmetric_manager.py:141 | Created MLflow run: 83404fb280c340d580251949d30e8bdc, 1
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 1.
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | INFO | metric_rfmetric_manager.py:141 | Created MLflow run: c3346c6d4b3f43d194a401cde59c2ec6, 2
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 2.
+2026-05-28 19:35:24 | exp1-sanity-check_7 | controller | INFO | metric_rfmetric_manager.py:141 | Created MLflow run: b8e1f0a26d1e451caf179e13c44b1e48, 3
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 3.
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | INFO | metric_rfmetric_manager.py:141 | Created MLflow run: aad502f505f34c098bfaa9d2f0712877, 4
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 4.
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | INFO | controller.py:220 | Created 4 runs - 
+{   1: {   'additional_kwargs.generation_config.max_new_tokens': 256,
+           'additional_kwargs.generation_config.repetition_penalty': 1.05,
+           'additional_kwargs.generation_config.temperature': 0.8,
+           'additional_kwargs.generation_config.top_k': 30,
+           'additional_kwargs.generation_config.top_p': 0.9,
+           'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 16,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 8,
+           'peft_params.target_modules': ['q_proj', 'v_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'steps',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_steps': 32,
+           'training_args.per_device_eval_batch_size': 4,
+           'training_args.per_device_train_batch_size': 4},
+    2: {   'additional_kwargs.generation_config.max_new_tokens': 256,
+           'additional_kwargs.generation_config.repetition_penalty': 1.05,
+           'additional_kwargs.generation_config.temperature': 0.8,
+           'additional_kwargs.generation_config.top_k': 30,
+           'additional_kwargs.generation_config.top_p': 0.9,
+           'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'steps',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_steps': 32,
+           'training_args.per_device_eval_batch_size': 4,
+           'training_args.per_device_train_batch_size': 4},
+    3: {   'additional_kwargs.generation_config.max_new_tokens': 256,
+           'additional_kwargs.generation_config.repetition_penalty': 1.05,
+           'additional_kwargs.generation_config.temperature': 0.8,
+           'additional_kwargs.generation_config.top_k': 30,
+           'additional_kwargs.generation_config.top_p': 0.9,
+           'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-1.7B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 16,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 8,
+           'peft_params.target_modules': ['q_proj', 'v_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'steps',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_steps': 32,
+           'training_args.per_device_eval_batch_size': 4,
+           'training_args.per_device_train_batch_size': 4},
+    4: {   'additional_kwargs.generation_config.max_new_tokens': 256,
+           'additional_kwargs.generation_config.repetition_penalty': 1.05,
+           'additional_kwargs.generation_config.temperature': 0.8,
+           'additional_kwargs.generation_config.top_k': 30,
+           'additional_kwargs.generation_config.top_p': 0.9,
+           'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-1.7B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'steps',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_steps': 32,
+           'training_args.per_device_eval_batch_size': 4,
+           'training_args.per_device_train_batch_size': 4}}
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | DEBUG | controller.py:223 | Got 4 runs for Initial.
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | DEBUG | controller.py:227 | Completed creating models.
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | DEBUG | controller.py:625 | Created models.
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | DEBUG | controller.py:631 | Set experiment task to Training and Validation.
+2026-05-28 19:35:25 | exp1-sanity-check_7 | worker_manager | DEBUG | worker_manager.py:115 | Creating 1 worker processes...
+2026-05-28 19:35:25 | exp1-sanity-check_7 | worker_manager | DEBUG | worker_manager.py:121 | Starting worker processes in process group 1586
+2026-05-28 19:35:25 | exp1-sanity-check_7 | worker_manager | DEBUG | worker_manager.py:149 | Started Worker 0 with PID 18846
+2026-05-28 19:35:25 | exp1-sanity-check_7 | worker_manager | INFO | worker_manager.py:156 | Started 1 worker processes successfully
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | DEBUG | controller.py:637 | Created 1 workers.
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | INFO | controller.py:659 | Starting Training and Validation
+2026-05-28 19:35:25 | exp1-sanity-check_7 | controller | DEBUG | controller.py:886 | Scheduled run 4 on workers (0,) for chunk 0
+2026-05-28 19:35:42 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:157 | Worker 0 initialized with PID 18846
+2026-05-28 19:35:42 | exp1-sanity-check_7 | worker_0 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
+2026-05-28 19:35:42 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:192 | Loaded datasets
+2026-05-28 19:35:42 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 4
+2026-05-28 19:35:42 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 4 with chunk 0
+2026-05-28 19:36:41 | exp1-sanity-check_7 | worker-0-shm | DEBUG | shm_manager.py:348 | Saved base_model for run Qwen/Qwen3-1.7B
+2026-05-28 19:37:18 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 4 on chunk 0
+2026-05-28 19:37:20 | exp1-sanity-check_7 | worker_0 | ERROR | worker.py:524 | Error during training for run 4: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 1.73 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.63 GiB memory in use. Of the allocated memory 19.64 GiB is allocated by PyTorch, and 1.70 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-05-28 19:37:21 | exp1-sanity-check_7 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 4 and chunk 0: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 1.73 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.63 GiB memory in use. Of the allocated memory 19.64 GiB is allocated by PyTorch, and 1.70 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 178
+               └ <function _main at 0x7fa859a4ade0>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7fa859b35120>
+           └ <Process name='Process-16' parent=1586 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7fa859b34680>
+    └ <Process name='Process-16' parent=1586 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-16' parent=1586 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7fa5e85f8b60>, <AcquirerProxy object, typeid 'Lock' at 0x7fa5c4af7d70>, <Event at 0...
+    │    │        └ <Process name='Process-16' parent=1586 started>
+    │    └ <function worker_process_target at 0x7fa7ab6e6660>
+    └ <Process name='Process-16' parent=1586 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7fa5c4b69ee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7fa859a2f290>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7fa5c4b69e40>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7fa859a2f290>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 387, in run_fit
+    trainer_instance.train()
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           └ functools.partial(<bound method Trainer._inner_training_loop of <rapidfireai.fit.ml.trainer.create_rf_trainer.<locals>.RFTrai...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   │    │             │      │       └ tensor(37, device='cuda:0')
+                   │    │             │      └ {'input_ids': tensor([[151644,   8948,    198,  ..., 151643, 151643, 151643],
+                   │    │             │                [151644,   8948,    198,  ...,  28617, ...
+                   │    │             └ PeftModel(
+                   │    │                 (base_model): LoraModel(
+                   │    │                   (model): Qwen3ForCausalLM(
+                   │    │                     (model): Qwen3Model(
+                   │    │                       (embed_tokens): Embed...
+                   │    └ <function SFTTrainer.training_step at 0x7fa5eac62840>
+                   └ <rapidfireai.fit.ml.trainer.create_rf_trainer.<locals>.RFTrainer object at 0x7fa56ddc3980>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 904, in training_step
+    return super().training_step(*args, **kwargs)
+                                  │       └ {}
+                                  └ (PeftModel(
+                                      (base_model): LoraModel(
+                                        (model): Qwen3ForCausalLM(
+                                          (model): Qwen3Model(
+                                            (embed_tokens): Embe...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 4020, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+           │    │            │      │                          └ tensor(37, device='cuda:0')
+           │    │            │      └ {'input_ids': tensor([[151644,   8948,    198,  ..., 151643, 151643, 151643],
+           │    │            │                [151644,   8948,    198,  ...,  28617, ...
+           │    │            └ PeftModel(
+           │    │                (base_model): LoraModel(
+           │    │                  (model): Qwen3ForCausalLM(
+           │    │                    (model): Qwen3Model(
+           │    │                      (embed_tokens): Embed...
+           │    └ <function SFTTrainer.compute_loss at 0x7fa5eac627a0>
+           └ <rapidfireai.fit.ml.trainer.create_rf_trainer.<locals>.RFTrainer object at 0x7fa56ddc3980>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 876, in compute_loss
+    shift_logits = outputs.logits[..., :-1, :].contiguous()
+                   │       └ tensor([[[ 4.9062e+00,  6.0000e+00,  7.0000e+00,  ...,  5.6641e-01,
+                   │                    5.6641e-01,  5.6641e-01],
+                   │                  [-4.3438e+0...
+                   └ CausalLMOutputWithPast(loss=tensor(5.7949, device='cuda:0', grad_fn=<MulBackward0>), logits=tensor([[[ 4.9062e+00,  6.0000e+0...
+
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 1.73 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.63 GiB memory in use. Of the allocated memory 19.64 GiB is allocated by PyTorch, and 1.70 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-05-28 19:37:22 | exp1-sanity-check_7 | controller-shm | WARNING | shm_manager.py:492 | Model '4' not found in shared memory during delete
+2026-05-28 19:37:22 | exp1-sanity-check_7 | controller | ERROR | controller.py:788 | Run 4 has failed: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 1.73 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.63 GiB memory in use. Of the allocated memory 19.64 GiB is allocated by PyTorch, and 1.70 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)Traceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 387, in run_fit
+    trainer_instance.train()
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 904, in training_step
+    return super().training_step(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 4020, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 876, in compute_loss
+    shift_logits = outputs.logits[..., :-1, :].contiguous()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 1.73 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.63 GiB memory in use. Of the allocated memory 19.64 GiB is allocated by PyTorch, and 1.70 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+2026-05-28 19:37:22 | exp1-sanity-check_7 | controller | DEBUG | controller.py:789 | Removed run 4 from scheduler
+2026-05-28 19:37:22 | exp1-sanity-check_7 | controller | DEBUG | controller.py:886 | Scheduled run 2 on workers (0,) for chunk 0
+2026-05-28 19:37:22 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 2
+2026-05-28 19:37:22 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 2 with chunk 0
+2026-05-28 19:37:58 | exp1-sanity-check_7 | worker-0-shm | DEBUG | shm_manager.py:348 | Saved base_model for run Qwen/Qwen3-0.6B
+2026-05-28 19:38:13 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 2 on chunk 0
+2026-05-28 19:38:13 | exp1-sanity-check_7 | worker_0 | ERROR | worker.py:524 | Error during training for run 2: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 23.60 GiB of which 18.88 MiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 23.34 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 60.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-05-28 19:38:14 | exp1-sanity-check_7 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 2 and chunk 0: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 23.60 GiB of which 18.88 MiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 23.34 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 60.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 178
+               └ <function _main at 0x7fa859a4ade0>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7fa859b35120>
+           └ <Process name='Process-16' parent=1586 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7fa859b34680>
+    └ <Process name='Process-16' parent=1586 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-16' parent=1586 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7fa5e85f8b60>, <AcquirerProxy object, typeid 'Lock' at 0x7fa5c4af7d70>, <Event at 0...
+    │    │        └ <Process name='Process-16' parent=1586 started>
+    │    └ <function worker_process_target at 0x7fa7ab6e6660>
+    └ <Process name='Process-16' parent=1586 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7fa5c4b69ee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7fa859a2f290>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7fa5c4b69e40>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7fa859a2f290>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 387, in run_fit
+    trainer_instance.train()
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           └ functools.partial(<bound method Trainer._inner_training_loop of <rapidfireai.fit.ml.trainer.create_rf_trainer.<locals>.RFTrai...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   │    │             │      │       └ tensor(0, device='cuda:0')
+                   │    │             │      └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+                   │    │             │                [151644,   8948,    198,  ...,  28617, ...
+                   │    │             └ PeftModel(
+                   │    │                 (base_model): LoraModel(
+                   │    │                   (model): Qwen3ForCausalLM(
+                   │    │                     (model): Qwen3Model(
+                   │    │                       (embed_tokens): Embed...
+                   │    └ <function SFTTrainer.training_step at 0x7fa5eac62840>
+                   └ <rapidfireai.fit.ml.trainer.create_rf_trainer.<locals>.RFTrainer object at 0x7fa4550a2420>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 904, in training_step
+    return super().training_step(*args, **kwargs)
+                                  │       └ {}
+                                  └ (PeftModel(
+                                      (base_model): LoraModel(
+                                        (model): Qwen3ForCausalLM(
+                                          (model): Qwen3Model(
+                                            (embed_tokens): Embe...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 4020, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+           │    │            │      │                          └ tensor(0, device='cuda:0')
+           │    │            │      └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │    │            │                [151644,   8948,    198,  ...,  28617, ...
+           │    │            └ PeftModel(
+           │    │                (base_model): LoraModel(
+           │    │                  (model): Qwen3ForCausalLM(
+           │    │                    (model): Qwen3Model(
+           │    │                      (embed_tokens): Embed...
+           │    └ <function SFTTrainer.compute_loss at 0x7fa5eac627a0>
+           └ <rapidfireai.fit.ml.trainer.create_rf_trainer.<locals>.RFTrainer object at 0x7fa4550a2420>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 858, in compute_loss
+    (loss, outputs) = super().compute_loss(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 4110, in compute_loss
+    outputs = model(**inputs)
+              │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+              │                 [151644,   8948,    198,  ...,  28617, ...
+              └ PeftModel(
+                  (base_model): LoraModel(
+                    (model): Qwen3ForCausalLM(
+                      (model): Qwen3Model(
+                        (embed_tokens): Embed...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           │    │           │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │    │           │                 [151644,   8948,    198,  ...,  28617, ...
+           │    │           └ ()
+           │    └ <function Module._call_impl at 0x7fa6a8098ae0>
+           └ PeftModel(
+               (base_model): LoraModel(
+                 (model): Qwen3ForCausalLM(
+                   (model): Qwen3Model(
+                     (embed_tokens): Embed...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           │             │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │             │                 [151644,   8948,    198,  ...,  28617, ...
+           │             └ ()
+           └ <bound method convert_outputs_to_fp32.<locals>.forward of PeftModel(
+               (base_model): LoraModel(
+                 (model): Qwen3ForCausalLM...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/accelerate/utils/operations.py", line 823, in forward
+    return model_forward(*args, **kwargs)
+           │              │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │              │                 [151644,   8948,    198,  ...,  28617, ...
+           │              └ (PeftModel(
+           │                  (base_model): LoraModel(
+           │                    (model): Qwen3ForCausalLM(
+           │                      (model): Qwen3Model(
+           │                        (embed_tokens): Embe...
+           └ <accelerate.utils.operations.ConvertOutputsToFp32 object at 0x7fa31c310a10>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/accelerate/utils/operations.py", line 811, in __call__
+    return convert_to_fp32(self.model_forward(*args, **kwargs))
+           │               │    │              │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │               │    │              │                 [151644,   8948,    198,  ...,  28617, ...
+           │               │    │              └ (PeftModel(
+           │               │    │                  (base_model): LoraModel(
+           │               │    │                    (model): Qwen3ForCausalLM(
+           │               │    │                      (model): Qwen3Model(
+           │               │    │                        (embed_tokens): Embe...
+           │               │    └ <function PeftModel.forward at 0x7fa454f15a80>
+           │               └ <accelerate.utils.operations.ConvertOutputsToFp32 object at 0x7fa31c310a10>
+           └ <function convert_to_fp32 at 0x7fa5f43a56c0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/amp/autocast_mode.py", line 44, in decorate_autocast
+    return func(*args, **kwargs)
+           │     │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │     │                 [151644,   8948,    198,  ...,  28617, ...
+           │     └ (PeftModel(
+           │         (base_model): LoraModel(
+           │           (model): Qwen3ForCausalLM(
+           │             (model): Qwen3Model(
+           │               (embed_tokens): Embe...
+           └ <function PeftModel.forward at 0x7fa5f17ed080>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/peft/peft_model.py", line 945, in forward
+    return self.get_base_model()(*args, **kwargs)
+           │    │                 │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │    │                 │                 [151644,   8948,    198,  ...,  28617, ...
+           │    │                 └ ()
+           │    └ <function PeftModel.get_base_model at 0x7fa5f17ed3a0>
+           └ PeftModel(
+               (base_model): LoraModel(
+                 (model): Qwen3ForCausalLM(
+                   (model): Qwen3Model(
+                     (embed_tokens): Embed...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           │    │           │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │    │           │                 [151644,   8948,    198,  ...,  28617, ...
+           │    │           └ ()
+           │    └ <function Module._call_impl at 0x7fa6a8098ae0>
+           └ Qwen3ForCausalLM(
+               (model): Qwen3Model(
+                 (embed_tokens): Embedding(151936, 1024)
+                 (layers): ModuleList(
+                   (0-27): ...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           │             │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │             │                 [151644,   8948,    198,  ...,  28617, ...
+           │             └ ()
+           └ <bound method Qwen3ForCausalLM.forward of Qwen3ForCausalLM(
+               (model): Qwen3Model(
+                 (embed_tokens): Embedding(151936, 1024...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             │    │      │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+             │    │      │                 [151644,   8948,    198,  ...,  28617, ...
+             │    │      └ ()
+             │    └ Qwen3ForCausalLM(
+             │        (model): Qwen3Model(
+             │          (embed_tokens): Embedding(151936, 1024)
+             │          (layers): ModuleList(
+             │            (0-27): ...
+             └ <function Qwen3ForCausalLM.forward at 0x7fa5c49e8cc0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 480, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       └ Qwen3ForCausalLM(
+                                           (model): Qwen3Model(
+                                             (embed_tokens): Embedding(151936, 1024)
+                                             (layers): ModuleList(
+                                               (0-27): ...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           │    │           │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │    │           │                 [151644,   8948,    198,  ...,  28617, ...
+           │    │           └ ()
+           │    └ <function Module._call_impl at 0x7fa6a8098ae0>
+           └ Qwen3Model(
+               (embed_tokens): Embedding(151936, 1024)
+               (layers): ModuleList(
+                 (0-27): 28 x Qwen3DecoderLayer(
+                   (self...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           │             │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │             │                 [151644,   8948,    198,  ...,  28617, ...
+           │             └ ()
+           └ <bound method Qwen3Model.forward of Qwen3Model(
+               (embed_tokens): Embedding(151936, 1024)
+               (layers): ModuleList(
+                 (0-27):...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/utils/generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              │    │      │       └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+              │    │      │                 [151644,   8948,    198,  ...,  28617, ...
+              │    │      └ ()
+              │    └ Qwen3Model(
+              │        (embed_tokens): Embedding(151936, 1024)
+              │        (layers): ModuleList(
+              │          (0-27): 28 x Qwen3DecoderLayer(
+              │            (self...
+              └ <function Qwen3Model.forward at 0x7fa5c49e8680>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 410, in forward
+    hidden_states = decoder_layer(
+                    └ Qwen3DecoderLayer(
+                        (self_attn): Qwen3Attention(
+                          (q_proj): lora.Linear(
+                            (base_layer): Linear(in_features=1024, out...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+                             │       └ {'attention_mask': None, 'position_ids': tensor([[   0,    1,    2,  ..., 1021, 1022, 1023]], device='cuda:0'), 'past_key_val...
+                             └ (tensor([[[ 2.2750e+01,  4.5600e+02, -2.9688e+00,  ..., -1.4844e+00,
+                                         -3.9219e+00, -4.7188e+00],
+                                        [-1.8457e-...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           │    │           │       └ {'attention_mask': None, 'position_ids': tensor([[   0,    1,    2,  ..., 1021, 1022, 1023]], device='cuda:0'), 'past_key_val...
+           │    │           └ (tensor([[[ 2.2750e+01,  4.5600e+02, -2.9688e+00,  ..., -1.4844e+00,
+           │    │                       -3.9219e+00, -4.7188e+00],
+           │    │                      [-1.8457e-...
+           │    └ <function Module._call_impl at 0x7fa6a8098ae0>
+           └ Qwen3DecoderLayer(
+               (self_attn): Qwen3Attention(
+                 (q_proj): lora.Linear(
+                   (base_layer): Linear(in_features=1024, out...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           │             │       └ {'attention_mask': None, 'position_ids': tensor([[   0,    1,    2,  ..., 1021, 1022, 1023]], device='cuda:0'), 'past_key_val...
+           │             └ (tensor([[[ 2.2750e+01,  4.5600e+02, -2.9688e+00,  ..., -1.4844e+00,
+           │                         -3.9219e+00, -4.7188e+00],
+           │                        [-1.8457e-...
+           └ <bound method Qwen3DecoderLayer.forward of Qwen3DecoderLayer(
+               (self_attn): Qwen3Attention(
+                 (q_proj): lora.Linear(
+                  ...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 172, in wrapped_func
+    return func(*args, **kwargs)
+           │     │       └ {'attention_mask': None, 'position_ids': tensor([[   0,    1,    2,  ..., 1021, 1022, 1023]], device='cuda:0'), 'past_key_val...
+           │     └ (Qwen3DecoderLayer(
+           │         (self_attn): Qwen3Attention(
+           │           (q_proj): lora.Linear(
+           │             (base_layer): Linear(in_features=1024, ou...
+           └ <function Qwen3DecoderLayer.forward at 0x7fa5c49e8180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 275, in forward
+    hidden_states = self.mlp(hidden_states)
+                    │        └ tensor([[[ 1.0986e-01,  2.9373e-04, -1.6479e-02,  ..., -7.3242e-03,
+                    │                    -2.0508e-02, -2.4536e-02],
+                    │                   [-3.7109e-0...
+                    └ Qwen3DecoderLayer(
+                        (self_attn): Qwen3Attention(
+                          (q_proj): lora.Linear(
+                            (base_layer): Linear(in_features=1024, out...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           │    │           │       └ {}
+           │    │           └ (tensor([[[ 1.0986e-01,  2.9373e-04, -1.6479e-02,  ..., -7.3242e-03,
+           │    │                       -2.0508e-02, -2.4536e-02],
+           │    │                      [-3.7109e-...
+           │    └ <function Module._call_impl at 0x7fa6a8098ae0>
+           └ Qwen3MLP(
+               (gate_proj): Linear(in_features=1024, out_features=3072, bias=False)
+               (up_proj): Linear(in_features=1024, out_fe...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           │             │       └ {}
+           │             └ (tensor([[[ 1.0986e-01,  2.9373e-04, -1.6479e-02,  ..., -7.3242e-03,
+           │                         -2.0508e-02, -2.4536e-02],
+           │                        [-3.7109e-...
+           └ <bound method Qwen3MLP.forward of Qwen3MLP(
+               (gate_proj): Linear(in_features=1024, out_features=3072, bias=False)
+               (up_proj...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 82, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+                │              │           │              │     │            └ tensor([[[ 1.0986e-01,  2.9373e-04, -1.6479e-02,  ..., -7.3242e-03,
+                │              │           │              │     │                        -2.0508e-02, -2.4536e-02],
+                │              │           │              │     │                       [-3.7109e-0...
+                │              │           │              │     └ Qwen3MLP(
+                │              │           │              │         (gate_proj): Linear(in_features=1024, out_features=3072, bias=False)
+                │              │           │              │         (up_proj): Linear(in_features=1024, out_fe...
+                │              │           │              └ tensor([[[ 1.0986e-01,  2.9373e-04, -1.6479e-02,  ..., -7.3242e-03,
+                │              │           │                          -2.0508e-02, -2.4536e-02],
+                │              │           │                         [-3.7109e-0...
+                │              │           └ Qwen3MLP(
+                │              │               (gate_proj): Linear(in_features=1024, out_features=3072, bias=False)
+                │              │               (up_proj): Linear(in_features=1024, out_fe...
+                │              └ Qwen3MLP(
+                │                  (gate_proj): Linear(in_features=1024, out_features=3072, bias=False)
+                │                  (up_proj): Linear(in_features=1024, out_fe...
+                └ Qwen3MLP(
+                    (gate_proj): Linear(in_features=1024, out_features=3072, bias=False)
+                    (up_proj): Linear(in_features=1024, out_fe...
+
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 23.60 GiB of which 18.88 MiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 23.34 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 60.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-05-28 19:38:15 | exp1-sanity-check_7 | controller-shm | WARNING | shm_manager.py:492 | Model '2' not found in shared memory during delete
+2026-05-28 19:38:15 | exp1-sanity-check_7 | controller | ERROR | controller.py:788 | Run 2 has failed: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 23.60 GiB of which 18.88 MiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 23.34 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 60.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)Traceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 387, in run_fit
+    trainer_instance.train()
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 904, in training_step
+    return super().training_step(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 4020, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 858, in compute_loss
+    (loss, outputs) = super().compute_loss(
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 4110, in compute_loss
+    outputs = model(**inputs)
+              ^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/accelerate/utils/operations.py", line 823, in forward
+    return model_forward(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/accelerate/utils/operations.py", line 811, in __call__
+    return convert_to_fp32(self.model_forward(*args, **kwargs))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/amp/autocast_mode.py", line 44, in decorate_autocast
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/peft/peft_model.py", line 945, in forward
+    return self.get_base_model()(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 480, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/utils/generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 410, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 172, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 275, in forward
+    hidden_states = self.mlp(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 82, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 23.60 GiB of which 18.88 MiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 23.34 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 60.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+2026-05-28 19:38:15 | exp1-sanity-check_7 | controller | DEBUG | controller.py:789 | Removed run 2 from scheduler
+2026-05-28 19:38:15 | exp1-sanity-check_7 | controller | DEBUG | controller.py:886 | Scheduled run 3 on workers (0,) for chunk 0
+2026-05-28 19:38:15 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 3
+2026-05-28 19:38:15 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 3 with chunk 0
+2026-05-28 19:38:33 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 3 on chunk 0
+2026-05-28 19:38:34 | exp1-sanity-check_7 | worker_0 | ERROR | worker.py:524 | Error during training for run 3: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 2.15 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.21 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 65.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-05-28 19:38:35 | exp1-sanity-check_7 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 3 and chunk 0: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 2.15 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.21 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 65.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 178
+               └ <function _main at 0x7fa859a4ade0>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7fa859b35120>
+           └ <Process name='Process-16' parent=1586 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7fa859b34680>
+    └ <Process name='Process-16' parent=1586 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-16' parent=1586 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7fa5e85f8b60>, <AcquirerProxy object, typeid 'Lock' at 0x7fa5c4af7d70>, <Event at 0...
+    │    │        └ <Process name='Process-16' parent=1586 started>
+    │    └ <function worker_process_target at 0x7fa7ab6e6660>
+    └ <Process name='Process-16' parent=1586 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7fa5c4b69ee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7fa859a2f290>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7fa5c4b69e40>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7fa859a2f290>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 387, in run_fit
+    trainer_instance.train()
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           └ functools.partial(<bound method Trainer._inner_training_loop of <rapidfireai.fit.ml.trainer.create_rf_trainer.<locals>.RFTrai...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   │    │             │      │       └ tensor(0, device='cuda:0')
+                   │    │             │      └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+                   │    │             │                [151644,   8948,    198,  ...,  28617, ...
+                   │    │             └ PeftModel(
+                   │    │                 (base_model): LoraModel(
+                   │    │                   (model): Qwen3ForCausalLM(
+                   │    │                     (model): Qwen3Model(
+                   │    │                       (embed_tokens): Embed...
+                   │    └ <function SFTTrainer.training_step at 0x7fa5eac62840>
+                   └ <rapidfireai.fit.ml.trainer.create_rf_trainer.<locals>.RFTrainer object at 0x7fa45467e900>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 904, in training_step
+    return super().training_step(*args, **kwargs)
+                                  │       └ {}
+                                  └ (PeftModel(
+                                      (base_model): LoraModel(
+                                        (model): Qwen3ForCausalLM(
+                                          (model): Qwen3Model(
+                                            (embed_tokens): Embe...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 4020, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+           │    │            │      │                          └ tensor(0, device='cuda:0')
+           │    │            │      └ {'input_ids': tensor([[151644,   8948,    198,  ...,   8104,     11,    350],
+           │    │            │                [151644,   8948,    198,  ...,  28617, ...
+           │    │            └ PeftModel(
+           │    │                (base_model): LoraModel(
+           │    │                  (model): Qwen3ForCausalLM(
+           │    │                    (model): Qwen3Model(
+           │    │                      (embed_tokens): Embed...
+           │    └ <function SFTTrainer.compute_loss at 0x7fa5eac627a0>
+           └ <rapidfireai.fit.ml.trainer.create_rf_trainer.<locals>.RFTrainer object at 0x7fa45467e900>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 876, in compute_loss
+    shift_logits = outputs.logits[..., :-1, :].contiguous()
+                   │       └ tensor([[[ 4.9062,  6.0000,  7.0000,  ...,  0.5664,  0.5664,  0.5664],
+                   │                  [-4.3438, -3.7344,  0.6914,  ..., -1.1641, -1...
+                   └ CausalLMOutputWithPast(loss=tensor(nan, device='cuda:0', grad_fn=<MulBackward0>), logits=tensor([[[ 4.9062,  6.0000,  7.0000,...
+
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 2.15 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.21 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 65.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-05-28 19:38:36 | exp1-sanity-check_7 | controller-shm | WARNING | shm_manager.py:492 | Model '3' not found in shared memory during delete
+2026-05-28 19:38:36 | exp1-sanity-check_7 | controller | ERROR | controller.py:788 | Run 3 has failed: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 2.15 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.21 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 65.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)Traceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 387, in run_fit
+    trainer_instance.train()
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 904, in training_step
+    return super().training_step(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/trainer.py", line 4020, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/trl/trainer/sft_trainer.py", line 876, in compute_loss
+    shift_logits = outputs.logits[..., :-1, :].contiguous()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.60 GiB of which 2.15 GiB is free. Process 1586 has 226.00 MiB memory in use. Including non-PyTorch memory, this process has 21.21 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 65.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+2026-05-28 19:38:36 | exp1-sanity-check_7 | controller | DEBUG | controller.py:789 | Removed run 3 from scheduler
+2026-05-28 19:38:36 | exp1-sanity-check_7 | controller | DEBUG | controller.py:886 | Scheduled run 1 on workers (0,) for chunk 0
+2026-05-28 19:38:36 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 1
+2026-05-28 19:38:36 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 1 with chunk 0
+2026-05-28 19:38:48 | exp1-sanity-check_7 | worker_0 | DEBUG | worker_manager.py:46 | Worker 0 interrupted
+2026-05-28 19:38:48 | exp1-sanity-check_7 | worker_0 | INFO | worker_manager.py:50 | Worker 0 process exiting
+2026-05-28 19:38:48 | exp1-sanity-check_7 | worker_0 | DEBUG | worker.py:712 | Worker 0 shutdown requested
+2026-05-28 19:41:00 | exp1-sanity-check_7 | exp1-sanity-check_7 | INFO | experiment_utils.py:270 | Task Training and Validation cancelled
+2026-05-28 19:41:00 | exp1-sanity-check_7 | exp1-sanity-check_7 | DEBUG | experiment_utils.py:271 | Reset experiment states and set current experiment task to idle
+2026-05-28 19:41:00 | exp1-sanity-check_7 | exp1-sanity-check_7 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
+2026-05-28 19:41:00 | exp1-sanity-check_7 | exp1-sanity-check_7 | INFO | metric_mlflow_manager.py:133 | No active MLflow run to clear
+2026-05-28 19:41:00 | exp1-sanity-check_7 | exp1-sanity-check_7 | INFO | experiment_utils.py:240 | Experiment exp1-sanity-check_7 ended

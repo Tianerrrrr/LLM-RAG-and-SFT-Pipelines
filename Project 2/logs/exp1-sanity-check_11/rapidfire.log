@@ -1,0 +1,6 @@
+2026-05-28 20:40:59 | exp1-sanity-check_11 | experiment | INFO | experiment.py:104 | An experiment with the same name already exists. Created a new experiment 'exp1-sanity-check_11' with Experiment ID: 12 and Metric Experiment ID: 12 at /home/k4he/rapidfireai/rapidfire_experiments/exp1-sanity-check_11
+2026-05-28 20:40:59 | exp1-sanity-check_11 | experiment | INFO | experiment.py:106 | Running RapidFire AI version 0.15.2
+2026-05-28 20:46:32 | exp1-sanity-check_11 | exp1-sanity-check_11 | DEBUG | experiment_utils.py:271 | Reset experiment states and set current experiment task to idle
+2026-05-28 20:46:32 | exp1-sanity-check_11 | exp1-sanity-check_11 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
+2026-05-28 20:46:32 | exp1-sanity-check_11 | exp1-sanity-check_11 | INFO | metric_mlflow_manager.py:133 | No active MLflow run to clear
+2026-05-28 20:46:32 | exp1-sanity-check_11 | exp1-sanity-check_11 | INFO | experiment_utils.py:240 | Experiment exp1-sanity-check_11 ended

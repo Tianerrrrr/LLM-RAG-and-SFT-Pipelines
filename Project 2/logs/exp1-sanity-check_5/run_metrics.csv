@@ -1,5 +1,0 @@
-experiment_name,run_id,global_step,epoch,lora_r,lora_alpha,lora_target_modules,leaderboard,table_score,column_score,precision_t,recall_t,f1_t,precision_c,recall_c,f1_c,eval_loss,eval_mean_token_accuracy,eval_runtime,eval_samples_per_second,eval_steps_per_second,eval_num_tokens,train_loss
-exp1-sanity-check_5,1,4,0.05263157894736842,8,16,"v_proj,q_proj",0.0156,0.0,0.0312,0.0,0.0,0.0,0.0312,0.0312,0.0312,,0.2615443542599678,1.2996,24.623,6.156,16106.0,0.3411943018436432
-exp1-sanity-check_5,2,4,0.05263157894736842,32,64,"k_proj,v_proj,o_proj,q_proj",0.0156,0.0,0.0312,0.0,0.0,0.0,0.0312,0.0312,0.0312,,0.27288367599248886,1.3978,22.894,5.723,16106.0,0.3411943018436432
-exp1-sanity-check_5,3,4,0.05263157894736842,8,16,"v_proj,q_proj",0.0156,0.0,0.0312,0.0,0.0,0.0,0.0312,0.0312,0.0312,,0.26385916769504547,1.2934,24.74,6.185,16106.0,0.3411943018436432
-exp1-sanity-check_5,4,4,0.05263157894736842,32,64,"k_proj,v_proj,o_proj,q_proj",0.0156,0.0,0.0312,0.0,0.0,0.0,0.0312,0.0312,0.0312,,0.26385916769504547,1.3888,23.042,5.761,16106.0,0.3411943018436432

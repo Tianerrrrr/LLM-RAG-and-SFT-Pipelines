@@ -1,0 +1,54 @@
+2026-05-28 20:06:03 | exp1-sanity-check_9 | worker_0 | INFO | worker.py:644 | {'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.687500000000001e-05, 'num_tokens': 2048.0, 'mean_token_accuracy': 0.0, 'epoch': 0.02666666666666667}
+{'loss': 4.8502, 'grad_norm': 23.187192916870117, 'learning_rate': 9.062500000000001e-05, 'num_tokens': 3286.0, 'mean_token_accuracy': 0.5091575235128403, 'epoch': 0.05333333333333334}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 8.4375e-05, 'num_tokens': 5334.0, 'mean_token_accuracy': 0.0, 'epoch': 0.08}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 7.8125e-05, 'num_tokens': 7382.0, 'mean_token_accuracy': 0.0, 'epoch': 0.10666666666666667}
+{'loss': 0.9013, 'grad_norm': 16.31186294555664, 'learning_rate': 7.1875e-05, 'num_tokens': 9377.0, 'mean_token_accuracy': 0.35483869910240173, 'epoch': 0.13333333333333333}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 6.562500000000001e-05, 'num_tokens': 11425.0, 'mean_token_accuracy': 0.0, 'epoch': 0.16}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.9375e-05, 'num_tokens': 13473.0, 'mean_token_accuracy': 0.0, 'epoch': 0.18666666666666668}
+{'loss': 0.4894, 'grad_norm': 0.0, 'learning_rate': 5.3125000000000004e-05, 'num_tokens': 15475.0, 'mean_token_accuracy': 0.44999998807907104, 'epoch': 0.21333333333333335}
+{'eval_loss': nan, 'eval_runtime': 1.6981, 'eval_samples_per_second': 18.844, 'eval_steps_per_second': 18.844, 'eval_num_tokens': 15475.0, 'eval_mean_token_accuracy': 0.16166828200221062, 'epoch': 0.21333333333333335}
+{'loss': 0.8536, 'grad_norm': 14.060820579528809, 'learning_rate': 4.6875e-05, 'num_tokens': 17107.0, 'mean_token_accuracy': 0.32758620381355286, 'epoch': 0.24}
+{'loss': 0.5126, 'grad_norm': 8.978128433227539, 'learning_rate': 4.0625000000000005e-05, 'num_tokens': 19098.0, 'mean_token_accuracy': 0.390625, 'epoch': 0.26666666666666666}
+{'loss': 0.7395, 'grad_norm': 8.840780258178711, 'learning_rate': 3.4375e-05, 'num_tokens': 20704.0, 'mean_token_accuracy': 0.828125, 'epoch': 0.29333333333333333}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 2.8125000000000003e-05, 'num_tokens': 22752.0, 'mean_token_accuracy': 0.0, 'epoch': 0.32}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 2.1875e-05, 'num_tokens': 24800.0, 'mean_token_accuracy': 0.0, 'epoch': 0.3466666666666667}
+{'loss': 0.4514, 'grad_norm': 0.0, 'learning_rate': 1.5625e-05, 'num_tokens': 26435.0, 'mean_token_accuracy': 0.43103447556495667, 'epoch': 0.37333333333333335}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.375000000000001e-06, 'num_tokens': 28483.0, 'mean_token_accuracy': 0.0, 'epoch': 0.4}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 3.125e-06, 'num_tokens': 30531.0, 'mean_token_accuracy': 0.0, 'epoch': 0.4266666666666667}
+{'eval_loss': nan, 'eval_runtime': 1.6734, 'eval_samples_per_second': 19.123, 'eval_steps_per_second': 19.123, 'eval_num_tokens': 30531.0, 'eval_mean_token_accuracy': 0.175865076482296, 'epoch': 0.4266666666666667}
+{'train_runtime': 641.543, 'train_samples_per_second': 0.05, 'train_steps_per_second': 0.05, 'train_loss': 0.5498788803815842, 'epoch': 0.4266666666666667}
+
+2026-05-28 20:06:03 | exp1-sanity-check_9 | worker_0 | ERROR | worker.py:646 | Map:   0%|          | 0/75 [00:00<?, ? examples/s]Map: 100%|██████████| 75/75 [00:00<00:00, 1436.35 examples/s]
+Tokenizing train dataset:   0%|          | 0/75 [00:00<?, ? examples/s]Tokenizing train dataset:  16%|█▌        | 12/75 [00:00<00:00, 105.46 examples/s]Tokenizing train dataset:  40%|████      | 30/75 [00:00<00:00, 140.00 examples/s]Tokenizing train dataset:  71%|███████   | 53/75 [00:00<00:00, 142.11 examples/s]Tokenizing train dataset:  95%|█████████▍| 71/75 [00:00<00:00, 127.26 examples/s]Tokenizing train dataset: 100%|██████████| 75/75 [00:00<00:00, 115.31 examples/s]
+Truncating train dataset:   0%|          | 0/75 [00:00<?, ? examples/s]Truncating train dataset: 100%|██████████| 75/75 [00:00<00:00, 13434.67 examples/s]
+'End, custNmbr, custNmbr1, custNmbr2, CustNmbr3, CustNmbr4, custCd, custCd1, custCd2, custCd3, custCd' contains unsupported syntax. Falling back to parsing as a 'Command'.
+'End, insType, insStatus, insCustNm, insCustID, insCustEmail, insDated
+
+Now, answer the question: "Wh' contains unsupported syntax. Falling back to parsing as a 'Command'.
+
+2026-05-28 20:17:20 | exp1-sanity-check_9 | worker_0 | INFO | worker.py:644 | {'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.687500000000001e-05, 'num_tokens': 2048.0, 'mean_token_accuracy': 0.0, 'epoch': 0.02666666666666667}
+{'loss': 7.9351, 'grad_norm': 10.503673553466797, 'learning_rate': 9.062500000000001e-05, 'num_tokens': 3286.0, 'mean_token_accuracy': 0.5091575235128403, 'epoch': 0.05333333333333334}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 8.4375e-05, 'num_tokens': 5334.0, 'mean_token_accuracy': 0.0, 'epoch': 0.08}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 7.8125e-05, 'num_tokens': 7382.0, 'mean_token_accuracy': 0.0, 'epoch': 0.10666666666666667}
+{'loss': 2.9126, 'grad_norm': 10.749360084533691, 'learning_rate': 7.1875e-05, 'num_tokens': 9377.0, 'mean_token_accuracy': 0.35483869910240173, 'epoch': 0.13333333333333333}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 6.562500000000001e-05, 'num_tokens': 11425.0, 'mean_token_accuracy': 0.0, 'epoch': 0.16}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.9375e-05, 'num_tokens': 13473.0, 'mean_token_accuracy': 0.0, 'epoch': 0.18666666666666668}
+{'loss': 2.2674, 'grad_norm': 0.0, 'learning_rate': 5.3125000000000004e-05, 'num_tokens': 15475.0, 'mean_token_accuracy': 0.38749998807907104, 'epoch': 0.21333333333333335}
+{'eval_loss': nan, 'eval_runtime': 2.2063, 'eval_samples_per_second': 14.504, 'eval_steps_per_second': 14.504, 'eval_num_tokens': 15475.0, 'eval_mean_token_accuracy': 0.1365127619355917, 'epoch': 0.21333333333333335}
+{'loss': 3.6434, 'grad_norm': 9.724284172058105, 'learning_rate': 4.6875e-05, 'num_tokens': 17107.0, 'mean_token_accuracy': 0.3103448152542114, 'epoch': 0.24}
+{'loss': 2.5815, 'grad_norm': 7.460692405700684, 'learning_rate': 4.0625000000000005e-05, 'num_tokens': 19098.0, 'mean_token_accuracy': 0.328125, 'epoch': 0.26666666666666666}
+{'loss': 4.1278, 'grad_norm': 11.940232276916504, 'learning_rate': 3.4375e-05, 'num_tokens': 20704.0, 'mean_token_accuracy': 0.7093749940395355, 'epoch': 0.29333333333333333}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 2.8125000000000003e-05, 'num_tokens': 22752.0, 'mean_token_accuracy': 0.0, 'epoch': 0.32}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 2.1875e-05, 'num_tokens': 24800.0, 'mean_token_accuracy': 0.0, 'epoch': 0.3466666666666667}
+{'loss': 3.6903, 'grad_norm': 0.0, 'learning_rate': 1.5625e-05, 'num_tokens': 26435.0, 'mean_token_accuracy': 0.3448275923728943, 'epoch': 0.37333333333333335}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.375000000000001e-06, 'num_tokens': 28483.0, 'mean_token_accuracy': 0.0, 'epoch': 0.4}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 3.125e-06, 'num_tokens': 30531.0, 'mean_token_accuracy': 0.0, 'epoch': 0.4266666666666667}
+{'eval_loss': nan, 'eval_runtime': 2.2643, 'eval_samples_per_second': 14.133, 'eval_steps_per_second': 14.133, 'eval_num_tokens': 30531.0, 'eval_mean_token_accuracy': 0.13651388883590698, 'epoch': 0.4266666666666667}
+{'train_runtime': 611.4662, 'train_samples_per_second': 0.052, 'train_steps_per_second': 0.052, 'train_loss': 1.6973851025104523, 'epoch': 0.4266666666666667}
+
+2026-05-28 20:17:20 | exp1-sanity-check_9 | worker_0 | ERROR | worker.py:646 | Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.78it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.06it/s]
+Tokenizing train dataset:   0%|          | 0/75 [00:00<?, ? examples/s]Tokenizing train dataset:  16%|█▌        | 12/75 [00:00<00:00, 112.91 examples/s]Tokenizing train dataset:  39%|███▊      | 29/75 [00:00<00:00, 135.05 examples/s]Tokenizing train dataset:  59%|█████▊    | 44/75 [00:00<00:00, 133.16 examples/s]Tokenizing train dataset:  77%|███████▋  | 58/75 [00:00<00:00, 127.42 examples/s]Tokenizing train dataset: 100%|██████████| 75/75 [00:00<00:00, 118.04 examples/s]Tokenizing train dataset: 100%|██████████| 75/75 [00:00<00:00, 110.59 examples/s]
+Truncating train dataset:   0%|          | 0/75 [00:00<?, ? examples/s]Truncating train dataset: 100%|██████████| 75/75 [00:00<00:00, 13866.38 examples/s]
+'End, wrrntyType, wrrntyVal, insuranceType, coverage, policyNo, term, termVal, contractID, contractNo' contains unsupported syntax. Falling back to parsing as a 'Command'.
+'End, policyNo, ployNo, issueDate, expiryDate, claimNum, claimStatus, claimType, reasonCode, reasonDe' contains unsupported syntax. Falling back to parsing as a 'Command'.
+
