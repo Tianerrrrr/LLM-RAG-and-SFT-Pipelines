@@ -1,0 +1,20 @@
+2026-05-28 19:10:22 | exp1-sanity-check_5 | worker_0 | INFO | worker.py:644 | {'loss': 0.6824, 'grad_norm': 6.683431148529053, 'learning_rate': 7.500000000000001e-05, 'num_tokens': 7914.0, 'mean_token_accuracy': 0.375, 'epoch': 0.02631578947368421}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 2.5e-05, 'num_tokens': 16106.0, 'mean_token_accuracy': 0.0, 'epoch': 0.05263157894736842}
+{'eval_loss': nan, 'eval_runtime': 1.3888, 'eval_samples_per_second': 23.042, 'eval_steps_per_second': 5.761, 'eval_num_tokens': 16106.0, 'eval_mean_token_accuracy': 0.26385916769504547, 'epoch': 0.05263157894736842}
+{'train_runtime': 66.7099, 'train_samples_per_second': 0.24, 'train_steps_per_second': 0.06, 'train_loss': 0.3411943018436432, 'epoch': 0.05263157894736842}
+
+2026-05-28 19:11:54 | exp1-sanity-check_5 | worker_0 | INFO | worker.py:644 | {'loss': 0.6824, 'grad_norm': 6.679538249969482, 'learning_rate': 0.00075, 'num_tokens': 7914.0, 'mean_token_accuracy': 0.375, 'epoch': 0.02631578947368421}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 0.00025, 'num_tokens': 16106.0, 'mean_token_accuracy': 0.0, 'epoch': 0.05263157894736842}
+{'eval_loss': nan, 'eval_runtime': 1.3978, 'eval_samples_per_second': 22.894, 'eval_steps_per_second': 5.723, 'eval_num_tokens': 16106.0, 'eval_mean_token_accuracy': 0.27288367599248886, 'epoch': 0.05263157894736842}
+{'train_runtime': 35.582, 'train_samples_per_second': 0.45, 'train_steps_per_second': 0.112, 'train_loss': 0.3411943018436432, 'epoch': 0.05263157894736842}
+
+2026-05-28 19:13:06 | exp1-sanity-check_5 | worker_0 | INFO | worker.py:644 | {'loss': 0.6824, 'grad_norm': 2.7906155586242676, 'learning_rate': 7.500000000000001e-05, 'num_tokens': 7914.0, 'mean_token_accuracy': 0.375, 'epoch': 0.02631578947368421}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 2.5e-05, 'num_tokens': 16106.0, 'mean_token_accuracy': 0.0, 'epoch': 0.05263157894736842}
+{'eval_loss': nan, 'eval_runtime': 1.2934, 'eval_samples_per_second': 24.74, 'eval_steps_per_second': 6.185, 'eval_num_tokens': 16106.0, 'eval_mean_token_accuracy': 0.26385916769504547, 'epoch': 0.05263157894736842}
+{'train_runtime': 54.9083, 'train_samples_per_second': 0.291, 'train_steps_per_second': 0.073, 'train_loss': 0.3411943018436432, 'epoch': 0.05263157894736842}
+
+2026-05-28 19:13:54 | exp1-sanity-check_5 | worker_0 | INFO | worker.py:644 | {'loss': 0.6824, 'grad_norm': 2.791612148284912, 'learning_rate': 0.00075, 'num_tokens': 7914.0, 'mean_token_accuracy': 0.375, 'epoch': 0.02631578947368421}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 0.00025, 'num_tokens': 16106.0, 'mean_token_accuracy': 0.0, 'epoch': 0.05263157894736842}
+{'eval_loss': nan, 'eval_runtime': 1.2996, 'eval_samples_per_second': 24.623, 'eval_steps_per_second': 6.156, 'eval_num_tokens': 16106.0, 'eval_mean_token_accuracy': 0.2615443542599678, 'epoch': 0.05263157894736842}
+{'train_runtime': 29.9723, 'train_samples_per_second': 0.534, 'train_steps_per_second': 0.133, 'train_loss': 0.3411943018436432, 'epoch': 0.05263157894736842}
+

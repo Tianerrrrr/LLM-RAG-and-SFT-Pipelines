@@ -1,0 +1,5 @@
+2026-05-28 19:00:08 | exp1-sanity-check_4 | worker_0 | INFO | worker.py:644 | {'loss': 0.6824, 'grad_norm': 3.2108566761016846, 'learning_rate': 0.00075, 'num_tokens': 7914.0, 'mean_token_accuracy': 0.375, 'epoch': 0.02631578947368421}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 0.00025, 'num_tokens': 16106.0, 'mean_token_accuracy': 0.0, 'epoch': 0.05263157894736842}
+{'eval_loss': nan, 'eval_runtime': 1.2885, 'eval_samples_per_second': 24.834, 'eval_steps_per_second': 6.209, 'eval_num_tokens': 16106.0, 'eval_mean_token_accuracy': 0.2637373358011246, 'epoch': 0.05263157894736842}
+{'train_runtime': 30.6842, 'train_samples_per_second': 0.521, 'train_steps_per_second': 0.13, 'train_loss': 0.3411943018436432, 'epoch': 0.05263157894736842}
+
