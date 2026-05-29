@@ -1,0 +1,57 @@
+2026-05-29 00:18:01 | exp3-sft-lora-knobs-v1 | worker_0 | INFO | worker.py:644 | {'loss': 2.792, 'grad_norm': 7.800763130187988, 'learning_rate': 9.687500000000001e-05, 'num_tokens': 3538.0, 'mean_token_accuracy': 0.6917879283428192, 'epoch': 0.006644518272425249}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.062500000000001e-05, 'num_tokens': 11730.0, 'mean_token_accuracy': 0.0, 'epoch': 0.013289036544850499}
+{'loss': 3.8084, 'grad_norm': 13.415045738220215, 'learning_rate': 8.4375e-05, 'num_tokens': 14658.0, 'mean_token_accuracy': 0.6398128867149353, 'epoch': 0.019933554817275746}
+{'loss': 3.1215, 'grad_norm': 12.155532836914062, 'learning_rate': 7.8125e-05, 'num_tokens': 18159.0, 'mean_token_accuracy': 0.6898305118083954, 'epoch': 0.026578073089700997}
+{'loss': 1.8744, 'grad_norm': 0.0, 'learning_rate': 7.1875e-05, 'num_tokens': 23224.0, 'mean_token_accuracy': 0.37837839126586914, 'epoch': 0.03322259136212625}
+{'loss': 2.1186, 'grad_norm': 3.865713357925415, 'learning_rate': 6.562500000000001e-05, 'num_tokens': 26841.0, 'mean_token_accuracy': 0.6835317611694336, 'epoch': 0.03986710963455149}
+{'loss': 1.9056, 'grad_norm': 0.0, 'learning_rate': 5.9375e-05, 'num_tokens': 33280.0, 'mean_token_accuracy': 0.37068966031074524, 'epoch': 0.046511627906976744}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.3125000000000004e-05, 'num_tokens': 41472.0, 'mean_token_accuracy': 0.0, 'epoch': 0.053156146179401995}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 4.6875e-05, 'num_tokens': 49664.0, 'mean_token_accuracy': 0.0, 'epoch': 0.059800664451827246}
+{'loss': 1.462, 'grad_norm': 10.419243812561035, 'learning_rate': 4.0625000000000005e-05, 'num_tokens': 54378.0, 'mean_token_accuracy': 0.328125, 'epoch': 0.0664451827242525}
+{'loss': 2.2194, 'grad_norm': 7.53424596786499, 'learning_rate': 3.4375e-05, 'num_tokens': 59010.0, 'mean_token_accuracy': 0.7268170416355133, 'epoch': 0.07308970099667775}
+{'loss': 2.074, 'grad_norm': 7.443276882171631, 'learning_rate': 2.8125000000000003e-05, 'num_tokens': 61537.0, 'mean_token_accuracy': 0.7445652186870575, 'epoch': 0.07973421926910298}
+{'loss': 1.8468, 'grad_norm': 7.568291664123535, 'learning_rate': 2.1875e-05, 'num_tokens': 63686.0, 'mean_token_accuracy': 0.7761904895305634, 'epoch': 0.08637873754152824}
+{'loss': 1.5894, 'grad_norm': 0.0, 'learning_rate': 1.5625e-05, 'num_tokens': 70238.0, 'mean_token_accuracy': 0.2985074520111084, 'epoch': 0.09302325581395349}
+{'loss': 0.8467, 'grad_norm': 4.028202056884766, 'learning_rate': 9.375000000000001e-06, 'num_tokens': 74952.0, 'mean_token_accuracy': 0.3870967626571655, 'epoch': 0.09966777408637874}
+{'loss': 2.4779, 'grad_norm': 5.085129261016846, 'learning_rate': 3.125e-06, 'num_tokens': 76701.0, 'mean_token_accuracy': 0.7041666507720947, 'epoch': 0.10631229235880399}
+{'train_runtime': 10.7065, 'train_samples_per_second': 2.989, 'train_steps_per_second': 2.989, 'train_loss': 1.7585422955453396, 'epoch': 0.10631229235880399}
+
+2026-05-29 00:18:01 | exp3-sft-lora-knobs-v1 | worker_0 | ERROR | worker.py:646 | Truncating train dataset:   0%|          | 0/301 [00:00<?, ? examples/s]Truncating train dataset: 100%|██████████| 301/301 [00:00<00:00, 4618.11 examples/s]
+Truncating eval dataset:   0%|          | 0/32 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 32/32 [00:00<00:00, 6482.70 examples/s]
+
+2026-05-29 00:18:49 | exp3-sft-lora-knobs-v1 | worker_0 | INFO | worker.py:644 | {'loss': 2.6486, 'grad_norm': 18.94320297241211, 'learning_rate': 9.687500000000001e-05, 'num_tokens': 3538.0, 'mean_token_accuracy': 0.6981981992721558, 'epoch': 0.006644518272425249}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.062500000000001e-05, 'num_tokens': 11730.0, 'mean_token_accuracy': 0.0, 'epoch': 0.013289036544850499}
+{'loss': 2.0373, 'grad_norm': 16.588497161865234, 'learning_rate': 8.4375e-05, 'num_tokens': 14658.0, 'mean_token_accuracy': 0.7302494645118713, 'epoch': 0.019933554817275746}
+{'loss': 1.4489, 'grad_norm': 16.261465072631836, 'learning_rate': 7.8125e-05, 'num_tokens': 18159.0, 'mean_token_accuracy': 0.739830493927002, 'epoch': 0.026578073089700997}
+{'loss': 0.6993, 'grad_norm': 0.0, 'learning_rate': 7.1875e-05, 'num_tokens': 23224.0, 'mean_token_accuracy': 0.4324324429035187, 'epoch': 0.03322259136212625}
+{'loss': 1.3596, 'grad_norm': 7.537276268005371, 'learning_rate': 6.562500000000001e-05, 'num_tokens': 26841.0, 'mean_token_accuracy': 0.7110261023044586, 'epoch': 0.03986710963455149}
+{'loss': 0.9979, 'grad_norm': 0.0, 'learning_rate': 5.9375e-05, 'num_tokens': 33280.0, 'mean_token_accuracy': 0.4051724076271057, 'epoch': 0.046511627906976744}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.3125000000000004e-05, 'num_tokens': 41472.0, 'mean_token_accuracy': 0.0, 'epoch': 0.053156146179401995}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 4.6875e-05, 'num_tokens': 49664.0, 'mean_token_accuracy': 0.0, 'epoch': 0.059800664451827246}
+{'loss': 0.6297, 'grad_norm': 14.479780197143555, 'learning_rate': 4.0625000000000005e-05, 'num_tokens': 54378.0, 'mean_token_accuracy': 0.359375, 'epoch': 0.0664451827242525}
+{'loss': 1.075, 'grad_norm': 11.64638614654541, 'learning_rate': 3.4375e-05, 'num_tokens': 59010.0, 'mean_token_accuracy': 0.7374686598777771, 'epoch': 0.07308970099667775}
+{'loss': 0.7136, 'grad_norm': 8.94967269897461, 'learning_rate': 2.8125000000000003e-05, 'num_tokens': 61537.0, 'mean_token_accuracy': 0.803532600402832, 'epoch': 0.07973421926910298}
+{'loss': 0.776, 'grad_norm': 13.62420654296875, 'learning_rate': 2.1875e-05, 'num_tokens': 63686.0, 'mean_token_accuracy': 0.8460317552089691, 'epoch': 0.08637873754152824}
+{'loss': 1.1602, 'grad_norm': 0.0, 'learning_rate': 1.5625e-05, 'num_tokens': 70238.0, 'mean_token_accuracy': 0.33955225348472595, 'epoch': 0.09302325581395349}
+{'loss': 0.2618, 'grad_norm': 7.877924919128418, 'learning_rate': 9.375000000000001e-06, 'num_tokens': 74952.0, 'mean_token_accuracy': 0.4193548262119293, 'epoch': 0.09966777408637874}
+{'loss': 0.9238, 'grad_norm': 7.651348114013672, 'learning_rate': 3.125e-06, 'num_tokens': 76701.0, 'mean_token_accuracy': 0.7791666686534882, 'epoch': 0.10631229235880399}
+{'train_runtime': 11.672, 'train_samples_per_second': 2.742, 'train_steps_per_second': 2.742, 'train_loss': 0.9207341633737087, 'epoch': 0.10631229235880399}
+
+2026-05-29 00:19:20 | exp3-sft-lora-knobs-v1 | worker_0 | INFO | worker.py:644 | {'loss': 2.7945, 'grad_norm': 11.048974990844727, 'learning_rate': 9.687500000000001e-05, 'num_tokens': 3538.0, 'mean_token_accuracy': 0.6917879283428192, 'epoch': 0.006644518272425249}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.062500000000001e-05, 'num_tokens': 11730.0, 'mean_token_accuracy': 0.0, 'epoch': 0.013289036544850499}
+{'loss': 3.8059, 'grad_norm': 19.144685745239258, 'learning_rate': 8.4375e-05, 'num_tokens': 14658.0, 'mean_token_accuracy': 0.6398128867149353, 'epoch': 0.019933554817275746}
+{'loss': 3.151, 'grad_norm': 16.5460205078125, 'learning_rate': 7.8125e-05, 'num_tokens': 18159.0, 'mean_token_accuracy': 0.6898305118083954, 'epoch': 0.026578073089700997}
+{'loss': 1.8737, 'grad_norm': 0.0, 'learning_rate': 7.1875e-05, 'num_tokens': 23224.0, 'mean_token_accuracy': 0.37837839126586914, 'epoch': 0.03322259136212625}
+{'loss': 2.1318, 'grad_norm': 5.270720481872559, 'learning_rate': 6.562500000000001e-05, 'num_tokens': 26841.0, 'mean_token_accuracy': 0.6833900213241577, 'epoch': 0.03986710963455149}
+{'loss': 1.8921, 'grad_norm': 0.0, 'learning_rate': 5.9375e-05, 'num_tokens': 33280.0, 'mean_token_accuracy': 0.37931033968925476, 'epoch': 0.046511627906976744}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.3125000000000004e-05, 'num_tokens': 41472.0, 'mean_token_accuracy': 0.0, 'epoch': 0.053156146179401995}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 4.6875e-05, 'num_tokens': 49664.0, 'mean_token_accuracy': 0.0, 'epoch': 0.059800664451827246}
+{'loss': 1.5111, 'grad_norm': 15.258501052856445, 'learning_rate': 4.0625000000000005e-05, 'num_tokens': 54378.0, 'mean_token_accuracy': 0.328125, 'epoch': 0.0664451827242525}
+{'loss': 2.2758, 'grad_norm': 10.95400619506836, 'learning_rate': 3.4375e-05, 'num_tokens': 59010.0, 'mean_token_accuracy': 0.7268170416355133, 'epoch': 0.07308970099667775}
+{'loss': 2.1326, 'grad_norm': 11.719001770019531, 'learning_rate': 2.8125000000000003e-05, 'num_tokens': 61537.0, 'mean_token_accuracy': 0.738315224647522, 'epoch': 0.07973421926910298}
+{'loss': 1.8868, 'grad_norm': 10.736587524414062, 'learning_rate': 2.1875e-05, 'num_tokens': 63686.0, 'mean_token_accuracy': 0.7761904895305634, 'epoch': 0.08637873754152824}
+{'loss': 1.6086, 'grad_norm': 0.0, 'learning_rate': 1.5625e-05, 'num_tokens': 70238.0, 'mean_token_accuracy': 0.2985074520111084, 'epoch': 0.09302325581395349}
+{'loss': 0.8823, 'grad_norm': 6.106561660766602, 'learning_rate': 9.375000000000001e-06, 'num_tokens': 74952.0, 'mean_token_accuracy': 0.3870967626571655, 'epoch': 0.09966777408637874}
+{'loss': 2.5127, 'grad_norm': 7.288064956665039, 'learning_rate': 3.125e-06, 'num_tokens': 76701.0, 'mean_token_accuracy': 0.6833333373069763, 'epoch': 0.10631229235880399}
+{'train_runtime': 10.5136, 'train_samples_per_second': 3.044, 'train_steps_per_second': 3.044, 'train_loss': 1.7786689400672913, 'epoch': 0.10631229235880399}
+
