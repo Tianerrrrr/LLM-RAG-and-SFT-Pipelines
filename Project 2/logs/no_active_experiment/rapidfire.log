@@ -34,3 +34,5 @@
 2026-05-28 21:15:48 | no_active_experiment | exp1-sanity-check_16 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_16
 2026-05-28 21:58:08 | no_active_experiment | exp1-sanity-check_17 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
 2026-05-28 21:58:08 | no_active_experiment | exp1-sanity-check_17 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_17
+2026-05-28 23:43:48 | no_active_experiment | exp2-base-model | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
+2026-05-28 23:43:48 | no_active_experiment | exp2-base-model | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp2-base-model
