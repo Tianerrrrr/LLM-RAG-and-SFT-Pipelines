@@ -1,0 +1,216 @@
+2026-05-29 00:26:42 | exp2-base-model_1 | experiment | INFO | experiment.py:104 | An experiment with the same name already exists. Created a new experiment 'exp2-base-model_1' with Experiment ID: 20 and Metric Experiment ID: exp2-base-model_1 at /home/k4he/rapidfireai/rapidfire_experiments/exp2-base-model_1
+2026-05-29 00:26:42 | exp2-base-model_1 | experiment | INFO | experiment.py:106 | Running RapidFire AI version 0.15.2
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:67 | Found 1 workers/GPUs.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:95 | Controller initialized
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:594 | Set experiment task to Create Models.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:607 | Saved datasets to /home/k4he/rapidfireai/rapidfire_experiments/exp2-base-model_1/datasets.dill
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | INFO | controller.py:613 | Set seed to 42
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 1.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 2.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 3.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 4.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | INFO | controller.py:220 | Created 4 runs - 
+{   1: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_8bit': True,
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen2.5-1.5B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': True,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 4096,
+           'training_args.max_steps': 903,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    2: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 4096,
+           'training_args.max_steps': 903,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    3: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_8bit': True,
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-1.7B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': True,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 4096,
+           'training_args.max_steps': 903,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    4: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_8bit': True,
+           'model_kwargs.use_cache': False,
+           'model_name': 'HuggingFaceTB/SmolLM2-1.7B-Instruct',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': True,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 4096,
+           'training_args.max_steps': 903,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1}}
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:223 | Got 4 runs for Initial.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:227 | Completed creating models.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:625 | Created models.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:631 | Set experiment task to Training and Validation.
+2026-05-29 00:26:45 | exp2-base-model_1 | worker_manager | DEBUG | worker_manager.py:115 | Creating 1 worker processes...
+2026-05-29 00:26:45 | exp2-base-model_1 | worker_manager | DEBUG | worker_manager.py:121 | Starting worker processes in process group 1171
+2026-05-29 00:26:45 | exp2-base-model_1 | worker_manager | DEBUG | worker_manager.py:149 | Started Worker 0 with PID 1655
+2026-05-29 00:26:45 | exp2-base-model_1 | worker_manager | INFO | worker_manager.py:156 | Started 1 worker processes successfully
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:637 | Created 1 workers.
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | INFO | controller.py:659 | Starting Training and Validation
+2026-05-29 00:26:45 | exp2-base-model_1 | controller | DEBUG | controller.py:886 | Scheduled run 4 on workers (0,) for chunk 0
+2026-05-29 00:26:59 | exp2-base-model_1 | worker_0 | DEBUG | worker.py:157 | Worker 0 initialized with PID 1655
+2026-05-29 00:26:59 | exp2-base-model_1 | worker_0 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 00:26:59 | exp2-base-model_1 | worker_0 | DEBUG | worker.py:192 | Loaded datasets
+2026-05-29 00:26:59 | exp2-base-model_1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 4
+2026-05-29 00:26:59 | exp2-base-model_1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 4 with chunk 0
+2026-05-29 00:27:11 | exp2-base-model_1 | worker_0 | ERROR | worker.py:524 | Error during training for run 4: `.to` is not supported for `8-bit` bitsandbytes models. Please use the model as it is, since the model has already been set to the correct devices and casted to the correct `dtype`.
+2026-05-29 00:27:12 | exp2-base-model_1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 4 and chunk 0: `.to` is not supported for `8-bit` bitsandbytes models. Please use the model as it is, since the model has already been set to the correct devices and casted to the correct `dtype`.
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 135
+               └ <function _main at 0x7fc1f817ede0>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7fc1f826d120>
+           └ <Process name='Process-2' parent=1171 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7fc1f826c680>
+    └ <Process name='Process-2' parent=1171 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1171 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7fbf6595a090>, <AcquirerProxy object, typeid 'Lock' at 0x7fbf6335e660>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1171 started>
+    │    └ <function worker_process_target at 0x7fc1aa176660>
+    └ <Process name='Process-2' parent=1171 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7fbf631f9ee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7fc1f8163650>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7fbf631f9e40>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7fc1f8163650>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7fbf8ba5c0e0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 397, in create_trainer_instance
+    model_instance, tokenizer = load_checkpoint_from_shared_memory(
+                                └ <function load_checkpoint_from_shared_memory at 0x7fbf88f8ae80>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/checkpoint_utils.py", line 413, in load_checkpoint_from_shared_memory
+    save_model_to_shared_memory(
+    └ <function save_model_to_shared_memory at 0x7fbf88f8afc0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/checkpoint_utils.py", line 551, in save_model_to_shared_memory
+    model_cpu = model.to(device="cpu")
+                │     └ <function Module.to at 0x7fbf8f37d580>
+                └ LlamaForCausalLM(
+                    (model): LlamaModel(
+                      (embed_tokens): Embedding(49152, 2048, padding_idx=2)
+                      (layers): ModuleList(
+                  ...
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4328, in to
+    raise ValueError(
+
+ValueError: `.to` is not supported for `8-bit` bitsandbytes models. Please use the model as it is, since the model has already been set to the correct devices and casted to the correct `dtype`.
+2026-05-29 00:27:12 | exp2-base-model_1 | controller-shm | WARNING | shm_manager.py:492 | Model '4' not found in shared memory during delete
+2026-05-29 00:27:12 | exp2-base-model_1 | controller | ERROR | controller.py:788 | Run 4 has failed: `.to` is not supported for `8-bit` bitsandbytes models. Please use the model as it is, since the model has already been set to the correct devices and casted to the correct `dtype`.Traceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 397, in create_trainer_instance
+    model_instance, tokenizer = load_checkpoint_from_shared_memory(
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/checkpoint_utils.py", line 413, in load_checkpoint_from_shared_memory
+    save_model_to_shared_memory(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/checkpoint_utils.py", line 551, in save_model_to_shared_memory
+    model_cpu = model.to(device="cpu")
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4328, in to
+    raise ValueError(
+ValueError: `.to` is not supported for `8-bit` bitsandbytes models. Please use the model as it is, since the model has already been set to the correct devices and casted to the correct `dtype`.
+
+2026-05-29 00:27:12 | exp2-base-model_1 | controller | DEBUG | controller.py:789 | Removed run 4 from scheduler
+2026-05-29 00:27:13 | exp2-base-model_1 | controller | DEBUG | controller.py:886 | Scheduled run 2 on workers (0,) for chunk 0
+2026-05-29 00:27:13 | exp2-base-model_1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 2
+2026-05-29 00:27:13 | exp2-base-model_1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 2 with chunk 0
+2026-05-29 00:29:02 | exp2-base-model_1 | worker-0-shm | DEBUG | shm_manager.py:348 | Saved base_model for run Qwen/Qwen3-0.6B
+2026-05-29 00:29:39 | exp2-base-model_1 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 2 on chunk 0
+2026-05-29 00:30:24 | exp2-base-model_1 | worker_0 | DEBUG | worker_manager.py:46 | Worker 0 interrupted
+2026-05-29 00:30:24 | exp2-base-model_1 | worker_0 | INFO | worker_manager.py:50 | Worker 0 process exiting
+2026-05-29 00:30:24 | exp2-base-model_1 | worker_0 | DEBUG | worker.py:712 | Worker 0 shutdown requested
+2026-05-29 00:30:29 | exp2-base-model_1 | exp2-base-model_1 | INFO | experiment_utils.py:270 | Task Training and Validation cancelled
+2026-05-29 00:30:29 | exp2-base-model_1 | exp2-base-model_1 | DEBUG | experiment_utils.py:271 | Reset experiment states and set current experiment task to idle
+2026-05-29 00:30:29 | exp2-base-model_1 | exp2-base-model_1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 00:30:29 | exp2-base-model_1 | exp2-base-model_1 | INFO | experiment_utils.py:240 | Experiment exp2-base-model_1 ended

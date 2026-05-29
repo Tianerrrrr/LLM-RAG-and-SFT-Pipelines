@@ -1,0 +1,1429 @@
+[
+  {
+    "question_id": 1,
+    "db_id": "SBODemoUS-Reports",
+    "question": "Show the Action for extension error, and the number of repetetive areas for documents that require conversion font for email (indicated by 'Y' value).",
+    "raw_llm_output": "SELECT SRA3.ActionCode, COUNT(*) AS RepeatAreaCount\nFROM SRA3\nJOIN XRUDF ON SRA3.ActionCode = XRUDF.UDFID\nJOIN SRA1 ON SRA3.ActionCode = SRA1.ActionCode\nJOIN OECM ON XRUDF.UDFID = OECM.Code\nWHERE XRUDF.AttributeT = 'Y'\nAND OECM.IsActive = 1\nGROUP BY SRA3.ActionCode;",
+    "extracted_sql": "SELECT SRA3.ActionCode, COUNT(*) AS RepeatAreaCount\nFROM SRA3\nJOIN XRUDF ON SRA3.ActionCode = XRUDF.UDFID\nJOIN SRA1 ON SRA3.ActionCode = SRA1.ActionCode\nJOIN OECM ON XRUDF.UDFID = OECM.Code\nWHERE XRUDF.AttributeT = 'Y'\nAND OECM.IsActive = 1\nGROUP BY SRA3.ActionCode",
+    "schema_links": {
+      "SRA3": [
+        "ActionCode"
+      ],
+      "XRUDF": [
+        "AttributeT",
+        "UDFID"
+      ],
+      "SRA1": [
+        "ActionCode"
+      ],
+      "OECM": [
+        "Code"
+      ]
+    }
+  },
+  {
+    "question_id": 2,
+    "db_id": "NTSB",
+    "question": "What is the maximum depth of crush measured? Codes 888 and 999 should be ignored.",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 3,
+    "db_id": "NTSB",
+    "question": "How many crashes involved vehicles that were equipped with crash avoidance features?",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 4,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "what are the Universal Transverse Mercator x and y coordinates for locations where time constrained searches were conducted? Include the location ID and x and y point coordinate averages in the result.",
+    "raw_llm_output": "SELECT \n    L.LocationID,\n    AVG(T.LonX) AS AvgLonX,\n    AVG(T.UTMY) AS AvgUTMY\nFROM \n    tblLocations L\nJOIN \n    tblFieldDataTimeConstrainedSearches T ON L.LocationID = T.LocationID\nGROUP BY \n    L.LocationID;",
+    "extracted_sql": "SELECT \n    L.LocationID,\n    AVG(T.LonX) AS AvgLonX,\n    AVG(T.UTMY) AS AvgUTMY\nFROM \n    tblLocations L\nJOIN \n    tblFieldDataTimeConstrainedSearches T ON L.LocationID = T.LocationID\nGROUP BY \n    L.LocationID",
+    "schema_links": {
+      "tblLocations": [
+        "LocationID"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "LocationID"
+      ]
+    }
+  },
+  {
+    "question_id": 5,
+    "db_id": "NTSB",
+    "question": "How many crashes involved vehicles with after-marked adaptive driving equipment?",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 6,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What is the species code and cover class text description of the nested subplot with ID 48?",
+    "raw_llm_output": "SELECT tlu_PlantSpecies.SpeciesCode, tlu_Cover_Cls.CoverClass_Text\nFROM tbl_Nests\nJOIN tlu_PlantSpecies ON tbl_Nests.SpCode = tlu_PlantSpecies.SpeciesCode\nJOIN tlu_Cover_Cls ON tbl_Nests.Cover = tlu_Cover_Cls.CoverClass_Num\nWHERE tbl_Nests.Nest_ID = 48;",
+    "extracted_sql": "SELECT tlu_PlantSpecies.SpeciesCode, tlu_Cover_Cls.CoverClass_Text\nFROM tbl_Nests\nJOIN tlu_PlantSpecies ON tbl_Nests.SpCode = tlu_PlantSpecies.SpeciesCode\nJOIN tlu_Cover_Cls ON tbl_Nests.Cover = tlu_Cover_Cls.CoverClass_Num\nWHERE tbl_Nests.Nest_ID = 48",
+    "schema_links": {
+      "tlu_PlantSpecies": [
+        "SpeciesCode"
+      ],
+      "tlu_Cover_Cls": [
+        "CoverClass_Num",
+        "CoverClass_Text"
+      ],
+      "tbl_Nests": [
+        "Cover",
+        "Nest_ID",
+        "SpCode"
+      ]
+    }
+  },
+  {
+    "question_id": 7,
+    "db_id": "PacificIslandLandbirds",
+    "question": "how many events occurred on the most windy days?",
+    "raw_llm_output": "SELECT COUNT(DISTINCT Event_ID) AS Most_Windy_Days\nFROM tbl_Event_Details\nWHERE P1 IN (SELECT MAX(P1) FROM tbl_Event_Details)",
+    "extracted_sql": "SELECT COUNT(DISTINCT Event_ID) AS Most_Windy_Days\nFROM tbl_Event_Details\nWHERE P1 IN (SELECT MAX(P1) FROM tbl_Event_Details)",
+    "schema_links": {
+      "tbl_Event_Details": [
+        "Event_ID",
+        "P1"
+      ]
+    }
+  },
+  {
+    "question_id": 8,
+    "db_id": "CratersWildlifeObservations",
+    "question": "For each vertebrate observation type, show how many observations the observer named Buckley made",
+    "raw_llm_output": "SELECT OBS_TYPE, COUNT(*) AS Num_Observations\nFROM VERTEBRATES\nWHERE Observer = 'Buckley'\nGROUP BY OBS_TYPE;",
+    "extracted_sql": "SELECT OBS_TYPE, COUNT(*) AS Num_Observations\nFROM VERTEBRATES\nWHERE Observer = 'Buckley'\nGROUP BY OBS_TYPE",
+    "schema_links": {
+      "VERTEBRATES": [
+        "OBS_TYPE",
+        "Observer"
+      ]
+    }
+  },
+  {
+    "question_id": 9,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What are the location notes for the location that has the phrase 'probably post logging' in the other disturbance entry?",
+    "raw_llm_output": "SELECT tbl_Locations.Location_ID, tbl_Locations.Plot_ID, tbl_Locations.SiteDescription, tbl_Locations.Loc_Notes\nFROM tbl_Locations\nJOIN tbl_Events ON tbl_Locations.Location_ID = tbl_Events.Location_ID\nJOIN tbl_Seedlings ON tbl_Locations.Plot_ID = tbl_Seedlings.oldPlot\nWHERE tbl_Seedlings.Secodensity > 0 AND tbl_Seedlings.Secodensity < 100 AND tbl_Seedlings.Secodensity IS NOT NULL\nAND tbl_Seedlings.Secodensity <> 0\nAND tbl_Seedlings.Secodensity <> 100\nAND tbl_Seedlings.Secodensity IS NOT NULL\nAND tbl_Seedlings.Secodensity <> 0\nAND tbl_Seedlings.Secodensity <> 100\nAND tbl_Seedlings.Secodensity IS NOT NULL\nAND tbl_Seedlings.Secodensity <> 0\nAND tbl_Seedlings.Secodensity <> 100\nAND tbl_Seedlings.Secodensity IS NOT NULL\nAND tbl_Seedlings.Secodensity <> 0\nAND tbl_Seedlings.Secodensity <> ",
+    "extracted_sql": "SELECT tbl_Locations.Location_ID, tbl_Locations.Plot_ID, tbl_Locations.SiteDescription, tbl_Locations.Loc_Notes\nFROM tbl_Locations\nJOIN tbl_Events ON tbl_Locations.Location_ID = tbl_Events.Location_ID\nJOIN tbl_Seedlings ON tbl_Locations.Plot_ID = tbl_Seedlings.oldPlot\nWHERE tbl_Seedlings.Secodensity > 0 AND tbl_Seedlings.Secodensity < 100 AND tbl_Seedlings.Secodensity IS NOT NULL\nAND tbl_Seedlings.Secodensity <> 0\nAND tbl_Seedlings.Secodensity <> 100\nAND tbl_Seedlings.Secodensity IS NOT NULL\nAND tbl_Seedlings.Secodensity <> 0\nAND tbl_Seedlings.Secodensity <> 100\nAND tbl_Seedlings.Secodensity IS NOT NULL\nAND tbl_Seedlings.Secodensity <> 0\nAND tbl_Seedlings.Secodensity <> 100\nAND tbl_Seedlings.Secodensity IS NOT NULL\nAND tbl_Seedlings.Secodensity <> 0\nAND tbl_Seedlings.Secodensity <>",
+    "schema_links": {}
+  },
+  {
+    "question_id": 10,
+    "db_id": "NYSED_SRC2022",
+    "question": "Show the name of the public elementary school entity that has the lowest chronic absence rate of students with disabilities. Exclude data where the rate value is 's'.",
+    "raw_llm_output": "SELECT ACC_HS_Chronic_Absenteeism.ENTITY_NAME\nFROM ACC_HS_Chronic_Absenteeism\nWHERE ACC_HS_Chronic_Absenteeism.ABSENT_RATE != 's'\nORDER BY ACC_HS_Chronic_Absenteeism.ABSENT_RATE\nLIMIT 1;",
+    "extracted_sql": "SELECT ACC_HS_Chronic_Absenteeism.ENTITY_NAME\nFROM ACC_HS_Chronic_Absenteeism\nWHERE ACC_HS_Chronic_Absenteeism.ABSENT_RATE != 's'\nORDER BY ACC_HS_Chronic_Absenteeism.ABSENT_RATE\nLIMIT 1",
+    "schema_links": {
+      "ACC_HS_Chronic_Absenteeism": [
+        "ABSENT_RATE",
+        "ENTITY_NAME"
+      ]
+    }
+  },
+  {
+    "question_id": 11,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show all of the family values in the invertebrates table that are not in the invertebrates family table. Exclude null values and include only one entry per type.",
+    "raw_llm_output": "SELECT DISTINCT INVERTEBRATES.Family\nFROM INVERTEBRATES\nWHERE INVERTEBRATES.Family NOT IN (\n    SELECT Family\n    FROM INVERTEBRATES\n    GROUP BY Family\n    HAVING COUNT(*) = 1\n)",
+    "extracted_sql": "SELECT DISTINCT INVERTEBRATES.Family\nFROM INVERTEBRATES\nWHERE INVERTEBRATES.Family NOT IN (\n    SELECT Family\n    FROM INVERTEBRATES\n    GROUP BY Family\n    HAVING COUNT(*) = 1\n)",
+    "schema_links": {
+      "INVERTEBRATES": [
+        "Family"
+      ]
+    }
+  },
+  {
+    "question_id": 12,
+    "db_id": "SBODemoUS-General",
+    "question": "Show the project name and open issue remarks, and open issue solution for projects that have open issues.",
+    "raw_llm_output": "Var, DueDate, CloseDate, Overdue, Valid, LogInstanc\nPHI1: AbsEntry, LineID, PhBudget, OpenAmtAP, InvoicedAP, TotalAP, TotVarAP, VarPercAP, AccPhBudg, AccOpAmAP, AccInvAP, AccTotAP, AccTVarAP, AccVPercAP, PoPhAmt, OpenAmtAR, InvoicedAR, TotalAR, TotVarAR, VarPercAR, AccPoPhAmt, AccOpAmAR, AccInvAR, AccTotAR, AccTVarAR, AccVPercAR, ActICCost, ActRCCost, ActAddCost, ActPrCost, ActBPrCost, TotalVar, DueDate, CloseDate, Overdue, Valid, LogInstanc\nPHI2: AbsEntry, LineID, PhBudget, OpenAmtAP, InvoicedAP, TotalAP, TotVarAP, VarPercAP, AccPhBudg, AccOpAmAP, AccInvAP, AccTotAP, AccTVarAP, AccVPercAP, PoPhAmt, OpenAmtAR, InvoicedAR, TotalAR, TotVarAR,",
+    "extracted_sql": "Var, DueDate, CloseDate, Overdue, Valid, LogInstanc\nPHI1: AbsEntry, LineID, PhBudget, OpenAmtAP, InvoicedAP, TotalAP, TotVarAP, VarPercAP, AccPhBudg, AccOpAmAP, AccInvAP, AccTotAP, AccTVarAP, AccVPercAP, PoPhAmt, OpenAmtAR, InvoicedAR, TotalAR, TotVarAR, VarPercAR, AccPoPhAmt, AccOpAmAR, AccInvAR, AccTotAR, AccTVarAR, AccVPercAR, ActICCost, ActRCCost, ActAddCost, ActPrCost, ActBPrCost, TotalVar, DueDate, CloseDate, Overdue, Valid, LogInstanc\nPHI2: AbsEntry, LineID, PhBudget, OpenAmtAP, InvoicedAP, TotalAP, TotVarAP, VarPercAP, AccPhBudg, AccOpAmAP, AccInvAP, AccTotAP, AccTVarAP, AccVPercAP, PoPhAmt, OpenAmtAR, InvoicedAR, TotalAR, TotVarAR,",
+    "schema_links": {}
+  },
+  {
+    "question_id": 13,
+    "db_id": "NTSB",
+    "question": "Display a count of crashes by lighting condition",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 14,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "Show the tree condition description and the total count of overstory in each condition category.",
+    "raw_llm_output": "SELECT tlu_Tree_Cond.TreeCond_Text AS TreeConditionDescription, COUNT(*) AS TotalOverstory\nFROM tlu_Tree_Cond\nJOIN tbl_Overstory ON tlu_Tree_Cond.TreeCond_Num = tbl_Overstory.TreeCond\nGROUP BY tlu_Tree_Cond.TreeCond_Text;",
+    "extracted_sql": "SELECT tlu_Tree_Cond.TreeCond_Text AS TreeConditionDescription, COUNT(*) AS TotalOverstory\nFROM tlu_Tree_Cond\nJOIN tbl_Overstory ON tlu_Tree_Cond.TreeCond_Num = tbl_Overstory.TreeCond\nGROUP BY tlu_Tree_Cond.TreeCond_Text",
+    "schema_links": {
+      "tlu_Tree_Cond": [
+        "TreeCond_Num",
+        "TreeCond_Text"
+      ],
+      "tbl_Overstory": [
+        "TreeCond"
+      ]
+    }
+  },
+  {
+    "question_id": 15,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What is the average elevation of the Annie Creek Subwatershed?",
+    "raw_llm_output": "SELECT AVG(Elevation) AS AverageElevation\nFROM tbl_Locations\nWHERE Location_ID = (SELECT Location_ID FROM xref_Event_Contacts WHERE Event_ID IN (SELECT Event_ID FROM tbl_Events WHERE Location_ID IN (SELECT Location_ID FROM tbl_Sites WHERE Site_Name LIKE 'Annie Creek%'))) AND Loc_Type = 'Subwatershed'",
+    "extracted_sql": "SELECT AVG(Elevation) AS AverageElevation\nFROM tbl_Locations\nWHERE Location_ID = (SELECT Location_ID FROM xref_Event_Contacts WHERE Event_ID IN (SELECT Event_ID FROM tbl_Events WHERE Location_ID IN (SELECT Location_ID FROM tbl_Sites WHERE Site_Name LIKE 'Annie Creek%'))) AND Loc_Type = 'Subwatershed'",
+    "schema_links": {
+      "tbl_Locations": [
+        "Elevation",
+        "Loc_Type",
+        "Location_ID"
+      ],
+      "xref_Event_Contacts": [
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_ID",
+        "Location_ID"
+      ],
+      "tbl_Sites": [
+        "Site_Name"
+      ]
+    }
+  },
+  {
+    "question_id": 16,
+    "db_id": "NYSED_SRC2022",
+    "question": "What are the average public elementary school level 1, level 2, level 3, and level 4 percent tested for each science assessment? Exclude scores with the value 's'.",
+    "raw_llm_output": "SELECT \n    A.SUBGROUP_NAME,\n    A.SUBJECT,\n    AVG(A.LEVEL1_%TESTED) AS LEVEL1_PERCENT_TESTED,\n    AVG(A.LEVEL2_%TESTED) AS LEVEL2_PERCENT_TESTED,\n    AVG(A.LEVEL3_%TESTED) AS LEVEL3_PERCENT_TESTED,\n    AVG(A.LEVEL4_%TESTED) AS LEVEL4_PERCENT_TESTED\nFROM \n    Annual_EM_SCIENCE A\nWHERE \n    A.LEVEL1_%TESTED != 's'\n    AND A.LEVEL2_%TESTED != 's'\n    AND A.LEVEL3_%TESTED != 's'\n    AND A.LEVEL4_%TESTED != 's'",
+    "extracted_sql": "SELECT \n    A.SUBGROUP_NAME,\n    A.SUBJECT,\n    AVG(A.LEVEL1_%TESTED) AS LEVEL1_PERCENT_TESTED,\n    AVG(A.LEVEL2_%TESTED) AS LEVEL2_PERCENT_TESTED,\n    AVG(A.LEVEL3_%TESTED) AS LEVEL3_PERCENT_TESTED,\n    AVG(A.LEVEL4_%TESTED) AS LEVEL4_PERCENT_TESTED\nFROM \n    Annual_EM_SCIENCE A\nWHERE \n    A.LEVEL1_%TESTED != 's'\n    AND A.LEVEL2_%TESTED != 's'\n    AND A.LEVEL3_%TESTED != 's'\n    AND A.LEVEL4_%TESTED != 's'",
+    "schema_links": {
+      "Annual_EM_SCIENCE": [
+        "SUBGROUP_NAME"
+      ]
+    }
+  },
+  {
+    "question_id": 17,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "What is the average water temperature (celcius) at locations where amphibians were counted?",
+    "raw_llm_output": "SELECT AVG(T.TempC) AS AvgWaterTemp\nFROM tblFieldDataWaterProperties T\nJOIN tblEventDataHerps E ON T.EventID = E.EventID\nJOIN tblLocations L ON T.LocationID = L.LocationID\nWHERE E.EventID IN (\n    SELECT EventID\n    FROM tlinkObservers\n    WHERE ObsInits IN (\n        SELECT ObsInits\n        FROM Observer_LU\n    )\n)\nAND L.Habitat IN (\n    SELECT Habitat\n    FROM tluHabitat\n    WHERE SSMA_TimeStamp = (SELECT MAX(SSMA_TimeStamp) FROM tluHabitat)\n)",
+    "extracted_sql": "SELECT AVG(T.TempC) AS AvgWaterTemp\nFROM tblFieldDataWaterProperties T\nJOIN tblEventDataHerps E ON T.EventID = E.EventID\nJOIN tblLocations L ON T.LocationID = L.LocationID\nWHERE E.EventID IN (\n    SELECT EventID\n    FROM tlinkObservers\n    WHERE ObsInits IN (\n        SELECT ObsInits\n        FROM Observer_LU\n    )\n)\nAND L.Habitat IN (\n    SELECT Habitat\n    FROM tluHabitat\n    WHERE SSMA_TimeStamp = (SELECT MAX(SSMA_TimeStamp) FROM tluHabitat)\n)",
+    "schema_links": {
+      "tblFieldDataWaterProperties": [
+        "EventID",
+        "LocationID",
+        "TempC"
+      ],
+      "tblEventDataHerps": [
+        "EventID"
+      ],
+      "tblLocations": [
+        "Habitat",
+        "LocationID"
+      ],
+      "tlinkObservers": [
+        "EventID",
+        "ObsInits"
+      ],
+      "tluHabitat": [
+        "Habitat",
+        "SSMA_TimeStamp"
+      ],
+      "Observer_LU": [
+        "ObsInits"
+      ]
+    }
+  },
+  {
+    "question_id": 18,
+    "db_id": "NTSB",
+    "question": "Show the average height of all occupants by age. Ignore height values higher than 220 and age values higher than 120. Show in age order from youngest to oldest.",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 19,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "Which species are in both the Oregon Caves National Monument species lookup table and the Lassen Volcanic National Park species lookup table? Include only one row per species.",
+    "raw_llm_output": "SELECT DISTINCT s.Species\nFROM tbl_Db_Meta dm\nJOIN tbl_Db_Revisions dr ON dm.Db_Meta_ID = dr.Db_Meta_ID\nJOIN tlu_Species_CRLA cscl ON dm.Db_Desc = cscl.Species\nJOIN tlu_Species_LABE csle ON dm.Db_Desc = csle.Species\nJOIN tlu_Species_LAVO cslo ON dm.Db_Desc = cslo.Species\nJOIN tlu_Species_ORCA csco ON dm.Db_Desc = csco.Species\nJOIN tlu_Species_WHIS csw ON dm.Db_Desc = csw.Species\nJOIN tlu_Species_REDW csr ON dm.Db_Desc = csr.Species\nJOIN tlu_Species_CRLA csc ON dm.Db_Desc = csc.Species\nJOIN tlu_Species_LABE csl ON dm.Db_Desc = csl.Species\nJOIN tlu_Species_LAVO cslv ON dm.Db_Desc = cslv.Species\nJOIN tlu_Species_ORCA cso ON dm.Db_Desc = cso.Species\nJOIN tlu_Species_WHIS csw ON dm.Db_Desc = csw.Species\nJOIN tlu_Species_REDW csr ON",
+    "extracted_sql": "SELECT DISTINCT s.Species\nFROM tbl_Db_Meta dm\nJOIN tbl_Db_Revisions dr ON dm.Db_Meta_ID = dr.Db_Meta_ID\nJOIN tlu_Species_CRLA cscl ON dm.Db_Desc = cscl.Species\nJOIN tlu_Species_LABE csle ON dm.Db_Desc = csle.Species\nJOIN tlu_Species_LAVO cslo ON dm.Db_Desc = cslo.Species\nJOIN tlu_Species_ORCA csco ON dm.Db_Desc = csco.Species\nJOIN tlu_Species_WHIS csw ON dm.Db_Desc = csw.Species\nJOIN tlu_Species_REDW csr ON dm.Db_Desc = csr.Species\nJOIN tlu_Species_CRLA csc ON dm.Db_Desc = csc.Species\nJOIN tlu_Species_LABE csl ON dm.Db_Desc = csl.Species\nJOIN tlu_Species_LAVO cslv ON dm.Db_Desc = cslv.Species\nJOIN tlu_Species_ORCA cso ON dm.Db_Desc = cso.Species\nJOIN tlu_Species_WHIS csw ON dm.Db_Desc = csw.Species\nJOIN tlu_Species_REDW csr ON",
+    "schema_links": {}
+  },
+  {
+    "question_id": 20,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "For each year, display a count of distinct species in the oregon caves national monument and preserve species lookup table.",
+    "raw_llm_output": "SELECT DISTINCT tlu_Species_LABE.Species\nFROM tlu_Species_LABE\nWHERE tlu_Species_LABE.Park = 'Oregon Caves National Monument'\nAND tlu_Species_LABE.SampleYear = YEAR(tlu_Species_LABE.Upload_Date)\nGROUP BY tlu_Species_LABE.Species\nORDER BY tlu_Species_LABE.Species;",
+    "extracted_sql": "SELECT DISTINCT tlu_Species_LABE.Species\nFROM tlu_Species_LABE\nWHERE tlu_Species_LABE.Park = 'Oregon Caves National Monument'\nAND tlu_Species_LABE.SampleYear = YEAR(tlu_Species_LABE.Upload_Date)\nGROUP BY tlu_Species_LABE.Species\nORDER BY tlu_Species_LABE.Species",
+    "schema_links": {
+      "tlu_Species_LABE": [
+        "Park",
+        "SampleYear",
+        "Species"
+      ]
+    }
+  },
+  {
+    "question_id": 21,
+    "db_id": "PacificIslandLandbirds",
+    "question": "How many stations has the Hawaii Amakihi been observed at?",
+    "raw_llm_output": "SELECT COUNT(DISTINCT tbl_Stations.Station_ID) AS Num_Stations\nFROM tbl_Stations\nJOIN xref_Event_Contacts ON tbl_Stations.Station_ID = xref_Event_Contacts.Event_ID\nJOIN tbl_Observations ON xref_Event_Contacts.Contact_ID = tbl_Observations.Contact_ID\nWHERE tbl_Observations.Observation_ID IN (\n    SELECT Observation_ID\n    FROM tbl_Observations\n    WHERE Species_ID IN (\n        SELECT Species_ID\n        FROM tlu_Species\n        WHERE Common_Name = 'Hawaii Amakihi'\n    )\n)",
+    "extracted_sql": "SELECT COUNT(DISTINCT tbl_Stations.Station_ID) AS Num_Stations\nFROM tbl_Stations\nJOIN xref_Event_Contacts ON tbl_Stations.Station_ID = xref_Event_Contacts.Event_ID\nJOIN tbl_Observations ON xref_Event_Contacts.Contact_ID = tbl_Observations.Contact_ID\nWHERE tbl_Observations.Observation_ID IN (\n    SELECT Observation_ID\n    FROM tbl_Observations\n    WHERE Species_ID IN (\n        SELECT Species_ID\n        FROM tlu_Species\n        WHERE Common_Name = 'Hawaii Amakihi'\n    )\n)",
+    "schema_links": {
+      "tbl_Stations": [
+        "Station_ID"
+      ],
+      "xref_Event_Contacts": [
+        "Contact_ID",
+        "Event_ID"
+      ],
+      "tbl_Observations": [
+        "Observation_ID",
+        "Species_ID"
+      ],
+      "tlu_Species": [
+        "Common_Name",
+        "Species_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 22,
+    "db_id": "SBODemoUS-Finance",
+    "question": "What year had the highest rate for currency type 'CAN' from data source I?",
+    "raw_llm_output": "ODRSSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum,",
+    "extracted_sql": "ODRSSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum,",
+    "schema_links": {}
+  },
+  {
+    "question_id": 23,
+    "db_id": "CratersWildlifeObservations",
+    "question": "What is the species, year and month of the roadkill observation with the highest number killed documented?",
+    "raw_llm_output": "SELECT VERTEBRATES.Species, ROADKILL.Year, ROADKILL.Month\nFROM VERTEBRATES\nJOIN ROADKILL ON VERTEBRATES.Species = ROADKILL.Species\nORDER BY ROADKILL.number_killed DESC\nLIMIT 1",
+    "extracted_sql": "SELECT VERTEBRATES.Species, ROADKILL.Year, ROADKILL.Month\nFROM VERTEBRATES\nJOIN ROADKILL ON VERTEBRATES.Species = ROADKILL.Species\nORDER BY ROADKILL.number_killed DESC\nLIMIT 1",
+    "schema_links": {
+      "VERTEBRATES": [
+        "Species"
+      ],
+      "Roadkill": [
+        "Month",
+        "Species",
+        "Year",
+        "number_killed"
+      ]
+    }
+  },
+  {
+    "question_id": 24,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show the comments for roadkill entries made before 1990",
+    "raw_llm_output": "SELECT Comments\nFROM Roadkill\nWHERE Date < '1990-01-01'",
+    "extracted_sql": "SELECT Comments\nFROM Roadkill\nWHERE Date < '1990-01-01'",
+    "schema_links": {
+      "Roadkill": [
+        "Comments",
+        "Date"
+      ]
+    }
+  },
+  {
+    "question_id": 25,
+    "db_id": "NYSED_SRC2022",
+    "question": "What are the entity codes, names and percentage inexperience teachers, of the five public schools with the highest percentage of inexperienced teachers in 2021?",
+    "raw_llm_output": "SELECT \n    T.ENTITY_CD,\n    T.ENTITY_NAME,\n    T.PER_TEACH_INEXP\nFROM \n    Inexperienced_Teachers_and_Principals T\nJOIN \n    Institution_Grouping I ON T.INSTITUTION_ID = I.INSTITUTION_ID\nWHERE \n    I.GROUP_CODE = 'PUBLIC'\n    AND T.YEAR = 2021\nORDER BY \n    T.PER_TEACH_INEXP DESC\nLIMIT 5;",
+    "extracted_sql": "SELECT \n    T.ENTITY_CD,\n    T.ENTITY_NAME,\n    T.PER_TEACH_INEXP\nFROM \n    Inexperienced_Teachers_and_Principals T\nJOIN \n    Institution_Grouping I ON T.INSTITUTION_ID = I.INSTITUTION_ID\nWHERE \n    I.GROUP_CODE = 'PUBLIC'\n    AND T.YEAR = 2021\nORDER BY \n    T.PER_TEACH_INEXP DESC\nLIMIT 5",
+    "schema_links": {
+      "Inexperienced_Teachers_and_Principals": [
+        "ENTITY_CD",
+        "ENTITY_NAME",
+        "INSTITUTION_ID",
+        "PER_TEACH_INEXP",
+        "YEAR"
+      ],
+      "Institution_Grouping": [
+        "GROUP_CODE",
+        "INSTITUTION_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 26,
+    "db_id": "NTSB",
+    "question": "Show a count of minor injuries by vehicle make. The lookup code for minor injuries is 1.",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 27,
+    "db_id": "SBODemoUS-Service",
+    "question": "Show the assigned date, response date, and resolved date of service calls that originated on the web",
+    "raw_llm_output": "SELECT ACT1.AssignedDate, ACT1.ResponseDate, ACT1.ResolvedDate\nFROM ACT1\nJOIN OSLT ON ACT1.Instance = OSLT.Instance\nWHERE OSLT.Origin = 'web'",
+    "extracted_sql": "SELECT ACT1.AssignedDate, ACT1.ResponseDate, ACT1.ResolvedDate\nFROM ACT1\nJOIN OSLT ON ACT1.Instance = OSLT.Instance\nWHERE OSLT.Origin = 'web'",
+    "schema_links": {
+      "OSLT": [
+        "Instance"
+      ],
+      "ACT1": []
+    }
+  },
+  {
+    "question_id": 28,
+    "db_id": "PacificIslandLandbirds",
+    "question": "What species has Patrick Hart observed? List all of them by their scientific and common names. Don't include duplicate rows.",
+    "raw_llm_output": "SELECT DISTINCT tbl_Observations.Species_ID, tlu_Species.Common_Name, tlu_Species.Scientific_Name\nFROM tbl_Observations\nJOIN tbl_Transect ON tbl_Observations.Event_ID = tbl_Transect.Event_ID\nJOIN tbl_Stations ON tbl_Transect.Station_ID = tbl_Stations.Station_ID\nJOIN xref_Event_Contacts ON tbl_Observations.Event_ID = xref_Event_Contacts.Event_ID\nJOIN tlu_Species ON tbl_Observations.Species_ID = tlu_Species.Species_ID\nWHERE xref_Event_Contacts.Contact_ID = (SELECT Contact_ID FROM tlu_Contacts WHERE First_Name = 'Patrick' AND Last_Name = 'Hart')",
+    "extracted_sql": "SELECT DISTINCT tbl_Observations.Species_ID, tlu_Species.Common_Name, tlu_Species.Scientific_Name\nFROM tbl_Observations\nJOIN tbl_Transect ON tbl_Observations.Event_ID = tbl_Transect.Event_ID\nJOIN tbl_Stations ON tbl_Transect.Station_ID = tbl_Stations.Station_ID\nJOIN xref_Event_Contacts ON tbl_Observations.Event_ID = xref_Event_Contacts.Event_ID\nJOIN tlu_Species ON tbl_Observations.Species_ID = tlu_Species.Species_ID\nWHERE xref_Event_Contacts.Contact_ID = (SELECT Contact_ID FROM tlu_Contacts WHERE First_Name = 'Patrick' AND Last_Name = 'Hart')",
+    "schema_links": {
+      "tbl_Observations": [
+        "Event_ID",
+        "Species_ID"
+      ],
+      "tlu_Species": [
+        "Common_Name",
+        "Scientific_Name",
+        "Species_ID"
+      ],
+      "tbl_Stations": [
+        "Station_ID"
+      ],
+      "xref_Event_Contacts": [
+        "Contact_ID",
+        "Event_ID"
+      ],
+      "tlu_Contacts": [
+        "Contact_ID",
+        "First_Name",
+        "Last_Name"
+      ],
+      "tbl_Transect": []
+    }
+  },
+  {
+    "question_id": 29,
+    "db_id": "NTSB",
+    "question": "Which vehicle make has the most instances of mismatched front left tires? That is, where the left front tire size on the vehicle does not match the manufacturers first recommended front tire size.",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 30,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "show the heaviest turtle for each sex",
+    "raw_llm_output": "SELECT tls.Sex, tlt.Scientific_Name, tlt.Common_Name, tlt.TSN, tlt.Carapace_Length, tlt.Carapace_Width\nFROM tblFieldDataTurtleMeasurements tlm\nJOIN tblLocations tl ON tlm.LocationID = tl.LocationID\nJOIN tblNativity_LU tln ON tl.ParkCode = tln.NativityID\nJOIN tblResidency_LU tlr ON tl.Project = tlr.Project\nJOIN tbltluSpecies tlt ON tlm.Species_Code = tlt.Species_Code\nWHERE tlm.Sex = 'Female' OR tlm.Sex = 'Male'\nORDER BY tlm.Carapace_Length DESC, tlm.Carapace_Width DESC;",
+    "extracted_sql": "SELECT tls.Sex, tlt.Scientific_Name, tlt.Common_Name, tlt.TSN, tlt.Carapace_Length, tlt.Carapace_Width\nFROM tblFieldDataTurtleMeasurements tlm\nJOIN tblLocations tl ON tlm.LocationID = tl.LocationID\nJOIN tblNativity_LU tln ON tl.ParkCode = tln.NativityID\nJOIN tblResidency_LU tlr ON tl.Project = tlr.Project\nJOIN tbltluSpecies tlt ON tlm.Species_Code = tlt.Species_Code\nWHERE tlm.Sex = 'Female' OR tlm.Sex = 'Male'\nORDER BY tlm.Carapace_Length DESC, tlm.Carapace_Width DESC",
+    "schema_links": {
+      "tblFieldDataTurtleMeasurements": [
+        "Carapace_Length",
+        "Carapace_Width",
+        "LocationID",
+        "Sex",
+        "Species_Code"
+      ],
+      "tblLocations": [
+        "LocationID",
+        "ParkCode",
+        "Project"
+      ],
+      "tblNativity_LU": [
+        "NativityID"
+      ],
+      "tblResidency_LU": []
+    }
+  },
+  {
+    "question_id": 31,
+    "db_id": "SBODemoUS-General",
+    "question": "What is the resource name, type, group code, and resource cost 1 of the employee resource with employee ID 9?",
+    "raw_llm_output": "Var, DueDate, CloseDate, Overdue, Valid, LogInstanc\nPHI1: AbsEntry, LineID, PhBudget, OpenAmtAP, InvoicedAP, TotalAP, TotVarAP, VarPercAP, AccPhBudg, AccOpAmAP, AccInvAP, AccTotAP, AccTVarAP, AccVPercAP, PoPhAmt, OpenAmtAR, InvoicedAR, TotalAR, TotVarAR, VarPercAR, AccPoPhAmt, AccOpAmAR, AccInvAR, AccTotAR, AccTVarAR, AccVPercAR, ActICCost, ActRCCost, ActAddCost, ActPrCost, ActBPrCost, TotalVar, DueDate, CloseDate, Overdue, Valid, LogInstanc\nPHI2: AbsEntry, LineID, PhBudget, OpenAmtAP, InvoicedAP, TotalAP, TotVarAP, VarPercAP, AccPhBudg, AccOpAmAP, AccInvAP, AccTotAP, AccTVarAP, AccVPercAP, PoPhAmt, OpenAmtAR, InvoicedAR, TotalAR, TotVarAR,",
+    "extracted_sql": "Var, DueDate, CloseDate, Overdue, Valid, LogInstanc\nPHI1: AbsEntry, LineID, PhBudget, OpenAmtAP, InvoicedAP, TotalAP, TotVarAP, VarPercAP, AccPhBudg, AccOpAmAP, AccInvAP, AccTotAP, AccTVarAP, AccVPercAP, PoPhAmt, OpenAmtAR, InvoicedAR, TotalAR, TotVarAR, VarPercAR, AccPoPhAmt, AccOpAmAR, AccInvAR, AccTotAR, AccTVarAR, AccVPercAR, ActICCost, ActRCCost, ActAddCost, ActPrCost, ActBPrCost, TotalVar, DueDate, CloseDate, Overdue, Valid, LogInstanc\nPHI2: AbsEntry, LineID, PhBudget, OpenAmtAP, InvoicedAP, TotalAP, TotVarAP, VarPercAP, AccPhBudg, AccOpAmAP, AccInvAP, AccTotAP, AccTVarAP, AccVPercAP, PoPhAmt, OpenAmtAR, InvoicedAR, TotalAR, TotVarAR,",
+    "schema_links": {}
+  },
+  {
+    "question_id": 32,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "Show the type ID and name of each employee type",
+    "raw_llm_output": "SELECT OHED.typeID, OHED.name\nFROM OHED\nJOIN OHTY ON OHED.edType = OHTY.typeID",
+    "extracted_sql": "SELECT OHED.typeID, OHED.name\nFROM OHED\nJOIN OHTY ON OHED.edType = OHTY.typeID",
+    "schema_links": {
+      "OHED": [
+        "edType",
+        "name"
+      ],
+      "OHTY": [
+        "typeID"
+      ]
+    }
+  },
+  {
+    "question_id": 33,
+    "db_id": "NTSB",
+    "question": "Show me occupant mortality counts by belt use category. A mortality occured (was fatal) indicated by lookup code 1.",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 34,
+    "db_id": "NTSB",
+    "question": "What are the case ids, vehicle numbers, and event data recording summary numbers of the vehicles that had 10 events recorded in their event data recorder?",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 35,
+    "db_id": "NTSB",
+    "question": "What vehicle make has the oldest average model year?",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 36,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "Show a count of roads and trails by layer.",
+    "raw_llm_output": "SELECT tlu_Roads_and_Trails.Layer, COUNT(*) AS Count\nFROM tlu_Roads_and_Trails\nGROUP BY tlu_Roads_and_Trails.Layer;",
+    "extracted_sql": "SELECT tlu_Roads_and_Trails.Layer, COUNT(*) AS Count\nFROM tlu_Roads_and_Trails\nGROUP BY tlu_Roads_and_Trails.Layer",
+    "schema_links": {
+      "tlu_Roads_and_Trails": [
+        "Layer"
+      ]
+    }
+  },
+  {
+    "question_id": 37,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "Show the site description of locations at plots that were in events in 2001",
+    "raw_llm_output": "SELECT tbl_Locations.SiteDescription\nFROM tbl_Locations\nJOIN tbl_Events ON tbl_Locations.Location_ID = tbl_Events.Location_ID\nWHERE tbl_Events.Event_Date = '2001-01-01'",
+    "extracted_sql": "SELECT tbl_Locations.SiteDescription\nFROM tbl_Locations\nJOIN tbl_Events ON tbl_Locations.Location_ID = tbl_Events.Location_ID\nWHERE tbl_Events.Event_Date = '2001-01-01'",
+    "schema_links": {
+      "tbl_Locations": [
+        "Location_ID",
+        "SiteDescription"
+      ],
+      "tbl_Events": [
+        "Event_Date",
+        "Location_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 38,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "Show the municipality key, home city, home phone number, work city and office phone number of employees on the sales team.",
+    "raw_llm_output": "SELECT OHST.MunKey, HEM1.homeCity, HEM1.homeTel, HEM1.workCity, HEM1.officeTel\nFROM HEM1\nJOIN OHST ON HEM1.statusID = OHST.statusID\nJOIN HEM6 ON HEM1.empID = HEM6.empID\nWHERE HEM6.line = 'Sales'",
+    "extracted_sql": "SELECT OHST.MunKey, HEM1.homeCity, HEM1.homeTel, HEM1.workCity, HEM1.officeTel\nFROM HEM1\nJOIN OHST ON HEM1.statusID = OHST.statusID\nJOIN HEM6 ON HEM1.empID = HEM6.empID\nWHERE HEM6.line = 'Sales'",
+    "schema_links": {
+      "OHST": [
+        "statusID"
+      ],
+      "HEM1": [
+        "empID"
+      ],
+      "HEM6": [
+        "empID",
+        "line"
+      ]
+    }
+  },
+  {
+    "question_id": 39,
+    "db_id": "ATBI",
+    "question": "For each event ID, show the count of nested sub plots for each cover class text description.",
+    "raw_llm_output": "SELECT Event_ID, CoverClass_Text, COUNT(*) AS Count\nFROM tbl_Nests\nJOIN tlu_Cover_Cls ON tlu_Cover_Cls.CoverClass_Text = tbl_Nests.Cover\nGROUP BY Event_ID, CoverClass_Text;",
+    "extracted_sql": "SELECT Event_ID, CoverClass_Text, COUNT(*) AS Count\nFROM tbl_Nests\nJOIN tlu_Cover_Cls ON tlu_Cover_Cls.CoverClass_Text = tbl_Nests.Cover\nGROUP BY Event_ID, CoverClass_Text",
+    "schema_links": {
+      "tbl_Nests": [
+        "Cover",
+        "Event_ID"
+      ],
+      "tlu_Cover_Cls": [
+        "CoverClass_Text"
+      ]
+    }
+  },
+  {
+    "question_id": 40,
+    "db_id": "NTSB",
+    "question": "How many different vehicles are there?",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 41,
+    "db_id": "SBODemoUS-Banking",
+    "question": "What are the account numbers that have checks for payment with more than one line? Include only one entry per account number.",
+    "raw_llm_output": ", CheckAct, CheckAbs, BnkActKey, ManualChk, FiscalID, OrigIssdBy, Endorse, EndorsChNo, EnAcctNum, EncryptIV\nOCPM: DocEntry, DocNum, DocType, Canceled, Handwrtten, Printed, DocDate, DocDueDate, CardCode, CardName, Address, DdctPrcnt, DdctSum, DdctSumFC, CashAcct, CashSum, CashSumFC, CreditSum, CredSumFC, CheckAcct, CheckSum, CheckSumFC, TrsfrAcct, TrsfrSum, TrsfrSumFC, TrsfrDate, TrsfrRef, PayNoDoc, NoDocSum, NoDocSumFC, DocCurr, DiffCurr, DocRate, SysRate, DocTotal, DocTotalFC, Ref1, Ref2, CounterRef, Comments, JrnlMemo, TransId, DocTime, ShowAtCard, SpiltTrans, CreateTran, Flags, CntctCode, DdctSumSy, CashSumSy, CredSumSy, CheckSumSy, TrsfrSumSy, NoDocSumSy, Doc",
+    "extracted_sql": ", CheckAct, CheckAbs, BnkActKey, ManualChk, FiscalID, OrigIssdBy, Endorse, EndorsChNo, EnAcctNum, EncryptIV\nOCPM: DocEntry, DocNum, DocType, Canceled, Handwrtten, Printed, DocDate, DocDueDate, CardCode, CardName, Address, DdctPrcnt, DdctSum, DdctSumFC, CashAcct, CashSum, CashSumFC, CreditSum, CredSumFC, CheckAcct, CheckSum, CheckSumFC, TrsfrAcct, TrsfrSum, TrsfrSumFC, TrsfrDate, TrsfrRef, PayNoDoc, NoDocSum, NoDocSumFC, DocCurr, DiffCurr, DocRate, SysRate, DocTotal, DocTotalFC, Ref1, Ref2, CounterRef, Comments, JrnlMemo, TransId, DocTime, ShowAtCard, SpiltTrans, CreateTran, Flags, CntctCode, DdctSumSy, CashSumSy, CredSumSy, CheckSumSy, TrsfrSumSy, NoDocSumSy, Doc",
+    "schema_links": {}
+  },
+  {
+    "question_id": 42,
+    "db_id": "SBODemoUS-Sales Opportunities",
+    "question": "For row-level sales opportunity data, show the weighted amount in both system and local currency for rows with the close date occuring in 2014.",
+    "raw_llm_output": "SELECT OPR2.WtSumSys, OPR2.WtSumLoc\nFROM OPR2\nWHERE OPR2.CloseDate BETWEEN '2014-01-01' AND '2014-12-31'",
+    "extracted_sql": "SELECT OPR2.WtSumSys, OPR2.WtSumLoc\nFROM OPR2\nWHERE OPR2.CloseDate BETWEEN '2014-01-01' AND '2014-12-31'",
+    "schema_links": {
+      "OPR2": []
+    }
+  },
+  {
+    "question_id": 43,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "Show a count of turtle measurements made by each agency.",
+    "raw_llm_output": "SELECT T.LocID, T.ParkCode, T.Project, T.SiteID, T.EstHError, T.AccNotes, T.Elevation, T.EstVError, T.Aspect, T.Slope, T.Notes, T.Habitat, T.SMA_TimeStamp\nFROM tblLocations T\nJOIN tlinkObservers ON T.LocationID = tlinkObservers.EventID\nJOIN tblFieldDataTurtleMeasurements F ON T.LocationID = F.LocationID\nGROUP BY T.LocID, T.ParkCode, T.Project, T.SiteID, T.EstHError, T.AccNotes, T.Elevation, T.EstVError, T.Aspect, T.Slope, T.Notes, T.Habitat, T.SMA_TimeStamp",
+    "extracted_sql": "SELECT T.LocID, T.ParkCode, T.Project, T.SiteID, T.EstHError, T.AccNotes, T.Elevation, T.EstVError, T.Aspect, T.Slope, T.Notes, T.Habitat, T.SMA_TimeStamp\nFROM tblLocations T\nJOIN tlinkObservers ON T.LocationID = tlinkObservers.EventID\nJOIN tblFieldDataTurtleMeasurements F ON T.LocationID = F.LocationID\nGROUP BY T.LocID, T.ParkCode, T.Project, T.SiteID, T.EstHError, T.AccNotes, T.Elevation, T.EstVError, T.Aspect, T.Slope, T.Notes, T.Habitat, T.SMA_TimeStamp",
+    "schema_links": {
+      "tblLocations": [
+        "AccNotes",
+        "Aspect",
+        "Elevation",
+        "EstHError",
+        "EstVError",
+        "Habitat",
+        "LocationID",
+        "Notes",
+        "ParkCode",
+        "Project",
+        "SiteID",
+        "Slope"
+      ],
+      "tlinkObservers": [
+        "EventID"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "LocationID"
+      ]
+    }
+  },
+  {
+    "question_id": 44,
+    "db_id": "NTSB",
+    "question": "list all of the cases, vehicle number, occupant number, and number of injuries for cases with an occupant that sustained more than one injury",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 45,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What are the X and Y coordinates, and the species code, of the tree with tag ID 144",
+    "raw_llm_output": "SELECT tbl_Tree_Tags.Xcoord, tbl_Tree_Tags.Ycoord, tbl_Tree_Tags.SpCode\nFROM tbl_Tree_Tags\nWHERE Tree_Tag_ID = 144;",
+    "extracted_sql": "SELECT tbl_Tree_Tags.Xcoord, tbl_Tree_Tags.Ycoord, tbl_Tree_Tags.SpCode\nFROM tbl_Tree_Tags\nWHERE Tree_Tag_ID = 144",
+    "schema_links": {
+      "tbl_Tree_Tags": [
+        "SpCode",
+        "Tree_Tag_ID",
+        "Xcoord",
+        "Ycoord"
+      ]
+    }
+  },
+  {
+    "question_id": 46,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What is the species code and diameter at breast height of the witness tree that is furthest from the marking stake? Exclude location ID 4 from the result.",
+    "raw_llm_output": "SELECT \n    tbl_Seedlings.SpCode,\n    tbl_Saplings.DClass1\nFROM \n    tbl_Seedlings\nJOIN \n    tbl_Saplings ON tbl_Seedlings.Event_ID = tbl_Saplings.Event_ID\nJOIN \n    tbl_WitnessTrees ON tbl_Seedlings.Event_ID = tbl_WitnessTrees.Event_ID\nWHERE \n    tbl_WitnessTrees.Xcoord > (\n        SELECT \n            MIN(Xcoord)\n        FROM \n            tbl_WitnessTrees\n        WHERE \n            Location_ID != 4\n    )",
+    "extracted_sql": "SELECT \n    tbl_Seedlings.SpCode,\n    tbl_Saplings.DClass1\nFROM \n    tbl_Seedlings\nJOIN \n    tbl_Saplings ON tbl_Seedlings.Event_ID = tbl_Saplings.Event_ID\nJOIN \n    tbl_WitnessTrees ON tbl_Seedlings.Event_ID = tbl_WitnessTrees.Event_ID\nWHERE \n    tbl_WitnessTrees.Xcoord > (\n        SELECT \n            MIN(Xcoord)\n        FROM \n            tbl_WitnessTrees\n        WHERE \n            Location_ID != 4\n    )",
+    "schema_links": {
+      "tbl_Seedlings": [
+        "Event_ID",
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "DClass1",
+        "Event_ID"
+      ],
+      "tbl_WitnessTrees": [
+        "Location_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 47,
+    "db_id": "NYSED_SRC2022",
+    "question": "How many  elementary students in the male sub group were given the Science4 assessment in 2021 at FORTS FERRY SCHOOL?",
+    "raw_llm_output": "SELECT COUNT(*) \nFROM ACC_HS_ELP \nWHERE INSTITUTION_ID = 'FORTS FERRY SCHOOL' \n  AND YEAR = 2021 \n  AND SUBGROUP_NAME = 'male' \n  AND SUBJECT = 'Science4';",
+    "extracted_sql": "SELECT COUNT(*) \nFROM ACC_HS_ELP \nWHERE INSTITUTION_ID = 'FORTS FERRY SCHOOL' \n  AND YEAR = 2021 \n  AND SUBGROUP_NAME = 'male' \n  AND SUBJECT = 'Science4'",
+    "schema_links": {
+      "ACC_HS_ELP": [
+        "INSTITUTION_ID",
+        "SUBGROUP_NAME",
+        "SUBJECT",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 48,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "what is the average weight of all turtles?",
+    "raw_llm_output": "SELECT AVG(Weight) AS Average_Turtle_Weight\nFROM tblFieldDataTurtleMeasurements\nWHERE Species_Code = (SELECT Species_Code FROM tluSpecies WHERE Common_Name = 'Turtle') AND SSMA_TimeStamp >= '2016-01-01' AND SSMA_TimeStamp <= '2016-12-31';",
+    "extracted_sql": "SELECT AVG(Weight) AS Average_Turtle_Weight\nFROM tblFieldDataTurtleMeasurements\nWHERE Species_Code = (SELECT Species_Code FROM tluSpecies WHERE Common_Name = 'Turtle') AND SSMA_TimeStamp >= '2016-01-01' AND SSMA_TimeStamp <= '2016-12-31'",
+    "schema_links": {
+      "tblFieldDataTurtleMeasurements": [
+        "SSMA_TimeStamp",
+        "Species_Code",
+        "Weight"
+      ],
+      "tluSpecies": [
+        "Common_Name",
+        "Species_Code"
+      ]
+    }
+  },
+  {
+    "question_id": 49,
+    "db_id": "SBODemoUS-Reports",
+    "question": "How many queries are there in each category?",
+    "raw_llm_output": "SELECT DISTINCT Category FROM OQCN;",
+    "extracted_sql": "SELECT DISTINCT Category FROM OQCN",
+    "schema_links": {
+      "OQCN": []
+    }
+  },
+  {
+    "question_id": 50,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show the definition of habitats that have more than 40 invertebrate records.",
+    "raw_llm_output": "SELECT HABITAT_CODES.Definition\nFROM HABITAT_CODES\nJOIN INVERTEBRATES ON HABITAT_CODES.Code = INVERTEBRATES.Habitat\nWHERE INVERTEBRATES.Number > 40;",
+    "extracted_sql": "SELECT HABITAT_CODES.Definition\nFROM HABITAT_CODES\nJOIN INVERTEBRATES ON HABITAT_CODES.Code = INVERTEBRATES.Habitat\nWHERE INVERTEBRATES.Number > 40",
+    "schema_links": {
+      "HABITAT_CODES": [
+        "Code",
+        "Definition"
+      ],
+      "INVERTEBRATES": [
+        "Habitat",
+        "Number"
+      ]
+    }
+  },
+  {
+    "question_id": 51,
+    "db_id": "NYSED_SRC2022",
+    "question": "How many public school entities are in each accountability status in the year 2022?",
+    "raw_llm_output": "SELECT DISTINCT T.INSTITUTION_ID, T.ENTITY_CD, T.ENTITY_NAME, T.YEAR, T.INDICATOR, T.SUBGROUP_NAME, T.LEVEL, T.OVERRIDE\nFROM Accountability_Status_by_Subgroup T\nWHERE T.YEAR = '2022' AND T.OVERALL_STATUS IN ('A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z')",
+    "extracted_sql": "SELECT DISTINCT T.INSTITUTION_ID, T.ENTITY_CD, T.ENTITY_NAME, T.YEAR, T.INDICATOR, T.SUBGROUP_NAME, T.LEVEL, T.OVERRIDE\nFROM Accountability_Status_by_Subgroup T\nWHERE T.YEAR = '2022' AND T.OVERALL_STATUS IN ('A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z')",
+    "schema_links": {
+      "Accountability_Status_by_Subgroup": [
+        "ENTITY_CD",
+        "ENTITY_NAME",
+        "INSTITUTION_ID",
+        "OVERALL_STATUS",
+        "OVERRIDE",
+        "SUBGROUP_NAME",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 52,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "Show the average slope of macro habitat events with Upland hydrology",
+    "raw_llm_output": "SELECT AVG(MacroHab) AS AverageSlope\nFROM tbl_MacroHabitat\nWHERE Hydrology = 'Upland' AND Event_ID IN (\n    SELECT Event_ID FROM tbl_Event_Details\n    WHERE SSMA_TimeStamp IN (\n        SELECT SSMA_TimeStamp FROM tbl_Db_Meta\n        WHERE Db_Desc = 'Event'\n    )\n)",
+    "extracted_sql": "SELECT AVG(MacroHab) AS AverageSlope\nFROM tbl_MacroHabitat\nWHERE Hydrology = 'Upland' AND Event_ID IN (\n    SELECT Event_ID FROM tbl_Event_Details\n    WHERE SSMA_TimeStamp IN (\n        SELECT SSMA_TimeStamp FROM tbl_Db_Meta\n        WHERE Db_Desc = 'Event'\n    )\n)",
+    "schema_links": {
+      "tbl_MacroHabitat": [
+        "Event_ID",
+        "Hydrology",
+        "MacroHab"
+      ],
+      "tbl_Event_Details": [
+        "Event_ID",
+        "SSMA_TimeStamp"
+      ],
+      "tbl_Db_Meta": [
+        "Db_Desc",
+        "SSMA_TimeStamp"
+      ]
+    }
+  },
+  {
+    "question_id": 53,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "Show the average snake weight and snout-to-vent length by sex.",
+    "raw_llm_output": "SELECT tlf.Sex, tlf.SVL, tlf.TLength\nFROM tblFieldDataSnakeDataCollection tlf\nGROUP BY tlf.Sex;",
+    "extracted_sql": "SELECT tlf.Sex, tlf.SVL, tlf.TLength\nFROM tblFieldDataSnakeDataCollection tlf\nGROUP BY tlf.Sex",
+    "schema_links": {
+      "tblFieldDataSnakeDataCollection": [
+        "SVL",
+        "Sex",
+        "TLength"
+      ]
+    }
+  },
+  {
+    "question_id": 54,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What is the distance between the highest and lowest X coordinate locations, and the distance between highest and lowest Y coordinate locations?",
+    "raw_llm_output": "SELECT \n    MAX(X_coord) - MIN(X_coord) AS max_min_x_distance,\n    MAX(Y_coord) - MIN(Y_coord) AS max_min_y_distance\nFROM \n    tbl_Locations",
+    "extracted_sql": "SELECT \n    MAX(X_coord) - MIN(X_coord) AS max_min_x_distance,\n    MAX(Y_coord) - MIN(Y_coord) AS max_min_y_distance\nFROM \n    tbl_Locations",
+    "schema_links": {
+      "tbl_Locations": [
+        "X_Coord",
+        "Y_Coord"
+      ]
+    }
+  },
+  {
+    "question_id": 55,
+    "db_id": "NTSB",
+    "question": "Display a count of all vehicles by glazing (glass) impact damage category",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 56,
+    "db_id": "NYSED_SRC2022",
+    "question": "How many board of cooperative educational services are there?",
+    "raw_llm_output": "SELECT COUNT(*) \nFROM Institution_Grouping \nWHERE GROUP_NAME = 'Board of Cooperative Educational Services';",
+    "extracted_sql": "SELECT COUNT(*) \nFROM Institution_Grouping \nWHERE GROUP_NAME = 'Board of Cooperative Educational Services'",
+    "schema_links": {
+      "Institution_Grouping": [
+        "GROUP_NAME"
+      ]
+    }
+  },
+  {
+    "question_id": 57,
+    "db_id": "SBODemoUS-Business Partners",
+    "question": "Display the payment code and tax code for current business partners whos closing date procedure number is lower than 35",
+    "raw_llm_output": " Email, Address, City, State, Country, Building, LineNum, FirstName, MiddleName, LastName, LicTradNum, AddrType, Address2, Address3, StreetNo, AddressID, ParentCode, ParentName, ParentType, ParentCode2, ParentName2, ParentType2, ParentCode3, ParentName3, ParentType3, ParentCode4, ParentName4, ParentType4, ParentCode5, ParentName5, ParentType5, ParentCode6, ParentName6, ParentType6, ParentCode7, ParentName7, ParentType7, ParentCode8, ParentName8, ParentType8, ParentCode9, ParentName9, ParentType9, ParentCode10, ParentName10, ParentType10, ParentCode11, ParentName10, ParentType10, ParentCode12, ParentName12, ParentType12, ParentCode13, ParentName13, ParentType13, ParentCode14, ParentName14, ParentType14, ParentCode15, ParentName15, ParentType15, ParentCode16, ParentName16, ParentType16, ParentCode17,",
+    "extracted_sql": "Email, Address, City, State, Country, Building, LineNum, FirstName, MiddleName, LastName, LicTradNum, AddrType, Address2, Address3, StreetNo, AddressID, ParentCode, ParentName, ParentType, ParentCode2, ParentName2, ParentType2, ParentCode3, ParentName3, ParentType3, ParentCode4, ParentName4, ParentType4, ParentCode5, ParentName5, ParentType5, ParentCode6, ParentName6, ParentType6, ParentCode7, ParentName7, ParentType7, ParentCode8, ParentName8, ParentType8, ParentCode9, ParentName9, ParentType9, ParentCode10, ParentName10, ParentType10, ParentCode11, ParentName10, ParentType10, ParentCode12, ParentName12, ParentType12, ParentCode13, ParentName13, ParentType13, ParentCode14, ParentName14, ParentType14, ParentCode15, ParentName15, ParentType15, ParentCode16, ParentName16, ParentType16, ParentCode17,",
+    "schema_links": {}
+  },
+  {
+    "question_id": 58,
+    "db_id": "ATBI",
+    "question": "Which tree species were recorded as mature overstory but not as saplings? Include the species name and common name.",
+    "raw_llm_output": "SELECT tps.CommonName, tps.species\nFROM tbl_Saplings ts\nJOIN tlu_PlantSpecies tps ON ts.SpeciesCode = tps.SpeciesCode\nWHERE ts.Module = 'Mature Overstory'\nAND tps.species NOT IN (\n    SELECT species\n    FROM tbl_Saplings ts2\n    WHERE ts2.Module = 'Sapling'\n)",
+    "extracted_sql": "SELECT tps.CommonName, tps.species\nFROM tbl_Saplings ts\nJOIN tlu_PlantSpecies tps ON ts.SpeciesCode = tps.SpeciesCode\nWHERE ts.Module = 'Mature Overstory'\nAND tps.species NOT IN (\n    SELECT species\n    FROM tbl_Saplings ts2\n    WHERE ts2.Module = 'Sapling'\n)",
+    "schema_links": {
+      "tlu_PlantSpecies": [
+        "CommonName",
+        "SpeciesCode",
+        "species"
+      ],
+      "tbl_Saplings": [
+        "Module"
+      ]
+    }
+  },
+  {
+    "question_id": 59,
+    "db_id": "NTSB",
+    "question": "What is the highest vehicle-to-object collision speed difference recorded? This would equivalent to the speed of the vehicle if it struck a fixed stationary obstacle. 999 indicates an unknown value.",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 60,
+    "db_id": "PacificIslandLandbirds",
+    "question": "what are the common names and alternate names for birds of the family Laridae?",
+    "raw_llm_output": "SELECT tlu_Species.Common_Name AS Common_Name, tlu_Species.Alternate_Name AS Alternate_Name\nFROM tlu_Species\nWHERE tlu_Species.Family = 'Laridae' AND tlu_Species.Alternate_Type = 'Alternate_Name';",
+    "extracted_sql": "SELECT tlu_Species.Common_Name AS Common_Name, tlu_Species.Alternate_Name AS Alternate_Name\nFROM tlu_Species\nWHERE tlu_Species.Family = 'Laridae' AND tlu_Species.Alternate_Type = 'Alternate_Name'",
+    "schema_links": {
+      "tlu_Species": [
+        "Common_Name",
+        "Family"
+      ]
+    }
+  },
+  {
+    "question_id": 61,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "what is the highest snake snout-to-vent length recorded?",
+    "raw_llm_output": "SELECT tfs.SVL\nFROM tblFieldDataSnakeDataCollection tfs\nWHERE tfs.SVL IS NOT NULL\nORDER BY tfs.SVL DESC\nLIMIT 1",
+    "extracted_sql": "SELECT tfs.SVL\nFROM tblFieldDataSnakeDataCollection tfs\nWHERE tfs.SVL IS NOT NULL\nORDER BY tfs.SVL DESC\nLIMIT 1",
+    "schema_links": {
+      "tblFieldDataSnakeDataCollection": [
+        "SVL"
+      ]
+    }
+  },
+  {
+    "question_id": 62,
+    "db_id": "SBODemoUS-Service",
+    "question": "what is the business partner shipping and billing address and email for the customer named 'Aquent Systems'. Display only one row per unique result.",
+    "raw_llm_output": "SELECT OINS.customer, OINS.street, OINS.block, OINS.zip, OINS.city, OINS.county, OINS.country, OINS.state, OINS.territory, OINS.email\nFROM OINS\nWHERE OINS.customer = 'Aquent Systems'",
+    "extracted_sql": "SELECT OINS.customer, OINS.street, OINS.block, OINS.zip, OINS.city, OINS.county, OINS.country, OINS.state, OINS.territory, OINS.email\nFROM OINS\nWHERE OINS.customer = 'Aquent Systems'",
+    "schema_links": {
+      "OINS": [
+        "block",
+        "city",
+        "country",
+        "county",
+        "customer",
+        "state",
+        "street",
+        "territory",
+        "zip"
+      ]
+    }
+  },
+  {
+    "question_id": 63,
+    "db_id": "PacificIslandLandbirds",
+    "question": "How many observations were made on days when there were no clouds in the sky?",
+    "raw_llm_output": "SELECT COUNT(*) AS Num_Observations\nFROM tbl_Observations\nWHERE Event_ID IN (\n    SELECT Event_ID FROM tbl_Event_Details\n    WHERE P1 = 'No Cloud' AND SSMA_TimeStamp = (\n        SELECT MIN(SSMA_TimeStamp) FROM tbl_Event_Details\n        WHERE Event_ID = tbl_Observations.Event_ID\n    )\n)",
+    "extracted_sql": "SELECT COUNT(*) AS Num_Observations\nFROM tbl_Observations\nWHERE Event_ID IN (\n    SELECT Event_ID FROM tbl_Event_Details\n    WHERE P1 = 'No Cloud' AND SSMA_TimeStamp = (\n        SELECT MIN(SSMA_TimeStamp) FROM tbl_Event_Details\n        WHERE Event_ID = tbl_Observations.Event_ID\n    )\n)",
+    "schema_links": {
+      "tbl_Observations": [
+        "Event_ID"
+      ],
+      "tbl_Event_Details": [
+        "Event_ID",
+        "P1",
+        "SSMA_TimeStamp"
+      ]
+    }
+  },
+  {
+    "question_id": 64,
+    "db_id": "NYSED_SRC2022",
+    "question": "What is the average public high school entity chronic absenteeism rate by student sub group in 2021? Do not include rows where the rate is 's'.",
+    "raw_llm_output": "SELECT AVG(ABSENT_RATE) AS AVG_CHRONIC_ABNESCENSE_RATE\nFROM ACC_HS_Chronic_Absenteeism\nWHERE YEAR = 2021\nAND DATA_REP_FLAG = 'N'\nAND PARTIAL_DATA_FLAG = 'N'\nAND ABSENT_RATE != 's'",
+    "extracted_sql": "SELECT AVG(ABSENT_RATE) AS AVG_CHRONIC_ABNESCENSE_RATE\nFROM ACC_HS_Chronic_Absenteeism\nWHERE YEAR = 2021\nAND DATA_REP_FLAG = 'N'\nAND PARTIAL_DATA_FLAG = 'N'\nAND ABSENT_RATE != 's'",
+    "schema_links": {
+      "ACC_HS_Chronic_Absenteeism": [
+        "ABSENT_RATE",
+        "DATA_REP_FLAG",
+        "PARTIAL_DATA_FLAG",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 65,
+    "db_id": "NTSB",
+    "question": "What years does this data span?",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 66,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "What are the location IDs of locations that have covers made out of wood? Only include one row per location ID.",
+    "raw_llm_output": "SELECT DISTINCT tblLocations.LocationID\nFROM tblLocations\nJOIN tlinkObservers ON tblLocations.LocationID = tlinkObservers.EventID\nJOIN tblFieldDataCoverBoard ON tblLocations.LocationID = tblFieldDataCoverBoard.LocationID\nWHERE tblFieldDataCoverBoard.Type = 'Wood'",
+    "extracted_sql": "SELECT DISTINCT tblLocations.LocationID\nFROM tblLocations\nJOIN tlinkObservers ON tblLocations.LocationID = tlinkObservers.EventID\nJOIN tblFieldDataCoverBoard ON tblLocations.LocationID = tblFieldDataCoverBoard.LocationID\nWHERE tblFieldDataCoverBoard.Type = 'Wood'",
+    "schema_links": {
+      "tblLocations": [
+        "LocationID"
+      ],
+      "tlinkObservers": [
+        "EventID"
+      ],
+      "tblFieldDataCoverBoard": [
+        "LocationID",
+        "Type"
+      ]
+    }
+  },
+  {
+    "question_id": 67,
+    "db_id": "NTSB",
+    "question": "How many injuries were caused by an unknown energy source? The lookup code unknown is 999.",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 68,
+    "db_id": "NYSED_SRC2022",
+    "question": "In 2022, How many students in either the male or the female subgroup at Brocton Middle High School attended an out of state, four-year postsecondary institution?",
+    "raw_llm_output": "SELECT COUNT(*) \nFROM Annual_NYSESLAT \nWHERE INSTITUTION_ID = 'Brocton Middle High School' \n  AND YEAR = 2022 \n  AND SUBGROUP_NAME IN ('Male', 'Female') \n  AND SUBGROUP_NAME LIKE '%Out of state, four-year postsecondary institution%';",
+    "extracted_sql": "SELECT COUNT(*) \nFROM Annual_NYSESLAT \nWHERE INSTITUTION_ID = 'Brocton Middle High School' \n  AND YEAR = 2022 \n  AND SUBGROUP_NAME IN ('Male', 'Female') \n  AND SUBGROUP_NAME LIKE '%Out of state, four-year postsecondary institution%'",
+    "schema_links": {
+      "Annual_NYSESLAT": [
+        "INSTITUTION_ID",
+        "SUBGROUP_NAME",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 69,
+    "db_id": "ATBI",
+    "question": "Are there any tree species that have not been observed within nested subplots? What are their common names?",
+    "raw_llm_output": "SELECT tps.CommonName\nFROM tlu_PlantSpecies tps\nLEFT JOIN tbl_Seedlings ss ON tps.SpeciesCode = ss.SpCode\nWHERE ss.Saplings_ID IS NULL;",
+    "extracted_sql": "SELECT tps.CommonName\nFROM tlu_PlantSpecies tps\nLEFT JOIN tbl_Seedlings ss ON tps.SpeciesCode = ss.SpCode\nWHERE ss.Saplings_ID IS NULL",
+    "schema_links": {
+      "tlu_PlantSpecies": [
+        "CommonName",
+        "SpeciesCode"
+      ],
+      "tbl_Seedlings": [
+        "SpCode"
+      ]
+    }
+  },
+  {
+    "question_id": 70,
+    "db_id": "CratersWildlifeObservations",
+    "question": "How many vertebrate observations were made of the Mammal class?",
+    "raw_llm_output": "SELECT COUNT(*) \nFROM VERTEBRATES \nWHERE CLASS = 'Mammal'",
+    "extracted_sql": "SELECT COUNT(*) \nFROM VERTEBRATES \nWHERE CLASS = 'Mammal'",
+    "schema_links": {
+      "VERTEBRATES": [
+        "CLASS"
+      ]
+    }
+  },
+  {
+    "question_id": 71,
+    "db_id": "ATBI",
+    "question": "How many events observed at least some stage of decay?",
+    "raw_llm_output": "SELECT COUNT(DISTINCT Event_ID) AS NumEvents\nFROM tbl_Events\nJOIN tlu_DecayStage ON tbl_Events.Event_ID = tlu_DecayStage.Event_ID\nWHERE tlu_DecayStage.Cond_Num > 0",
+    "extracted_sql": "SELECT COUNT(DISTINCT Event_ID) AS NumEvents\nFROM tbl_Events\nJOIN tlu_DecayStage ON tbl_Events.Event_ID = tlu_DecayStage.Event_ID\nWHERE tlu_DecayStage.Cond_Num > 0",
+    "schema_links": {
+      "tbl_Events": [
+        "Event_ID"
+      ],
+      "tlu_DecayStage": []
+    }
+  },
+  {
+    "question_id": 72,
+    "db_id": "NTSB",
+    "question": "How many vehicle occupants did not wear a seatbelt even though there was one available? The codes that correspond to no use are 0 and 1. The codes that correspond to a belt being available are 2, 3, 4, 5, 6, 7 and 8.",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 73,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What is the deciduous, shrub, herb, debris, litter, ground, and rock coverage of micro habitatis with a Flowering Phenology and a cover percentage greater than 90",
+    "raw_llm_output": "SELECT \n    mh.LightIndex,\n    mh.Evergreen,\n    mh.Deciduous,\n    mh.Shrub,\n    mh.Herb,\n    mh.WoodDebris,\n    mh.Litter,\n    mh.BareGround,\n    mh.Rock,\n    mh.Soil_Dist,\n    mh.CoverClass,\n    mh.VegHeight,\n    mh.SurfaceWater,\n    mh.Phenology,\n    mh.CoverPercent\nFROM \n    tbl_MicroHabitat mh\nWHERE \n    mh.Phenology = 'Flowering'\n    AND mh.CoverPercent > 90\n    AND mh.Event_ID IN (\n        SELECT \n            Event_ID\n        FROM \n            tbl_Event_Details ed\n        WHERE \n            ed.Date_Change >= '2023-01-01'  -- Replace with actual date range if needed\n    )",
+    "extracted_sql": "SELECT \n    mh.LightIndex,\n    mh.Evergreen,\n    mh.Deciduous,\n    mh.Shrub,\n    mh.Herb,\n    mh.WoodDebris,\n    mh.Litter,\n    mh.BareGround,\n    mh.Rock,\n    mh.Soil_Dist,\n    mh.CoverClass,\n    mh.VegHeight,\n    mh.SurfaceWater,\n    mh.Phenology,\n    mh.CoverPercent\nFROM \n    tbl_MicroHabitat mh\nWHERE \n    mh.Phenology = 'Flowering'\n    AND mh.CoverPercent > 90\n    AND mh.Event_ID IN (\n        SELECT \n            Event_ID\n        FROM \n            tbl_Event_Details ed\n        WHERE \n            ed.Date_Change >= '2023-01-01'  -- Replace with actual date range if needed\n    )",
+    "schema_links": {
+      "tbl_MicroHabitat": [
+        "BareGround",
+        "CoverClass",
+        "CoverPercent",
+        "Deciduous",
+        "Event_ID",
+        "Evergreen",
+        "Herb",
+        "LightIndex",
+        "Litter",
+        "Phenology",
+        "Rock",
+        "Shrub",
+        "Soil_Dist",
+        "SurfaceWater",
+        "VegHeight"
+      ],
+      "tbl_Event_Details": [
+        "Event_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 74,
+    "db_id": "NYSED_SRC2022",
+    "question": "For the 2022 subgroup 'All Students' at Oneida Senior High School, what is the total graduate count, the percent of graduates who enrolled in a new york state public two-year postsecondary institution, and the percent of graduates who enrolled in a new york state public four-year postsecondary institution?",
+    "raw_llm_output": "SELECT \n    GRAD_COUNT,\n    PER_NYS_PUB_2_YR,\n    PER_NYS_PVT_2_YR\nFROM \n    ACC_HS_Graduation_Rate\nWHERE \n    INSTITUTION_ID = 'Oneida Senior High School'\n    AND SUBGROUP_NAME = 'All Students'\n    AND YEAR = 2022;",
+    "extracted_sql": "SELECT \n    GRAD_COUNT,\n    PER_NYS_PUB_2_YR,\n    PER_NYS_PVT_2_YR\nFROM \n    ACC_HS_Graduation_Rate\nWHERE \n    INSTITUTION_ID = 'Oneida Senior High School'\n    AND SUBGROUP_NAME = 'All Students'\n    AND YEAR = 2022",
+    "schema_links": {
+      "ACC_HS_Graduation_Rate": [
+        "GRAD_COUNT",
+        "INSTITUTION_ID",
+        "SUBGROUP_NAME",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 75,
+    "db_id": "NYSED_SRC2022",
+    "question": "Show the number of teachers, number of inexperienced teaches, and percentage of inexperienced teaches at sheridan prep academy in 2021.",
+    "raw_llm_output": "SELECT \n    T.NUM_TEACH,\n    IN.NUM_TEACH_INEXP,\n    IN.PER_TEACH_INEXP\nFROM \n    Inexperienced_Teachers_and_Principals IN\nJOIN \n    Institution_Grouping IG ON IN.INSTITUTION_ID = IG.INSTITUTION_ID\nWHERE \n    IG.ENTITY_CD = 'SHERIDAN PREP ACAD' AND \n    IG.YEAR = 2021;",
+    "extracted_sql": "SELECT \n    T.NUM_TEACH,\n    IN.NUM_TEACH_INEXP,\n    IN.PER_TEACH_INEXP\nFROM \n    Inexperienced_Teachers_and_Principals IN\nJOIN \n    Institution_Grouping IG ON IN.INSTITUTION_ID = IG.INSTITUTION_ID\nWHERE \n    IG.ENTITY_CD = 'SHERIDAN PREP ACAD' AND \n    IG.YEAR = 2021",
+    "schema_links": {}
+  },
+  {
+    "question_id": 76,
+    "db_id": "ATBI",
+    "question": "What is the quad name for the location with a topographic position of 7?",
+    "raw_llm_output": "SELECT tlu_Topography.TopoPosition, tlu_PlaceNames.Name AS QuadName\nFROM tlu_Topography\nJOIN tlu_topo_position ON tlu_Topography.ID = tlu_topo_position.ID\nJOIN tlu_PlaceNames ON tlu_Topography.Location_ID = tlu_PlaceNames.ID\nWHERE tlu_topo_position.TopoPosition = 7",
+    "extracted_sql": "SELECT tlu_Topography.TopoPosition, tlu_PlaceNames.Name AS QuadName\nFROM tlu_Topography\nJOIN tlu_topo_position ON tlu_Topography.ID = tlu_topo_position.ID\nJOIN tlu_PlaceNames ON tlu_Topography.Location_ID = tlu_PlaceNames.ID\nWHERE tlu_topo_position.TopoPosition = 7",
+    "schema_links": {
+      "tlu_PlaceNames": [
+        "ID",
+        "Name"
+      ],
+      "tlu_topo_position": [
+        "ID",
+        "TopoPosition"
+      ]
+    }
+  },
+  {
+    "question_id": 77,
+    "db_id": "PacificIslandLandbirds",
+    "question": "Show all of the zip codes for the city of Hilo.",
+    "raw_llm_output": "SELECT SSMA_TimeStamp\nFROM tlu_Contacts\nWHERE City = 'Hilo'",
+    "extracted_sql": "SELECT SSMA_TimeStamp\nFROM tlu_Contacts\nWHERE City = 'Hilo'",
+    "schema_links": {
+      "tlu_Contacts": [
+        "City",
+        "SSMA_TimeStamp"
+      ]
+    }
+  },
+  {
+    "question_id": 78,
+    "db_id": "NTSB",
+    "question": "Show the number of vehicles in each intrusion magnitude category",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 79,
+    "db_id": "NYSED_SRC2022",
+    "question": "What is the average percantage of inexperienced teachers for the five school districts with the highest average? Include the district name in the result.",
+    "raw_llm_output": "SELECT DISTINCT B.DISTRICT_NAME, ROUND(A.PERC_TEACH_INEXP, 2) AS AVG_INEXPERIENCED_TEACHERS_PERCENTAGE\nFROM BOCES_and_N/RC B\nJOIN Expenditures_per_Pupil E ON B.INSTITUTION_ID = E.INSTITUTION_ID\nJOIN Inexperienced_Teachers_and_Principals I ON B.INSTITUTION_ID = I.INSTITUTION_ID\nWHERE B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX",
+    "extracted_sql": "SELECT DISTINCT B.DISTRICT_NAME, ROUND(A.PERC_TEACH_INEXP, 2) AS AVG_INEXPERIENCED_TEACHERS_PERCENTAGE\nFROM BOCES_and_N/RC B\nJOIN Expenditures_per_Pupil E ON B.INSTITUTION_ID = E.INSTITUTION_ID\nJOIN Inexperienced_Teachers_and_Principals I ON B.INSTITUTION_ID = I.INSTITUTION_ID\nWHERE B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND I.YEAR = (SELECT MAX(YEAR) FROM Annual_EM_ELA)\nAND B.YEAR = (SELECT MAX",
+    "schema_links": {}
+  },
+  {
+    "question_id": 80,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "How many locations were a randomly generated plot that was found to have an infestation?",
+    "raw_llm_output": "SELECT COUNT(DISTINCT tbl_Locations.Location_ID) AS NumLocations\nFROM tbl_Locations\nJOIN xref_Event_Contacts ON tbl_Locations.Event_ID = xref_Event_Contacts.Event_ID\nJOIN tbl_Db_Revisions ON xref_Event_Contacts.Contact_ID = tbl_Db_Revisions.Revision_Contact_ID\nWHERE tbl_Locations.Random_Selected = 'Yes' AND tbl_Locations.Site_Treated = 'Infestation';",
+    "extracted_sql": "SELECT COUNT(DISTINCT tbl_Locations.Location_ID) AS NumLocations\nFROM tbl_Locations\nJOIN xref_Event_Contacts ON tbl_Locations.Event_ID = xref_Event_Contacts.Event_ID\nJOIN tbl_Db_Revisions ON xref_Event_Contacts.Contact_ID = tbl_Db_Revisions.Revision_Contact_ID\nWHERE tbl_Locations.Random_Selected = 'Yes' AND tbl_Locations.Site_Treated = 'Infestation'",
+    "schema_links": {
+      "xref_Event_Contacts": [
+        "Contact_ID",
+        "Event_ID"
+      ],
+      "tbl_Db_Revisions": [
+        "Revision_Contact_ID"
+      ],
+      "tbl_Locations": [
+        "Location_ID",
+        "Random_Selected"
+      ]
+    }
+  },
+  {
+    "question_id": 81,
+    "db_id": "SBODemoUS-Finance",
+    "question": "Show the account name, the average monthly budget debit, and average monthly budget credit totals for general ledger accounts with the words 'Travel Expense' in their account name.",
+    "raw_llm_output": "ODRSSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum,",
+    "extracted_sql": "ODRSSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum, FtrIDRSum, FtrIDRSum, FtrICRSum, FtrICRSum, FtrODRSum, FtrODRSum,",
+    "schema_links": {}
+  },
+  {
+    "question_id": 82,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "What is the job title code of the employee with the last name  Chan?",
+    "raw_llm_output": "SELECT HEM1.Code\nFROM HEM1\nWHERE HEM1.empID = (\n    SELECT empID\n    FROM AHE6\n    WHERE AHE6.empID IN (\n        SELECT empID\n        FROM HEM1\n        WHERE HEM1.lastName = 'Chan'\n    )\n);",
+    "extracted_sql": "SELECT HEM1.Code\nFROM HEM1\nWHERE HEM1.empID = (\n    SELECT empID\n    FROM AHE6\n    WHERE AHE6.empID IN (\n        SELECT empID\n        FROM HEM1\n        WHERE HEM1.lastName = 'Chan'\n    )\n)",
+    "schema_links": {
+      "HEM1": [
+        "empID"
+      ],
+      "AHE6": [
+        "empID"
+      ]
+    }
+  },
+  {
+    "question_id": 83,
+    "db_id": "NTSB",
+    "question": "Show the first recommended front and rear tire sizes for all of the Subaru WRXs in the dataset.",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 84,
+    "db_id": "NYSED_SRC2022",
+    "question": "What is the overall acountability status for each school type and student subgroup in 2021 for the entity named 'albany city SD'?",
+    "raw_llm_output": "SELECT \n    ACC_HS_Participation_Rate.ENTITY_CD,\n    ACC_HS_Participation_Rate.SUBGROUP_NAME,\n    ACC_HS_Participation_Rate.YEAR,\n    ACC_HS_Participation_Rate.SCHOOL_TYPE,\n    ACC_HS_Participation_Rate.Overall_Status,\n    ACC_HS_Participation_Rate.MADE_PROGRESS,\n    ACC_HS_Participation_Rate.OVERRIDE\nFROM \n    ACC_HS_Participation_Rate\nWHERE \n    ACC_HS_Participation_Rate.ENTITY_CD = 'albany city SD'\n    AND ACC_HS_Participation_Rate.YEAR = 2021\n    AND ACC_HS_Participation_Rate.SUBGROUP_NAME = 'ALBANY CITY SD'",
+    "extracted_sql": "SELECT \n    ACC_HS_Participation_Rate.ENTITY_CD,\n    ACC_HS_Participation_Rate.SUBGROUP_NAME,\n    ACC_HS_Participation_Rate.YEAR,\n    ACC_HS_Participation_Rate.SCHOOL_TYPE,\n    ACC_HS_Participation_Rate.Overall_Status,\n    ACC_HS_Participation_Rate.MADE_PROGRESS,\n    ACC_HS_Participation_Rate.OVERRIDE\nFROM \n    ACC_HS_Participation_Rate\nWHERE \n    ACC_HS_Participation_Rate.ENTITY_CD = 'albany city SD'\n    AND ACC_HS_Participation_Rate.YEAR = 2021\n    AND ACC_HS_Participation_Rate.SUBGROUP_NAME = 'ALBANY CITY SD'",
+    "schema_links": {
+      "ACC_HS_Participation_Rate": [
+        "ENTITY_CD",
+        "OVERRIDE",
+        "SUBGROUP_NAME",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 85,
+    "db_id": "SBODemoUS-Inventory and Production",
+    "question": "What is the number of commited items, the price-per-item, and the total price of the commited items for the item called 'Memory Chip?",
+    "raw_llm_output": ", UomEntry, UomCode, ItemType, AdditQty, LineText, PickStatus, PickQty, PickIdNo, ReleaseQty, ResAlloc, StartDate, EndDate, StageId, BaseQtyNum, BaseQtyDen, ReqDays, RtCalcProp, Status, ItemName, PoLineNum\nOITC: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITD: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITF: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITG: ItmsTypCod, ItmsGrpNam, UserSign\nOITB: ItmsGrpCod, ItmsGrpNam, Locked, DataSource, UserSign, BalInvntAc, SaleCostAc, TransferAc, RevenuesAc, VarianceAc, DecreasAc, IncreasAc, ReturnAc, ExpensesAc, EURevenuAc, EUExpensAc, FrRevenu",
+    "extracted_sql": ", UomEntry, UomCode, ItemType, AdditQty, LineText, PickStatus, PickQty, PickIdNo, ReleaseQty, ResAlloc, StartDate, EndDate, StageId, BaseQtyNum, BaseQtyDen, ReqDays, RtCalcProp, Status, ItemName, PoLineNum\nOITC: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITD: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITF: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITG: ItmsTypCod, ItmsGrpNam, UserSign\nOITB: ItmsGrpCod, ItmsGrpNam, Locked, DataSource, UserSign, BalInvntAc, SaleCostAc, TransferAc, RevenuesAc, VarianceAc, DecreasAc, IncreasAc, ReturnAc, ExpensesAc, EURevenuAc, EUExpensAc, FrRevenu",
+    "schema_links": {}
+  },
+  {
+    "question_id": 86,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What are the First names, last names, and position titles of contacts who uploaded an event that started in August of 2021? Include only one row per contact",
+    "raw_llm_output": "SELECT tlu_Contacts.First_Name, tlu_Contacts.Last_Name, tlu_Contacts.Position_Title\nFROM tlu_Contacts\nJOIN xref_Event_Contacts ON tlu_Contacts.Contact_ID = xref_Event_Contacts.Contact_ID\nJOIN tbl_Events ON xref_Event_Contacts.Event_ID = tbl_Events.Event_ID\nWHERE tbl_Events.Start_Date BETWEEN '2021-08-01' AND '2021-08-31'",
+    "extracted_sql": "SELECT tlu_Contacts.First_Name, tlu_Contacts.Last_Name, tlu_Contacts.Position_Title\nFROM tlu_Contacts\nJOIN xref_Event_Contacts ON tlu_Contacts.Contact_ID = xref_Event_Contacts.Contact_ID\nJOIN tbl_Events ON xref_Event_Contacts.Event_ID = tbl_Events.Event_ID\nWHERE tbl_Events.Start_Date BETWEEN '2021-08-01' AND '2021-08-31'",
+    "schema_links": {
+      "tlu_Contacts": [
+        "Contact_ID",
+        "First_Name",
+        "Last_Name",
+        "Position_Title"
+      ],
+      "xref_Event_Contacts": [
+        "Contact_ID",
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_ID",
+        "Start_Date"
+      ]
+    }
+  },
+  {
+    "question_id": 87,
+    "db_id": "SBODemoUS-Inventory and Production",
+    "question": "What is the average volume of items in the 'Items' Item group?",
+    "raw_llm_output": ", UomEntry, UomCode, ItemType, AdditQty, LineText, PickStatus, PickQty, PickIdNo, ReleaseQty, ResAlloc, StartDate, EndDate, StageId, BaseQtyNum, BaseQtyDen, ReqDays, RtCalcProp, Status, ItemName, PoLineNum\nOITC: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITD: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITF: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITG: ItmsTypCod, ItmsGrpNam, UserSign\nOITB: ItmsGrpCod, ItmsGrpNam, Locked, DataSource, UserSign, BalInvntAc, SaleCostAc, TransferAc, RevenuesAc, VarianceAc, DecreasAc, IncreasAc, ReturnAc, ExpensesAc, EURevenuAc, EUExpensAc, FrRevenu",
+    "extracted_sql": ", UomEntry, UomCode, ItemType, AdditQty, LineText, PickStatus, PickQty, PickIdNo, ReleaseQty, ResAlloc, StartDate, EndDate, StageId, BaseQtyNum, BaseQtyDen, ReqDays, RtCalcProp, Status, ItemName, PoLineNum\nOITC: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITD: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITF: ItemCode, WhsCode, UserSign, CycleCode, Alert, NextDate, Time, DestUser, Alerted, BinAbs\nOITG: ItmsTypCod, ItmsGrpNam, UserSign\nOITB: ItmsGrpCod, ItmsGrpNam, Locked, DataSource, UserSign, BalInvntAc, SaleCostAc, TransferAc, RevenuesAc, VarianceAc, DecreasAc, IncreasAc, ReturnAc, ExpensesAc, EURevenuAc, EUExpensAc, FrRevenu",
+    "schema_links": {}
+  },
+  {
+    "question_id": 88,
+    "db_id": "ATBI",
+    "question": "What is the decay stage description for the decay stage associated with the shortest recorded length?",
+    "raw_llm_output": "SELECT tlu_DecayStage.DecayStage_Descr\nFROM tbl_Deadwood\nJOIN tlu_DecayStage ON tbl_Deadwood.Decay = tlu_DecayStage.DecayStage_ID\nJOIN tblTimes ON tbl_Deadwood.SSMA_TimeStamp = tblTimes.dest\nORDER BY tbl_Deadwood.Length ASC\nLIMIT 1",
+    "extracted_sql": "SELECT tlu_DecayStage.DecayStage_Descr\nFROM tbl_Deadwood\nJOIN tlu_DecayStage ON tbl_Deadwood.Decay = tlu_DecayStage.DecayStage_ID\nJOIN tblTimes ON tbl_Deadwood.SSMA_TimeStamp = tblTimes.dest\nORDER BY tbl_Deadwood.Length ASC\nLIMIT 1",
+    "schema_links": {
+      "tlu_DecayStage": [
+        "DecayStage_Descr",
+        "DecayStage_ID"
+      ],
+      "tbl_Deadwood": [
+        "Decay",
+        "Length",
+        "SSMA_TimeStamp"
+      ],
+      "tblTimes": [
+        "dest"
+      ]
+    }
+  },
+  {
+    "question_id": 89,
+    "db_id": "SBODemoUS-Business Partners",
+    "question": "Make a contact roster that includes the name, address, cell phone number, and email address of all persons currently in either a CEO or COO position.",
+    "raw_llm_output": " Email, Address, City, State, Country, Building, LineNum, FirstName, MiddleName, LastName, LicTradNum, AddrType, Address2, Address3, StreetNo, AddressID, ParentCode, ParentName, ParentType, ParentCode2, ParentName2, ParentType2, ParentCode3, ParentName3, ParentType3, ParentCode4, ParentName4, ParentType4, ParentCode5, ParentName5, ParentType5, ParentCode6, ParentName6, ParentType6, ParentCode7, ParentName7, ParentType7, ParentCode8, ParentName8, ParentType8, ParentCode9, ParentName9, ParentType9, ParentCode10, ParentName10, ParentType10, ParentCode11, ParentName10, ParentType10, ParentCode12, ParentName12, ParentType12, ParentCode13, ParentName13, ParentType13, ParentCode14, ParentName14, ParentType14, ParentCode15, ParentName15, ParentType15, ParentCode16, ParentName16, ParentType16, ParentCode17,",
+    "extracted_sql": "Email, Address, City, State, Country, Building, LineNum, FirstName, MiddleName, LastName, LicTradNum, AddrType, Address2, Address3, StreetNo, AddressID, ParentCode, ParentName, ParentType, ParentCode2, ParentName2, ParentType2, ParentCode3, ParentName3, ParentType3, ParentCode4, ParentName4, ParentType4, ParentCode5, ParentName5, ParentType5, ParentCode6, ParentName6, ParentType6, ParentCode7, ParentName7, ParentType7, ParentCode8, ParentName8, ParentType8, ParentCode9, ParentName9, ParentType9, ParentCode10, ParentName10, ParentType10, ParentCode11, ParentName10, ParentType10, ParentCode12, ParentName12, ParentType12, ParentCode13, ParentName13, ParentType13, ParentCode14, ParentName14, ParentType14, ParentCode15, ParentName15, ParentType15, ParentCode16, ParentName16, ParentType16, ParentCode17,",
+    "schema_links": {}
+  },
+  {
+    "question_id": 90,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What is the name and number of sites of the site with the most locations?",
+    "raw_llm_output": "SELECT s.Site_Name, s.Site_ID\nFROM tbl_Sites s\nJOIN tbl_Locations l ON s.Site_ID = l.Site_ID\nGROUP BY s.Site_ID, s.Site_Name\nORDER BY COUNT(l.Location_ID) DESC\nLIMIT 1;",
+    "extracted_sql": "SELECT s.Site_Name, s.Site_ID\nFROM tbl_Sites s\nJOIN tbl_Locations l ON s.Site_ID = l.Site_ID\nGROUP BY s.Site_ID, s.Site_Name\nORDER BY COUNT(l.Location_ID) DESC\nLIMIT 1",
+    "schema_links": {
+      "tbl_Sites": [
+        "Site_ID",
+        "Site_Name"
+      ],
+      "tbl_Locations": [
+        "Location_ID",
+        "Site_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 91,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show the observation notes entered by observer stefanic for observations of vertebrates with the Common_Name dusky flycatcher",
+    "raw_llm_output": "SELECT Notes\nFROM INVERTEBRATES\nWHERE Common_Name = 'dusky flycatcher'\nAND Observer = 'stefanic'\nAND OBS_TYPE = 'vertebrates';",
+    "extracted_sql": "SELECT Notes\nFROM INVERTEBRATES\nWHERE Common_Name = 'dusky flycatcher'\nAND Observer = 'stefanic'\nAND OBS_TYPE = 'vertebrates'",
+    "schema_links": {
+      "INVERTEBRATES": [
+        "Common_Name",
+        "Notes",
+        "OBS_TYPE",
+        "Observer"
+      ]
+    }
+  },
+  {
+    "question_id": 92,
+    "db_id": "ATBI",
+    "question": "Show me the different decay stages and their descriptions",
+    "raw_llm_output": "SELECT descr FROM tlu_DecayStage WHERE DecayStage_Descr IS NOT NULL",
+    "extracted_sql": "SELECT descr FROM tlu_DecayStage WHERE DecayStage_Descr IS NOT NULL",
+    "schema_links": {
+      "tlu_DecayStage": [
+        "DecayStage_Descr"
+      ]
+    }
+  },
+  {
+    "question_id": 93,
+    "db_id": "NTSB",
+    "question": "How many events were recorded by an event data recorder?",
+    "raw_llm_output": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "extracted_sql": "EHNO, EVENTNO, EVENTTYPE, EVENTACTION, EVENTVAL, EVENTVAL2, EVENTVAL3, EVENTVAL4, EVENTVAL5, EVENTVAL6, EVENTVAL7, EVENTVAL8, EVENTVAL9, EVENTVAL10, EVENTVAL11, EVENTVAL12, EVENTVAL13, EVENTVAL14, EVENTVAL15, EVENTVAL16, EVENTVAL17, EVENTVAL18, EVENTVAL19, EVENTVAL20, EVENTVAL21, EVENTVAL22, EVENTVAL23, EVENTVAL24, EVENTVAL25, EVENTVAL26, EVENTVAL27, EVENTVAL28, EVENTVAL29, EVENTVAL30, EVENTVAL31, EVENTVAL32, EVENTVAL33, EVENTVAL34, EVENTVAL35, EVENTVAL36, EVENTVAL37, EVENTVAL38, EVENTVAL39, EVENTVAL40, EVENTVAL41, EVENTVAL42, EVENTVAL43, EVENTVAL44, EVENTVAL45, EVENTVAL46, EVENTVAL47, EVENTVAL48, EVENTVAL49, EVENTVAL50, EVENTVAL51",
+    "schema_links": {}
+  },
+  {
+    "question_id": 94,
+    "db_id": "ATBI",
+    "question": "For each presence class text description, how many nested subplots records are there where the presence class is the presence class of species in the firsted nested corner within a module?",
+    "raw_llm_output": "SELECT t.Pres_Text, COUNT(*) AS count\nFROM tlu_Presence t\nJOIN tlu_R1_RestOfPlot r ON t.Pres_Num = r.Pres_Num\nJOIN tbl_Nests n ON r.SpCode = n.SpCode\nJOIN tbl_Saplings s ON n.Module = s.Module\nJOIN tbl_Seedlings l ON s.oldPlot = l.oldPlot\nJOIN tbl_Saplings s2 ON l.Module = s2.Module\nJOIN tbl_Saplings s3 ON s2.Module = s3.Module\nJOIN tbl_Saplings s4 ON s3.Module = s4.Module\nJOIN tbl_Saplings s5 ON s4.Module = s5.Module\nJOIN tbl_Saplings s6 ON s5.Module = s6.Module\nJOIN tbl_Saplings s7 ON s6.Module = s7.Module\nJOIN tbl_Saplings s8 ON s7.Module = s8.Module\nJOIN tbl_Saplings s9 ON s8.Module = s9.Module\nJOIN tbl_Saplings s10 ON s9.Module = s10.Module\nJOIN tbl_Saplings s11 ON s10.Module = s11.Module\nJOIN tbl_Saplings s12 ON s",
+    "extracted_sql": "SELECT t.Pres_Text, COUNT(*) AS count\nFROM tlu_Presence t\nJOIN tlu_R1_RestOfPlot r ON t.Pres_Num = r.Pres_Num\nJOIN tbl_Nests n ON r.SpCode = n.SpCode\nJOIN tbl_Saplings s ON n.Module = s.Module\nJOIN tbl_Seedlings l ON s.oldPlot = l.oldPlot\nJOIN tbl_Saplings s2 ON l.Module = s2.Module\nJOIN tbl_Saplings s3 ON s2.Module = s3.Module\nJOIN tbl_Saplings s4 ON s3.Module = s4.Module\nJOIN tbl_Saplings s5 ON s4.Module = s5.Module\nJOIN tbl_Saplings s6 ON s5.Module = s6.Module\nJOIN tbl_Saplings s7 ON s6.Module = s7.Module\nJOIN tbl_Saplings s8 ON s7.Module = s8.Module\nJOIN tbl_Saplings s9 ON s8.Module = s9.Module\nJOIN tbl_Saplings s10 ON s9.Module = s10.Module\nJOIN tbl_Saplings s11 ON s10.Module = s11.Module\nJOIN tbl_Saplings s12 ON s",
+    "schema_links": {
+      "tlu_Presence": [
+        "Pres_Num",
+        "Pres_Text"
+      ],
+      "tlu_R1_RestOfPlot": [
+        "Pres_Num"
+      ],
+      "tbl_Nests": [
+        "Module",
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "Module"
+      ],
+      "tbl_Seedlings": [
+        "Module",
+        "oldPlot"
+      ]
+    }
+  },
+  {
+    "question_id": 95,
+    "db_id": "SBODemoUS-Banking",
+    "question": "What is the card code, card name, address, and functional currency transfer amount for the incoming payments created in the year 2012 where the document summary currency code is 'EUR'",
+    "raw_llm_output": ", CheckAct, CheckAbs, BnkActKey, ManualChk, FiscalID, OrigIssdBy, Endorse, EndorsChNo, EnAcctNum, EncryptIV\nOCPM: DocEntry, DocNum, DocType, Canceled, Handwrtten, Printed, DocDate, DocDueDate, CardCode, CardName, Address, DdctPrcnt, DdctSum, DdctSumFC, CashAcct, CashSum, CashSumFC, CreditSum, CredSumFC, CheckAcct, CheckSum, CheckSumFC, TrsfrAcct, TrsfrSum, TrsfrSumFC, TrsfrDate, TrsfrRef, PayNoDoc, NoDocSum, NoDocSumFC, DocCurr, DiffCurr, DocRate, SysRate, DocTotal, DocTotalFC, Ref1, Ref2, CounterRef, Comments, JrnlMemo, TransId, DocTime, ShowAtCard, SpiltTrans, CreateTran, Flags, CntctCode, DdctSumSy, CashSumSy, CredSumSy, CheckSumSy, TrsfrSumSy, NoDocSumSy, Doc",
+    "extracted_sql": ", CheckAct, CheckAbs, BnkActKey, ManualChk, FiscalID, OrigIssdBy, Endorse, EndorsChNo, EnAcctNum, EncryptIV\nOCPM: DocEntry, DocNum, DocType, Canceled, Handwrtten, Printed, DocDate, DocDueDate, CardCode, CardName, Address, DdctPrcnt, DdctSum, DdctSumFC, CashAcct, CashSum, CashSumFC, CreditSum, CredSumFC, CheckAcct, CheckSum, CheckSumFC, TrsfrAcct, TrsfrSum, TrsfrSumFC, TrsfrDate, TrsfrRef, PayNoDoc, NoDocSum, NoDocSumFC, DocCurr, DiffCurr, DocRate, SysRate, DocTotal, DocTotalFC, Ref1, Ref2, CounterRef, Comments, JrnlMemo, TransId, DocTime, ShowAtCard, SpiltTrans, CreateTran, Flags, CntctCode, DdctSumSy, CashSumSy, CredSumSy, CheckSumSy, TrsfrSumSy, NoDocSumSy, Doc",
+    "schema_links": {}
+  },
+  {
+    "question_id": 96,
+    "db_id": "CratersWildlifeObservations",
+    "question": "For each breeding code, show the breeding code definition and count of vertebrate observations for observations of the species with the Common_Name 'mule deer'.",
+    "raw_llm_output": "SELECT BC.Definition, COUNT(V.Species) AS Count\nFROM Breeding_Codes BC\nJOIN Class CL ON BC.Breed = CL.Class\nJOIN INVERTEBRATES IV ON CL.Field2 = IV.Class\nWHERE IV.Common_Name = 'mule deer'\nAND IV.OBS_TYPE = 'VERTEBRATE'\nAND IV.Survey = 'OBSERVED'\nGROUP BY BC.Definition;",
+    "extracted_sql": "SELECT BC.Definition, COUNT(V.Species) AS Count\nFROM Breeding_Codes BC\nJOIN Class CL ON BC.Breed = CL.Class\nJOIN INVERTEBRATES IV ON CL.Field2 = IV.Class\nWHERE IV.Common_Name = 'mule deer'\nAND IV.OBS_TYPE = 'VERTEBRATE'\nAND IV.Survey = 'OBSERVED'\nGROUP BY BC.Definition",
+    "schema_links": {
+      "Breeding_Codes": [
+        "Breed",
+        "Definition"
+      ],
+      "Class": [
+        "Class",
+        "Field2"
+      ],
+      "INVERTEBRATES": [
+        "Class",
+        "Common_Name",
+        "OBS_TYPE",
+        "Survey"
+      ]
+    }
+  },
+  {
+    "question_id": 97,
+    "db_id": "PacificIslandLandbirds",
+    "question": "How many events have a half meter density count greater than 8?",
+    "raw_llm_output": "SELECT COUNT(*) \nFROM tbl_Density \nWHERE Density_ID IN (\n    SELECT Density_ID \n    FROM tbl_Density \n    WHERE Half_meter > 8\n) \nAND Event_ID IN (\n    SELECT Event_ID \n    FROM tbl_Density \n    WHERE Half_meter > 8\n)",
+    "extracted_sql": "SELECT COUNT(*) \nFROM tbl_Density \nWHERE Density_ID IN (\n    SELECT Density_ID \n    FROM tbl_Density \n    WHERE Half_meter > 8\n) \nAND Event_ID IN (\n    SELECT Event_ID \n    FROM tbl_Density \n    WHERE Half_meter > 8\n)",
+    "schema_links": {
+      "tbl_Density": [
+        "Density_ID",
+        "Event_ID",
+        "Half_meter"
+      ]
+    }
+  },
+  {
+    "question_id": 98,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "What are the first and last names of employees on the Sales team?",
+    "raw_llm_output": "SELECT lastName, firstName\nFROM HEM1\nWHERE empID IN (\n    SELECT empID\n    FROM HTM1\n    WHERE teamID = (SELECT teamID FROM OHTM WHERE name = 'Sales')\n)",
+    "extracted_sql": "SELECT lastName, firstName\nFROM HEM1\nWHERE empID IN (\n    SELECT empID\n    FROM HTM1\n    WHERE teamID = (SELECT teamID FROM OHTM WHERE name = 'Sales')\n)",
+    "schema_links": {
+      "HEM1": [
+        "empID"
+      ],
+      "HTM1": [
+        "empID",
+        "teamID"
+      ],
+      "OHTM": [
+        "name",
+        "teamID"
+      ]
+    }
+  },
+  {
+    "question_id": 99,
+    "db_id": "SBODemoUS-Sales Opportunities",
+    "question": "For each sales opportunity, show sequence number and, carde code, the average percentage rate of all the rows associated with the opportunity",
+    "raw_llm_output": "SELECT \n    COUNT(*) AS SequenceNumber,\n    OPR2.CardCode,\n    AVG(OPR2.IntRate) AS AveragePercentageRate\nFROM \n    OPR2\nGROUP BY \n    OPR2.CardCode;",
+    "extracted_sql": "SELECT \n    COUNT(*) AS SequenceNumber,\n    OPR2.CardCode,\n    AVG(OPR2.IntRate) AS AveragePercentageRate\nFROM \n    OPR2\nGROUP BY \n    OPR2.CardCode",
+    "schema_links": {
+      "OPR2": []
+    }
+  },
+  {
+    "question_id": 100,
+    "db_id": "PacificIslandLandbirds",
+    "question": "At stations 2 and 3, show the station name and common names of each species observed at each station, and include the total count of observations per species.",
+    "raw_llm_output": "SELECT \n    tbl_Stations.Station, \n    tlu_Species.Common_Name, \n    tlu_Species.Species_ID, \n    COUNT(tlu_Species.Species_ID) AS Total_Observations\nFROM \n    tbl_Stations\nJOIN \n    tbl_Event_Details ON tbl_Stations.Station_ID = tbl_Event_Details.Station_ID\nJOIN \n    tbl_Observations ON tbl_Event_Details.Event_ID = tbl_Observations.Event_ID\nJOIN \n    tlu_Species ON tbl_Observations.Species_ID = tlu_Species.Species_ID\nWHERE \n    tbl_Stations.Station_ID IN (2, 3)\nGROUP BY \n    tbl_Stations.Station, \n    tlu_Species.Common_Name, \n    tlu_Species.Species_ID\nORDER BY \n    tbl_Stations.Station, \n    tlu_Species.Common_Name;",
+    "extracted_sql": "SELECT \n    tbl_Stations.Station, \n    tlu_Species.Common_Name, \n    tlu_Species.Species_ID, \n    COUNT(tlu_Species.Species_ID) AS Total_Observations\nFROM \n    tbl_Stations\nJOIN \n    tbl_Event_Details ON tbl_Stations.Station_ID = tbl_Event_Details.Station_ID\nJOIN \n    tbl_Observations ON tbl_Event_Details.Event_ID = tbl_Observations.Event_ID\nJOIN \n    tlu_Species ON tbl_Observations.Species_ID = tlu_Species.Species_ID\nWHERE \n    tbl_Stations.Station_ID IN (2, 3)\nGROUP BY \n    tbl_Stations.Station, \n    tlu_Species.Common_Name, \n    tlu_Species.Species_ID\nORDER BY \n    tbl_Stations.Station, \n    tlu_Species.Common_Name",
+    "schema_links": {
+      "tbl_Stations": [
+        "Station",
+        "Station_ID"
+      ],
+      "tlu_Species": [
+        "Common_Name",
+        "Species_ID"
+      ],
+      "tbl_Event_Details": [
+        "Event_ID"
+      ],
+      "tbl_Observations": [
+        "Event_ID",
+        "Species_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 101,
+    "db_id": "NYSED_SRC2022",
+    "question": "For each subject, what is the average percent of students scoring at the entering level on the new york state english as a second language achievement test in 2021 for students at public schools? Exclude score values of 's'.",
+    "raw_llm_output": "SELECT A.SUBJECT, A.LEVEL1_%TESTED\nFROM Annual_EM_SCIENCE A\nWHERE A.YEAR = 2021\nAND A.SUBGROUP_NAME = 'ENTERING'\nAND A.LEVEL1_%TESTED != 's'",
+    "extracted_sql": "SELECT A.SUBJECT, A.LEVEL1_%TESTED\nFROM Annual_EM_SCIENCE A\nWHERE A.YEAR = 2021\nAND A.SUBGROUP_NAME = 'ENTERING'\nAND A.LEVEL1_%TESTED != 's'",
+    "schema_links": {
+      "Annual_EM_SCIENCE": [
+        "SUBGROUP_NAME",
+        "YEAR"
+      ]
+    }
+  }
+]
