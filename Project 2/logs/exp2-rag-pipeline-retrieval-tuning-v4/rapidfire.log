@@ -1,0 +1,27 @@
+2026-05-05 12:57:57 | DocProcessingActor | INFO | doc_actor.py:59 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] DocProcessingActor initialized
+2026-05-05 12:57:57 | DocProcessingActor | INFO | doc_actor.py:59 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] DocProcessingActor initialized
+2026-05-05 12:57:57 | DocProcessingActor | INFO | doc_actor.py:59 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] DocProcessingActor initialized
+2026-05-05 12:57:58 | DocProcessingActor | INFO | doc_actor.py:96 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-05 12:57:58 | DocProcessingActor | INFO | doc_actor.py:107 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] Building document index...
+2026-05-05 12:57:58 | DocProcessingActor | INFO | doc_actor.py:96 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-05 12:57:58 | DocProcessingActor | INFO | doc_actor.py:107 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] Building document index...
+2026-05-05 12:57:59 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-05 12:57:59 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-05 12:57:59 | DocProcessingActor | INFO | doc_actor.py:96 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] DocProcessingActor: Starting context initialization...
+2026-05-05 12:57:59 | DocProcessingActor | INFO | doc_actor.py:107 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] Building document index...
+2026-05-05 12:57:59 | sentence_transformers.base.model | INFO | model.py:973 | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-05 12:58:00 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 12:58:00 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 12:58:01 | sentence_transformers.base.model | INFO | model.py:962 | No modules.json found for cross-encoder/ms-marco-MiniLM-L12-v2, initializing a new CrossEncoder model.
+2026-05-05 12:58:16 | DocProcessingActor | INFO | doc_actor.py:109 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] Document index built successfully
+2026-05-05 12:58:16 | DocProcessingActor | INFO | doc_actor.py:134 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] Serializing FAISS index for cross-actor sharing...
+2026-05-05 12:58:16 | DocProcessingActor | INFO | doc_actor.py:144 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] FAISS index serialized: 390060 bytes
+2026-05-05 12:58:16 | DocProcessingActor | INFO | doc_actor.py:189 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] DocProcessingActor: Context components ready for sharing
+2026-05-05 12:58:16 | DocProcessingActor | INFO | doc_actor.py:109 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] Document index built successfully
+2026-05-05 12:58:16 | DocProcessingActor | INFO | doc_actor.py:134 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] Serializing FAISS index for cross-actor sharing...
+2026-05-05 12:58:16 | DocProcessingActor | INFO | doc_actor.py:144 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] FAISS index serialized: 401792 bytes
+2026-05-05 12:58:16 | DocProcessingActor | INFO | doc_actor.py:189 | [exp2-rag-pipeline-retrieval-tuning-v4:DocProcessingActor] DocProcessingActor: Context components ready for sharing
+2026-05-05 13:02:57 | ExperimentUtils | INFO | experiment_utils.py:180 | [exp2-rag-pipeline-retrieval-tuning-v4:ExperimentUtils] Reset experiment states - marked ongoing pipelines, contexts, and tasks as failed
+2026-05-05 13:02:57 | ExperimentUtils | INFO | experiment_utils.py:188 | [exp2-rag-pipeline-retrieval-tuning-v4:ExperimentUtils] Experiment marked as cancelled. Ongoing pipelines, contexts, and tasks have been marked as failed.
+2026-05-05 13:02:57 | ExperimentUtils | INFO | experiment_utils.py:154 | [exp2-rag-pipeline-retrieval-tuning-v4:ExperimentUtils] Experiment exp2-rag-pipeline-retrieval-tuning-v4 ended
+2026-05-05 13:02:57 | Experiment | INFO | experiment.py:165 | [exp2-rag-pipeline-retrieval-tuning-v5:Experiment] The previously running experiment exp2-rag-pipeline-retrieval-tuning-v4 was forcibly ended. Created a new experiment 'exp2-rag-pipeline-retrieval-tuning-v5' with Experiment ID: 8 at /home/yuz398/rapidfireai/rapidfire_experiments/exp2-rag-pipeline-retrieval-tuning-v5
