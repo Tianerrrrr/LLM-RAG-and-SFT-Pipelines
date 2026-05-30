@@ -1,0 +1,1230 @@
+[
+  {
+    "question_id": 1,
+    "db_id": "SBODemoUS-Reports",
+    "question": "Show the Action for extension error, and the number of repetetive areas for documents that require conversion font for email (indicated by 'Y' value).",
+    "raw_llm_output": "select ActionCode, RptDupDist  from RDOC where Y = 'Y'",
+    "extracted_sql": "select ActionCode, RptDupDist  from RDOC where Y = 'Y'",
+    "schema_links": {
+      "RDOC": []
+    }
+  },
+  {
+    "question_id": 2,
+    "db_id": "NTSB",
+    "question": "What is the maximum depth of crush measured? Codes 888 and 999 should be ignored.",
+    "raw_llm_output": "select max(DVLAT) from CRASH",
+    "extracted_sql": "select max(DVLAT) from CRASH",
+    "schema_links": {
+      "CRASH": []
+    }
+  },
+  {
+    "question_id": 3,
+    "db_id": "NTSB",
+    "question": "How many crashes involved vehicles that were equipped with crash avoidance features?",
+    "raw_llm_output": "select count(distinct CASENO) crashCount from [EDRPRECRASH]",
+    "extracted_sql": "select count(distinct CASENO) crashCount from [EDRPRECRASH]",
+    "schema_links": {
+      "EDRPRECRASH": [
+        "CASENO"
+      ]
+    }
+  },
+  {
+    "question_id": 4,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "what are the Universal Transverse Mercator x and y coordinates for locations where time constrained searches were conducted? Include the location ID and x and y point coordinate averages in the result.",
+    "raw_llm_output": "select avg(utmx), avg(utmy) x_avg, avg(utmx) y_avg from tblLocationsPoints where eventid in ( \tselect eventid from tblFieldDataTimeConstrainedSearches )",
+    "extracted_sql": "select avg(utmx), avg(utmy) x_avg, avg(utmx) y_avg from tblLocationsPoints where eventid in ( \tselect eventid from tblFieldDataTimeConstrainedSearches )",
+    "schema_links": {
+      "tblLocationsPoints": [
+        "UTMX",
+        "UTMY"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "EventID"
+      ]
+    }
+  },
+  {
+    "question_id": 5,
+    "db_id": "NTSB",
+    "question": "How many crashes involved vehicles with after-marked adaptive driving equipment?",
+    "raw_llm_output": "select count(distinct VEHNO) crashCount from [EDRPOSTCRASH]",
+    "extracted_sql": "select count(distinct VEHNO) crashCount from [EDRPOSTCRASH]",
+    "schema_links": {
+      "EDRPOSTCRASH": [
+        "VEHNO"
+      ]
+    }
+  },
+  {
+    "question_id": 6,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What is the species code and cover class text description of the nested subplot with ID 48?",
+    "raw_llm_output": "select SpCode, CoverClass_Text from tlu_Nests where Nest_ID = 48",
+    "extracted_sql": "select SpCode, CoverClass_Text from tlu_Nests where Nest_ID = 48",
+    "schema_links": {}
+  },
+  {
+    "question_id": 7,
+    "db_id": "PacificIslandLandbirds",
+    "question": "how many events occurred on the most windy days?",
+    "raw_llm_output": "select count(*) eventCount from tbl_events where wind = 'WINDY'",
+    "extracted_sql": "select count(*) eventCount from tbl_events where wind = 'WINDY'",
+    "schema_links": {
+      "tbl_Events": []
+    }
+  },
+  {
+    "question_id": 8,
+    "db_id": "CratersWildlifeObservations",
+    "question": "For each vertebrate observation type, show how many observations the observer named Buckley made",
+    "raw_llm_output": "select OBS_TYPE, count(*) obsCount from VERTEBRATES where Observer = 'Buckley' group by OBS_TYPE",
+    "extracted_sql": "select OBS_TYPE, count(*) obsCount from VERTEBRATES where Observer = 'Buckley' group by OBS_TYPE",
+    "schema_links": {
+      "VERTEBRATES": [
+        "OBS_TYPE",
+        "Observer"
+      ]
+    }
+  },
+  {
+    "question_id": 9,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What are the location notes for the location that has the phrase 'probably post logging' in the other disturbance entry?",
+    "raw_llm_output": "select Loc_Notes from tbl_locations where Other_Disturbance = 'probably post logging'",
+    "extracted_sql": "select Loc_Notes from tbl_locations where Other_Disturbance = 'probably post logging'",
+    "schema_links": {
+      "tbl_Locations": [
+        "Loc_Notes",
+        "Other_Disturbance"
+      ]
+    }
+  },
+  {
+    "question_id": 10,
+    "db_id": "NYSED_SRC2022",
+    "question": "Show the name of the public elementary school entity that has the lowest chronic absence rate of students with disabilities. Exclude data where the rate value is 's'.",
+    "raw_llm_output": "select ENTITY_NAME, MIN(ABS(ABSENT_RATE)) minAbsRate from [ACC_EM_Chronic_Absenteeism] where ABS(ABSENT_RATE) = 0 group by ENTITY_NAME",
+    "extracted_sql": "select ENTITY_NAME, MIN(ABS(ABSENT_RATE)) minAbsRate from [ACC_EM_Chronic_Absenteeism] where ABS(ABSENT_RATE) = 0 group by ENTITY_NAME",
+    "schema_links": {
+      "ACC_EM_Chronic_Absenteeism": [
+        "ABSENT_RATE",
+        "ENTITY_NAME"
+      ]
+    }
+  },
+  {
+    "question_id": 11,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show all of the family values in the invertebrates table that are not in the invertebrates family table. Exclude null values and include only one entry per type.",
+    "raw_llm_output": "select distinct family from INVERTEBRATES where family not in (select distinct family from INVERTEBRATES)",
+    "extracted_sql": "select distinct family from INVERTEBRATES where family not in (select distinct family from INVERTEBRATES)",
+    "schema_links": {
+      "INVERTEBRATES": [
+        "Family"
+      ]
+    }
+  },
+  {
+    "question_id": 12,
+    "db_id": "SBODemoUS-General",
+    "question": "Show the project name and open issue remarks, and open issue solution for projects that have open issues.",
+    "raw_llm_output": "select ProjectName, OpenIssueRemarks, Solution from OPGM where OpenIssueRemarks like '%open issue%'",
+    "extracted_sql": "select ProjectName, OpenIssueRemarks, Solution from OPGM where OpenIssueRemarks like '%open issue%'",
+    "schema_links": {}
+  },
+  {
+    "question_id": 13,
+    "db_id": "NTSB",
+    "question": "Display a count of crashes by lighting condition",
+    "raw_llm_output": "select LIGHTCOND, count(*) crashCount from [EDRPRECRASH] group by LIGHTCOND",
+    "extracted_sql": "select LIGHTCOND, count(*) crashCount from [EDRPRECRASH] group by LIGHTCOND",
+    "schema_links": {
+      "EDRPRECRASH": []
+    }
+  },
+  {
+    "question_id": 14,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "Show the tree condition description and the total count of overstory in each condition category.",
+    "raw_llm_output": "select TreeCond_Text, count(*) OverstoryCount from tlu_Tree_Cond group by TreeCond_Text",
+    "extracted_sql": "select TreeCond_Text, count(*) OverstoryCount from tlu_Tree_Cond group by TreeCond_Text",
+    "schema_links": {
+      "tlu_Tree_Cond": [
+        "TreeCond_Text"
+      ]
+    }
+  },
+  {
+    "question_id": 15,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What is the average elevation of the Annie Creek Subwatershed?",
+    "raw_llm_output": "select avg(Elevation) avgElev from tbl_locations where Subwatershed = 'Annie Creek'",
+    "extracted_sql": "select avg(Elevation) avgElev from tbl_locations where Subwatershed = 'Annie Creek'",
+    "schema_links": {
+      "tbl_Locations": [
+        "Elevation",
+        "Subwatershed"
+      ]
+    }
+  },
+  {
+    "question_id": 16,
+    "db_id": "NYSED_SRC2022",
+    "question": "What are the average public elementary school level 1, level 2, level 3, and level 4 percent tested for each science assessment? Exclude scores with the value 's'.",
+    "raw_llm_output": "select avg(LEVEL1_%TESTED), avg(LEVEL2_%TESTED), avg(LEVEL3_%TESTED), avg(LEVEL4_%TESTED) avgTest from [Annual_EM_SCIENCE] where [level1_%TESTED] != 's' and [level2_%TESTED] != 's' and [level3_%TESTED] != 's' and [level4_%TESTED] != 's'",
+    "extracted_sql": "select avg(LEVEL1_%TESTED), avg(LEVEL2_%TESTED), avg(LEVEL3_%TESTED), avg(LEVEL4_%TESTED) avgTest from [Annual_EM_SCIENCE] where [level1_%TESTED] != 's' and [level2_%TESTED] != 's' and [level3_%TESTED] != 's' and [level4_%TESTED] != 's'",
+    "schema_links": {
+      "Annual_EM_SCIENCE": [
+        "LEVEL1_%TESTED",
+        "LEVEL2_%TESTED",
+        "LEVEL3_%TESTED",
+        "LEVEL4_%TESTED"
+      ]
+    }
+  },
+  {
+    "question_id": 17,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "What is the average water temperature (celcius) at locations where amphibians were counted?",
+    "raw_llm_output": "select avg(TempC) avgWaterTemp from tblFieldDataAmphibianCallCounts",
+    "extracted_sql": "select avg(TempC) avgWaterTemp from tblFieldDataAmphibianCallCounts",
+    "schema_links": {
+      "tblFieldDataAmphibianCallCounts": []
+    }
+  },
+  {
+    "question_id": 18,
+    "db_id": "NTSB",
+    "question": "Show the average height of all occupants by age. Ignore height values higher than 220 and age values higher than 120. Show in age order from youngest to oldest.",
+    "raw_llm_output": "select age, avg(height) avgHeight from [OCC] where age between 120 and 220 group by age order by age asc",
+    "extracted_sql": "select age, avg(height) avgHeight from [OCC] where age between 120 and 220 group by age order by age asc",
+    "schema_links": {
+      "OCC": [
+        "AGE",
+        "HEIGHT"
+      ]
+    }
+  },
+  {
+    "question_id": 19,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "Which species are in both the Oregon Caves National Monument species lookup table and the Lassen Volcanic National Park species lookup table? Include only one row per species.",
+    "raw_llm_output": "select distinct Species from tlu_species_crla where Park = 'Oregon Caves' and Species in (select distinct Species from tlu_species_lab)",
+    "extracted_sql": "select distinct Species from tlu_species_crla where Park = 'Oregon Caves' and Species in (select distinct Species from tlu_species_lab)",
+    "schema_links": {
+      "tlu_Species_CRLA": [
+        "Park",
+        "Species"
+      ]
+    }
+  },
+  {
+    "question_id": 20,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "For each year, display a count of distinct species in the oregon caves national monument and preserve species lookup table.",
+    "raw_llm_output": "select SampleYear, count(distinct Species) speciesCount from tlu_species_whis group by SampleYear",
+    "extracted_sql": "select SampleYear, count(distinct Species) speciesCount from tlu_species_whis group by SampleYear",
+    "schema_links": {
+      "tlu_Species_WHIS": [
+        "SampleYear",
+        "Species"
+      ]
+    }
+  },
+  {
+    "question_id": 21,
+    "db_id": "PacificIslandLandbirds",
+    "question": "How many stations has the Hawaii Amakihi been observed at?",
+    "raw_llm_output": "select count(*) stationCount from tbl_events e join tbl_observation o on e.Event_ID = o.Event_ID where habitat_id = 'Hawaii Amakihi'",
+    "extracted_sql": "select count(*) stationCount from tbl_events e join tbl_observation o on e.Event_ID = o.Event_ID where habitat_id = 'Hawaii Amakihi'",
+    "schema_links": {
+      "tbl_Events": [
+        "Event_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 22,
+    "db_id": "SBODemoUS-Finance",
+    "question": "What year had the highest rate for currency type 'CAN' from data source I?",
+    "raw_llm_output": "T2: Code, Level, Base, Years, Percentage, LogInstanc, Amount, SnapshotId\nODT2: Code, Descr, BalanceAct, ClrAcqAct, RevResvAct, OrdDprAct, OrdDprAcc, UnpDprAct, UnpDprAcc, SpDprAct, SpDprAcc, SaRevNAct, ReExpNAct, ReRevNAct, ReNBVeAct, ReNBVrAct, ClrDscAct, RevReAct, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, ClearAccRe, RevResvClr, SnapshotId\nODT3: Code, Descr, BalanceAct, ClrAcqAct, RevResvAct, OrdDprAct, OrdDprAcc, UnpDprAct, UnpDprAcc, SpDprAct, SpDprAcc, SaRevNAct, ReExpNAct, ReRevNAct, ReNBVeAct, ReNBVrAct, ClrDscAct, RevReAct, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, ClearAcc",
+    "extracted_sql": "T2: Code, Level, Base, Years, Percentage, LogInstanc, Amount, SnapshotId\nODT2: Code, Descr, BalanceAct, ClrAcqAct, RevResvAct, OrdDprAct, OrdDprAcc, UnpDprAct, UnpDprAcc, SpDprAct, SpDprAcc, SaRevNAct, ReExpNAct, ReRevNAct, ReNBVeAct, ReNBVrAct, ClrDscAct, RevReAct, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, ClearAccRe, RevResvClr, SnapshotId\nODT3: Code, Descr, BalanceAct, ClrAcqAct, RevResvAct, OrdDprAct, OrdDprAcc, UnpDprAct, UnpDprAcc, SpDprAct, SpDprAcc, SaRevNAct, ReExpNAct, ReRevNAct, ReNBVeAct, ReNBVrAct, ClrDscAct, RevReAct, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, ClearAcc",
+    "schema_links": {}
+  },
+  {
+    "question_id": 23,
+    "db_id": "CratersWildlifeObservations",
+    "question": "What is the species, year and month of the roadkill observation with the highest number killed documented?",
+    "raw_llm_output": "select max(number_killed), max(year), max(month)  from Roadkill",
+    "extracted_sql": "select max(number_killed), max(year), max(month)  from Roadkill",
+    "schema_links": {
+      "Roadkill": [
+        "Month",
+        "Year",
+        "number_killed"
+      ]
+    }
+  },
+  {
+    "question_id": 24,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show the comments for roadkill entries made before 1990",
+    "raw_llm_output": "select Comments from Roadkill where year < 1990",
+    "extracted_sql": "select Comments from Roadkill where year < 1990",
+    "schema_links": {
+      "Roadkill": [
+        "Comments",
+        "Year"
+      ]
+    }
+  },
+  {
+    "question_id": 25,
+    "db_id": "NYSED_SRC2022",
+    "question": "What are the entity codes, names and percentage inexperience teachers, of the five public schools with the highest percentage of inexperienced teachers in 2021?",
+    "raw_llm_output": "select ENTITY_CD, ENTITY_NAME, PER_TEACH_INEXP from [Institution_Grouping] where entity_cd in ( \t[Institution_Grouping] where entity_cd = 'PUB' \tand entity_name = 'Public School' \tand PER_TEACH_INEXP = 99 \t) \tgroup by ENTITY_CD, ENTITY_NAME \torder by PER_TEACH_INEXP desc",
+    "extracted_sql": "select ENTITY_CD, ENTITY_NAME, PER_TEACH_INEXP from [Institution_Grouping] where entity_cd in ( \t[Institution_Grouping] where entity_cd = 'PUB' \tand entity_name = 'Public School' \tand PER_TEACH_INEXP = 99 \t) \tgroup by ENTITY_CD, ENTITY_NAME \torder by PER_TEACH_INEXP desc",
+    "schema_links": {}
+  },
+  {
+    "question_id": 26,
+    "db_id": "NTSB",
+    "question": "Show a count of minor injuries by vehicle make. The lookup code for minor injuries is 1.",
+    "raw_llm_output": "select make, count(*) minorInjCount from INJURY where AIS = '1' group by make",
+    "extracted_sql": "select make, count(*) minorInjCount from INJURY where AIS = '1' group by make",
+    "schema_links": {
+      "INJURY": [
+        "AIS"
+      ]
+    }
+  },
+  {
+    "question_id": 27,
+    "db_id": "SBODemoUS-Service",
+    "question": "Show the assigned date, response date, and resolved date of service calls that originated on the web",
+    "raw_llm_output": "select RespByDate, resolDate, resolOnDate from OESC where RespByDate = 'Web'",
+    "extracted_sql": "select RespByDate, resolDate, resolOnDate from OESC where RespByDate = 'Web'",
+    "schema_links": {}
+  },
+  {
+    "question_id": 28,
+    "db_id": "PacificIslandLandbirds",
+    "question": "What species has Patrick Hart observed? List all of them by their scientific and common names. Don't include duplicate rows.",
+    "raw_llm_output": "select distinct scientific_name, common_name from tlu_species s join xref_event_contacts e on s.species_id = e.contact_id where contact_name = 'Patrick Hart'",
+    "extracted_sql": "select distinct scientific_name, common_name from tlu_species s join xref_event_contacts e on s.species_id = e.contact_id where contact_name = 'Patrick Hart'",
+    "schema_links": {
+      "tlu_Species": [
+        "Common_Name",
+        "Scientific_Name",
+        "Species_ID"
+      ],
+      "xref_Event_Contacts": [
+        "Contact_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 29,
+    "db_id": "NTSB",
+    "question": "Which vehicle make has the most instances of mismatched front left tires? That is, where the left front tire size on the vehicle does not match the manufacturers first recommended front tire size.",
+    "raw_llm_output": "select manufacturer, count(*) numInstances from VEHICLE where LEFT(front tire size) != first recommended front tire size group by manufacturer",
+    "extracted_sql": "select manufacturer, count(*) numInstances from VEHICLE where LEFT(front tire size) != first recommended front tire size group by manufacturer",
+    "schema_links": {}
+  },
+  {
+    "question_id": 30,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "show the heaviest turtle for each sex",
+    "raw_llm_output": "select Sex, max(Weight) maxWeight from tblFieldDataTurtleMeasurements group by Sex",
+    "extracted_sql": "select Sex, max(Weight) maxWeight from tblFieldDataTurtleMeasurements group by Sex",
+    "schema_links": {
+      "tblFieldDataTurtleMeasurements": [
+        "Sex",
+        "Weight"
+      ]
+    }
+  },
+  {
+    "question_id": 31,
+    "db_id": "SBODemoUS-General",
+    "question": "What is the resource name, type, group code, and resource cost 1 of the employee resource with employee ID 9?",
+    "raw_llm_output": "select ResourceName, ResourceType, ResGrpCod, ActICCost  from OOPM where Employee = '9'",
+    "extracted_sql": "select ResourceName, ResourceType, ResGrpCod, ActICCost  from OOPM where Employee = '9'",
+    "schema_links": {}
+  },
+  {
+    "question_id": 32,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "Show the type ID and name of each employee type",
+    "raw_llm_output": "select typeID, name from OHEM",
+    "extracted_sql": "select typeID, name from OHEM",
+    "schema_links": {
+      "OHEM": []
+    }
+  },
+  {
+    "question_id": 33,
+    "db_id": "NTSB",
+    "question": "Show me occupant mortality counts by belt use category. A mortality occured (was fatal) indicated by lookup code 1.",
+    "raw_llm_output": "select casewgt, beltuse, count(*) m from INJURY where INJNO in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30) group by beltuse",
+    "extracted_sql": "select casewgt, beltuse, count(*) m from INJURY where INJNO in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30) group by beltuse",
+    "schema_links": {
+      "INJURY": [
+        "CASEWGT",
+        "INJNO"
+      ]
+    }
+  },
+  {
+    "question_id": 34,
+    "db_id": "NTSB",
+    "question": "What are the case ids, vehicle numbers, and event data recording summary numbers of the vehicles that had 10 events recorded in their event data recorder?",
+    "raw_llm_output": "select caseid, vehnum, edrsummno from edrsumm where numevents = 10",
+    "extracted_sql": "select caseid, vehnum, edrsummno from edrsumm where numevents = 10",
+    "schema_links": {
+      "EDRSUMM": [
+        "CASEID",
+        "EDRSUMMNO",
+        "NUMEVENTS"
+      ]
+    }
+  },
+  {
+    "question_id": 35,
+    "db_id": "NTSB",
+    "question": "What vehicle make has the oldest average model year?",
+    "raw_llm_output": "select max(Make) from VEHICLE where bodyclass = 'M'",
+    "extracted_sql": "select max(Make) from VEHICLE where bodyclass = 'M'",
+    "schema_links": {}
+  },
+  {
+    "question_id": 36,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "Show a count of roads and trails by layer.",
+    "raw_llm_output": "select layer, count(*) roadTrailCount from tlu_Roads_and_Trails group by layer",
+    "extracted_sql": "select layer, count(*) roadTrailCount from tlu_Roads_and_Trails group by layer",
+    "schema_links": {
+      "tlu_Roads_and_Trails": [
+        "Layer"
+      ]
+    }
+  },
+  {
+    "question_id": 37,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "Show the site description of locations at plots that were in events in 2001",
+    "raw_llm_output": "select SiteDescription from tbl_locations l join tbl_events e on l.Location_ID = e.Location_ID where year(Event_Date) = 2001",
+    "extracted_sql": "select SiteDescription from tbl_locations l join tbl_events e on l.Location_ID = e.Location_ID where year(Event_Date) = 2001",
+    "schema_links": {
+      "tbl_Locations": [
+        "Location_ID",
+        "SiteDescription"
+      ],
+      "tbl_Events": [
+        "Event_Date",
+        "Location_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 38,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "Show the municipality key, home city, home phone number, work city and office phone number of employees on the sales team.",
+    "raw_llm_output": "select MunKey, homeCity, officeTel, homeCity, officeTel from OHEM where empID in ( \t[empID] \t)",
+    "extracted_sql": "select MunKey, homeCity, officeTel, homeCity, officeTel from OHEM where empID in ( \t[empID] \t)",
+    "schema_links": {
+      "OHEM": [
+        "MunKey",
+        "empID",
+        "homeCity",
+        "officeTel"
+      ]
+    }
+  },
+  {
+    "question_id": 39,
+    "db_id": "ATBI",
+    "question": "For each event ID, show the count of nested sub plots for each cover class text description.",
+    "raw_llm_output": "select cover_class, count(*) nestCount from tlu_Cover_Cls c join tbl_Nests n on c.CoverClass_Num = n.Presence_First group by cover_class",
+    "extracted_sql": "select cover_class, count(*) nestCount from tlu_Cover_Cls c join tbl_Nests n on c.CoverClass_Num = n.Presence_First group by cover_class",
+    "schema_links": {
+      "tlu_Cover_Cls": [
+        "CoverClass_Num"
+      ],
+      "tbl_Nests": [
+        "Presence_First"
+      ]
+    }
+  },
+  {
+    "question_id": 40,
+    "db_id": "NTSB",
+    "question": "How many different vehicles are there?",
+    "raw_llm_output": "select count(distinct VEHNO) vehicleCount from [VEHNO]",
+    "extracted_sql": "select count(distinct VEHNO) vehicleCount from [VEHNO]",
+    "schema_links": {}
+  },
+  {
+    "question_id": 41,
+    "db_id": "SBODemoUS-Banking",
+    "question": "What are the account numbers that have checks for payment with more than one line? Include only one entry per account number.",
+    "raw_llm_output": "select distinct AcctNum from OCPY where PaymType = 'Check' and PaymMeth = 'MultipleLine'",
+    "extracted_sql": "select distinct AcctNum from OCPY where PaymType = 'Check' and PaymMeth = 'MultipleLine'",
+    "schema_links": {}
+  },
+  {
+    "question_id": 42,
+    "db_id": "SBODemoUS-Sales Opportunities",
+    "question": "For row-level sales opportunity data, show the weighted amount in both system and local currency for rows with the close date occuring in 2014.",
+    "raw_llm_output": "select WtSumSys, WtSumLoc from OOPR where CloseDate between '2014-01-01' and '2014-12-31'",
+    "extracted_sql": "select WtSumSys, WtSumLoc from OOPR where CloseDate between '2014-01-01' and '2014-12-31'",
+    "schema_links": {
+      "OOPR": [
+        "CloseDate",
+        "WtSumLoc",
+        "WtSumSys"
+      ]
+    }
+  },
+  {
+    "question_id": 43,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "Show a count of turtle measurements made by each agency.",
+    "raw_llm_output": "select agency, count(*) turtleCount from tblFieldDataTurtleMeasurements group by agency",
+    "extracted_sql": "select agency, count(*) turtleCount from tblFieldDataTurtleMeasurements group by agency",
+    "schema_links": {
+      "tblFieldDataTurtleMeasurements": []
+    }
+  },
+  {
+    "question_id": 44,
+    "db_id": "NTSB",
+    "question": "list all of the cases, vehicle number, occupant number, and number of injuries for cases with an occupant that sustained more than one injury",
+    "raw_llm_output": "select caseid, caseNumber, occupantNo, count(distinct injno) injuredCount from [INJURY] where count(distinct injno) > 1 group by caseid, caseNumber, occupantNo",
+    "extracted_sql": "select caseid, caseNumber, occupantNo, count(distinct injno) injuredCount from [INJURY] where count(distinct injno) > 1 group by caseid, caseNumber, occupantNo",
+    "schema_links": {
+      "INJURY": [
+        "CASEID",
+        "CASENUMBER",
+        "INJNO"
+      ]
+    }
+  },
+  {
+    "question_id": 45,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What are the X and Y coordinates, and the species code, of the tree with tag ID 144",
+    "raw_llm_output": "select X_coord, Y_coord, spcode from tbl_Tree_Tags where Tree_Tag_ID = 144",
+    "extracted_sql": "select X_coord, Y_coord, spcode from tbl_Tree_Tags where Tree_Tag_ID = 144",
+    "schema_links": {
+      "tbl_Tree_Tags": [
+        "SpCode",
+        "Tree_Tag_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 46,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What is the species code and diameter at breast height of the witness tree that is furthest from the marking stake? Exclude location ID 4 from the result.",
+    "raw_llm_output": "select spcode, DBH from tbl_WitnessTrees where Witness_stake = 'marking' and SpCode not in (select spcode from tlu_PlantSpecies where SpCode = 'WIS' and Subspecies = 'WIS' and species = 'WIS' and speciesNotes like '%WIS%' and speciesNotes like '%WIS%' and speciesNotes like '%WIS%')",
+    "extracted_sql": "select spcode, DBH from tbl_WitnessTrees where Witness_stake = 'marking' and SpCode not in (select spcode from tlu_PlantSpecies where SpCode = 'WIS' and Subspecies = 'WIS' and species = 'WIS' and speciesNotes like '%WIS%' and speciesNotes like '%WIS%' and speciesNotes like '%WIS%')",
+    "schema_links": {
+      "tbl_WitnessTrees": [
+        "Witness_stake"
+      ],
+      "tlu_PlantSpecies": [
+        "SpeciesNotes",
+        "species",
+        "subspecies"
+      ]
+    }
+  },
+  {
+    "question_id": 47,
+    "db_id": "NYSED_SRC2022",
+    "question": "How many  elementary students in the male sub group were given the Science4 assessment in 2021 at FORTS FERRY SCHOOL?",
+    "raw_llm_output": "select count(distinct subject) from [ACC_EM_ELP] where entity_name = 'FORTS FERRY SCHOOL' and year = 2021 and subject = 'Science4' and subgroup_name = 'Male' and entity_cd = 'FORTS FERRY SCHOOL'",
+    "extracted_sql": "select count(distinct subject) from [ACC_EM_ELP] where entity_name = 'FORTS FERRY SCHOOL' and year = 2021 and subject = 'Science4' and subgroup_name = 'Male' and entity_cd = 'FORTS FERRY SCHOOL'",
+    "schema_links": {
+      "ACC_EM_ELP": [
+        "ENTITY_CD",
+        "ENTITY_NAME",
+        "SUBGROUP_NAME",
+        "SUBJECT",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 48,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "what is the average weight of all turtles?",
+    "raw_llm_output": "select avg(weight) avgWeight from tblFieldDataTurtleMeasurements",
+    "extracted_sql": "select avg(weight) avgWeight from tblFieldDataTurtleMeasurements",
+    "schema_links": {
+      "tblFieldDataTurtleMeasurements": [
+        "Weight"
+      ]
+    }
+  },
+  {
+    "question_id": 49,
+    "db_id": "SBODemoUS-Reports",
+    "question": "How many queries are there in each category?",
+    "raw_llm_output": "select category, count(*) queryCount from OQCN group by category",
+    "extracted_sql": "select category, count(*) queryCount from OQCN group by category",
+    "schema_links": {
+      "OQCN": []
+    }
+  },
+  {
+    "question_id": 50,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show the definition of habitats that have more than 40 invertebrate records.",
+    "raw_llm_output": "select distinct Definition from HABITAT_CODES where count(distinct UTMN) > 40",
+    "extracted_sql": "select distinct Definition from HABITAT_CODES where count(distinct UTMN) > 40",
+    "schema_links": {
+      "HABITAT_CODES": [
+        "Definition"
+      ]
+    }
+  },
+  {
+    "question_id": 51,
+    "db_id": "NYSED_SRC2022",
+    "question": "How many public school entities are in each accountability status in the year 2022?",
+    "raw_llm_output": "select OVERALL_STATUS, count(*) entityCount from [Accountability_Status] where year = 2022 group by OVERALL_STATUS",
+    "extracted_sql": "select OVERALL_STATUS, count(*) entityCount from [Accountability_Status] where year = 2022 group by OVERALL_STATUS",
+    "schema_links": {
+      "Accountability_Status": [
+        "OVERALL_STATUS",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 52,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "Show the average slope of macro habitat events with Upland hydrology",
+    "raw_llm_output": "select avg(Slope) avgSlope from tbl_MacroHabitat where Hydrology = 'Upland'",
+    "extracted_sql": "select avg(Slope) avgSlope from tbl_MacroHabitat where Hydrology = 'Upland'",
+    "schema_links": {
+      "tbl_MacroHabitat": [
+        "Hydrology",
+        "Slope"
+      ]
+    }
+  },
+  {
+    "question_id": 53,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "Show the average snake weight and snout-to-vent length by sex.",
+    "raw_llm_output": "select Sex, avg(Weight), avg(CarapaceLength) avgCarapaceLength from tblFieldDataSnakeDataCollection group by Sex",
+    "extracted_sql": "select Sex, avg(Weight), avg(CarapaceLength) avgCarapaceLength from tblFieldDataSnakeDataCollection group by Sex",
+    "schema_links": {
+      "tblFieldDataSnakeDataCollection": [
+        "Sex",
+        "Weight"
+      ]
+    }
+  },
+  {
+    "question_id": 54,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What is the distance between the highest and lowest X coordinate locations, and the distance between highest and lowest Y coordinate locations?",
+    "raw_llm_output": "select max(X_coord) maxX, min(X_coord) minX from tbl_locations",
+    "extracted_sql": "select max(X_coord) maxX, min(X_coord) minX from tbl_locations",
+    "schema_links": {
+      "tbl_Locations": [
+        "X_Coord"
+      ]
+    }
+  },
+  {
+    "question_id": 55,
+    "db_id": "NTSB",
+    "question": "Display a count of all vehicles by glazing (glass) impact damage category",
+    "raw_llm_output": "select caseglazing, count(*) vehicleCount from glazing group by caseglazing",
+    "extracted_sql": "select caseglazing, count(*) vehicleCount from glazing group by caseglazing",
+    "schema_links": {
+      "GLAZING": []
+    }
+  },
+  {
+    "question_id": 56,
+    "db_id": "NYSED_SRC2022",
+    "question": "How many board of cooperative educational services are there?",
+    "raw_llm_output": "select count(*) boardCount from BOCES_and_N/RC",
+    "extracted_sql": "select count(*) boardCount from BOCES_and_N/RC",
+    "schema_links": {}
+  },
+  {
+    "question_id": 57,
+    "db_id": "SBODemoUS-Business Partners",
+    "question": "Display the payment code and tax code for current business partners whos closing date procedure number is lower than 35",
+    "raw_llm_output": "select PaymentCode, TaxCode from OCLG where CloseDate = '35'",
+    "extracted_sql": "select PaymentCode, TaxCode from OCLG where CloseDate = '35'",
+    "schema_links": {
+      "OCLG": [
+        "CloseDate"
+      ]
+    }
+  },
+  {
+    "question_id": 58,
+    "db_id": "ATBI",
+    "question": "Which tree species were recorded as mature overstory but not as saplings? Include the species name and common name.",
+    "raw_llm_output": "select species, CommonName from tlu_PlantSpecies where speciesNotes like '%Mature% overstory%' and speciesNotes not like '%sapling%'",
+    "extracted_sql": "select species, CommonName from tlu_PlantSpecies where speciesNotes like '%Mature% overstory%' and speciesNotes not like '%sapling%'",
+    "schema_links": {
+      "tlu_PlantSpecies": [
+        "CommonName",
+        "SpeciesNotes",
+        "species"
+      ]
+    }
+  },
+  {
+    "question_id": 59,
+    "db_id": "NTSB",
+    "question": "What is the highest vehicle-to-object collision speed difference recorded? This would equivalent to the speed of the vehicle if it struck a fixed stationary obstacle. 999 indicates an unknown value.",
+    "raw_llm_output": "select max(CDRVERCOLL) from VEHICLECOLLECTION",
+    "extracted_sql": "select max(CDRVERCOLL) from VEHICLECOLLECTION",
+    "schema_links": {}
+  },
+  {
+    "question_id": 60,
+    "db_id": "PacificIslandLandbirds",
+    "question": "what are the common names and alternate names for birds of the family Laridae?",
+    "raw_llm_output": "select Common_Name, Alternate_Name from tlu_species where family = 'Laridae'",
+    "extracted_sql": "select Common_Name, Alternate_Name from tlu_species where family = 'Laridae'",
+    "schema_links": {
+      "tlu_Species": [
+        "Common_Name",
+        "Family"
+      ]
+    }
+  },
+  {
+    "question_id": 61,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "what is the highest snake snout-to-vent length recorded?",
+    "raw_llm_output": "select max(TLNSnoutToVentLength) maxSnoutToVentLength from tblFieldDataSnakeDataCollection",
+    "extracted_sql": "select max(TLNSnoutToVentLength) maxSnoutToVentLength from tblFieldDataSnakeDataCollection",
+    "schema_links": {
+      "tblFieldDataSnakeDataCollection": []
+    }
+  },
+  {
+    "question_id": 62,
+    "db_id": "SBODemoUS-Service",
+    "question": "what is the business partner shipping and billing address and email for the customer named 'Aquent Systems'. Display only one row per unique result.",
+    "raw_llm_output": "select address2, BPShipAddr, BPBillAddr from OSCP where customer = 'Aquent Systems'",
+    "extracted_sql": "select address2, BPShipAddr, BPBillAddr from OSCP where customer = 'Aquent Systems'",
+    "schema_links": {
+      "OSCP": []
+    }
+  },
+  {
+    "question_id": 63,
+    "db_id": "PacificIslandLandbirds",
+    "question": "How many observations were made on days when there were no clouds in the sky?",
+    "raw_llm_output": "select count(*) obsCount from tbl_Observations where cloud = 'None'",
+    "extracted_sql": "select count(*) obsCount from tbl_Observations where cloud = 'None'",
+    "schema_links": {
+      "tbl_Observations": []
+    }
+  },
+  {
+    "question_id": 64,
+    "db_id": "NYSED_SRC2022",
+    "question": "What is the average public high school entity chronic absenteeism rate by student sub group in 2021? Do not include rows where the rate is 's'.",
+    "raw_llm_output": "select avg(ABS(ABSENT_RATE)) avgRate from [ACC_HS_Chronic_Absenteeism] where year = 2021 and entity_name like 'Public High School' and entity_cd = 'PUBHS' and subgroup_name = 'Public' and ABS(ABSENT_RATE) != 's'",
+    "extracted_sql": "select avg(ABS(ABSENT_RATE)) avgRate from [ACC_HS_Chronic_Absenteeism] where year = 2021 and entity_name like 'Public High School' and entity_cd = 'PUBHS' and subgroup_name = 'Public' and ABS(ABSENT_RATE) != 's'",
+    "schema_links": {
+      "ACC_HS_Chronic_Absenteeism": [
+        "ABSENT_RATE",
+        "ENTITY_CD",
+        "ENTITY_NAME",
+        "SUBGROUP_NAME",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 65,
+    "db_id": "NTSB",
+    "question": "What years does this data span?",
+    "raw_llm_output": "select year from [EDRPOSTCRASH]",
+    "extracted_sql": "select year from [EDRPOSTCRASH]",
+    "schema_links": {
+      "EDRPOSTCRASH": []
+    }
+  },
+  {
+    "question_id": 66,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "What are the location IDs of locations that have covers made out of wood? Only include one row per location ID.",
+    "raw_llm_output": "select distinct locationid from tblFieldDataCoverBoard where board_# = 'wood'",
+    "extracted_sql": "select distinct locationid from tblFieldDataCoverBoard where board_# = 'wood'",
+    "schema_links": {
+      "tblFieldDataCoverBoard": [
+        "Board_#",
+        "LocationID"
+      ]
+    }
+  },
+  {
+    "question_id": 67,
+    "db_id": "NTSB",
+    "question": "How many injuries were caused by an unknown energy source? The lookup code unknown is 999.",
+    "raw_llm_output": "select count(*) from INJURY where AIS = 'unknown'",
+    "extracted_sql": "select count(*) from INJURY where AIS = 'unknown'",
+    "schema_links": {
+      "INJURY": [
+        "AIS"
+      ]
+    }
+  },
+  {
+    "question_id": 68,
+    "db_id": "NYSED_SRC2022",
+    "question": "In 2022, How many students in either the male or the female subgroup at Brocton Middle High School attended an out of state, four-year postsecondary institution?",
+    "raw_llm_output": "select count(distinct student) from [Institution_Grouping] where entity_name = 'Brocton Middle High School' and subgroup_name = 'Out-of-State' and year = 2022",
+    "extracted_sql": "select count(distinct student) from [Institution_Grouping] where entity_name = 'Brocton Middle High School' and subgroup_name = 'Out-of-State' and year = 2022",
+    "schema_links": {
+      "Institution_Grouping": [
+        "ENTITY_NAME"
+      ]
+    }
+  },
+  {
+    "question_id": 69,
+    "db_id": "ATBI",
+    "question": "Are there any tree species that have not been observed within nested subplots? What are their common names?",
+    "raw_llm_output": "select commonName from tlu_PlantSpecies where subspecies is null",
+    "extracted_sql": "select commonName from tlu_PlantSpecies where subspecies is null",
+    "schema_links": {
+      "tlu_PlantSpecies": [
+        "CommonName",
+        "subspecies"
+      ]
+    }
+  },
+  {
+    "question_id": 70,
+    "db_id": "CratersWildlifeObservations",
+    "question": "How many vertebrate observations were made of the Mammal class?",
+    "raw_llm_output": "select count(*) obsCount from VERTEBRATES where class = 'Mammal'",
+    "extracted_sql": "select count(*) obsCount from VERTEBRATES where class = 'Mammal'",
+    "schema_links": {
+      "VERTEBRATES": [
+        "CLASS"
+      ]
+    }
+  },
+  {
+    "question_id": 71,
+    "db_id": "ATBI",
+    "question": "How many events observed at least some stage of decay?",
+    "raw_llm_output": "select count(distinct event_id) eventCount from tbl_events e join tlu_DecayStage d on e.Event_ID = d.DecayStage_ID",
+    "extracted_sql": "select count(distinct event_id) eventCount from tbl_events e join tlu_DecayStage d on e.Event_ID = d.DecayStage_ID",
+    "schema_links": {
+      "tbl_Events": [
+        "Event_ID"
+      ],
+      "tlu_DecayStage": [
+        "DecayStage_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 72,
+    "db_id": "NTSB",
+    "question": "How many vehicle occupants did not wear a seatbelt even though there was one available? The codes that correspond to no use are 0 and 1. The codes that correspond to a belt being available are 2, 3, 4, 5, 6, 7 and 8.",
+    "raw_llm_output": "select count(distinct occupant) occupantCount from [OCCONTACT] where [BELTUSE] = 0",
+    "extracted_sql": "select count(distinct occupant) occupantCount from [OCCONTACT] where [BELTUSE] = 0",
+    "schema_links": {
+      "OCCONTACT": []
+    }
+  },
+  {
+    "question_id": 73,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What is the deciduous, shrub, herb, debris, litter, ground, and rock coverage of micro habitatis with a Flowering Phenology and a cover percentage greater than 90",
+    "raw_llm_output": "select distinct c.Species, d.Litter, e.Deciduous, e.Shrub, e.Herb, e.WoodyDebris, e.Litter, e.BareGround, e.Rock, e.CoverPercent from tbl_MicroHabitat h join tlu_Species_LABE l on h.Species = l.Species join tlu_Species_LAVO o on h.Species = o.Species join tlu_Species_ORCA p on h.Species = p.Species join tlu_Species_REDW r on h.Species = r.Species join tlu_Species_WHIS w on h.Species = w.Species where Phenology = 'Flowering' and coverpercent > 90",
+    "extracted_sql": "select distinct c.Species, d.Litter, e.Deciduous, e.Shrub, e.Herb, e.WoodyDebris, e.Litter, e.BareGround, e.Rock, e.CoverPercent from tbl_MicroHabitat h join tlu_Species_LABE l on h.Species = l.Species join tlu_Species_LAVO o on h.Species = o.Species join tlu_Species_ORCA p on h.Species = p.Species join tlu_Species_REDW r on h.Species = r.Species join tlu_Species_WHIS w on h.Species = w.Species where Phenology = 'Flowering' and coverpercent > 90",
+    "schema_links": {
+      "tlu_Species_LABE": [
+        "Species"
+      ],
+      "tlu_Species_LAVO": [
+        "Species"
+      ],
+      "tlu_Species_ORCA": [
+        "Species"
+      ],
+      "tlu_Species_REDW": [
+        "Species"
+      ],
+      "tlu_Species_WHIS": [
+        "Species"
+      ],
+      "tbl_MicroHabitat": [
+        "CoverPercent",
+        "Phenology"
+      ]
+    }
+  },
+  {
+    "question_id": 74,
+    "db_id": "NYSED_SRC2022",
+    "question": "For the 2022 subgroup 'All Students' at Oneida Senior High School, what is the total graduate count, the percent of graduates who enrolled in a new york state public two-year postsecondary institution, and the percent of graduates who enrolled in a new york state public four-year postsecondary institution?",
+    "raw_llm_output": "select TOP 1 GREATEST(ENTRIES) GREATEST_COUNT, GREATEST(ENTRIES) PER_NYS_PUB_2_YR, GREATEST(ENTRIES) PER_NYS_PVT_2_YR \tfrom [ACC_HS_Graduation_Rate] where SUBGROUP_NAME = 'All Students' and ENTITY_NAME = 'Oneida Senior High School' and year = 2022",
+    "extracted_sql": "select TOP 1 GREATEST(ENTRIES) GREATEST_COUNT, GREATEST(ENTRIES) PER_NYS_PUB_2_YR, GREATEST(ENTRIES) PER_NYS_PVT_2_YR \tfrom [ACC_HS_Graduation_Rate] where SUBGROUP_NAME = 'All Students' and ENTITY_NAME = 'Oneida Senior High School' and year = 2022",
+    "schema_links": {
+      "ACC_HS_Graduation_Rate": [
+        "ENTITY_NAME",
+        "SUBGROUP_NAME",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 75,
+    "db_id": "NYSED_SRC2022",
+    "question": "Show the number of teachers, number of inexperienced teaches, and percentage of inexperienced teaches at sheridan prep academy in 2021.",
+    "raw_llm_output": "select count(distinct num_inexp), count(distinct num_inexp), percent_inexp from [Inexperienced_Teachers_and_Principals] where entity_name = 'Sheridan Prep Academy' and year = 2021",
+    "extracted_sql": "select count(distinct num_inexp), count(distinct num_inexp), percent_inexp from [Inexperienced_Teachers_and_Principals] where entity_name = 'Sheridan Prep Academy' and year = 2021",
+    "schema_links": {
+      "Inexperienced_Teachers_and_Principals": [
+        "ENTITY_NAME",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 76,
+    "db_id": "ATBI",
+    "question": "What is the quad name for the location with a topographic position of 7?",
+    "raw_llm_output": "select QuadName from tlu_topo_position where Topo_Position = '7'",
+    "extracted_sql": "select QuadName from tlu_topo_position where Topo_Position = '7'",
+    "schema_links": {
+      "tlu_topo_position": []
+    }
+  },
+  {
+    "question_id": 77,
+    "db_id": "PacificIslandLandbirds",
+    "question": "Show all of the zip codes for the city of Hilo.",
+    "raw_llm_output": "select Zip_Code from tlu_Enumerations where Enum_Group = 'Hilo'",
+    "extracted_sql": "select Zip_Code from tlu_Enumerations where Enum_Group = 'Hilo'",
+    "schema_links": {
+      "tlu_Enumerations": [
+        "Enum_Group"
+      ]
+    }
+  },
+  {
+    "question_id": 78,
+    "db_id": "NTSB",
+    "question": "Show the number of vehicles in each intrusion magnitude category",
+    "raw_llm_output": "select category, count(*) vehicleCount from intrusions group by category",
+    "extracted_sql": "select category, count(*) vehicleCount from intrusions group by category",
+    "schema_links": {}
+  },
+  {
+    "question_id": 79,
+    "db_id": "NYSED_SRC2022",
+    "question": "What is the average percantage of inexperienced teachers for the five school districts with the highest average? Include the district name in the result.",
+    "raw_llm_output": "select district_name, avg(perc) avg_pct from [Inexperienced_Teachers_and_Principals] where district_name in ( \tselect distinct district_name from [InstitutioGrouping] where district_name in ( \tselect distinct district_name from [BOCES_and_N/RC] \t) ) group by district_name order by avg_pct desc",
+    "extracted_sql": "select district_name, avg(perc) avg_pct from [Inexperienced_Teachers_and_Principals] where district_name in ( \tselect distinct district_name from [InstitutioGrouping] where district_name in ( \tselect distinct district_name from [BOCES_and_N/RC] \t) ) group by district_name order by avg_pct desc",
+    "schema_links": {
+      "BOCES_and_N/RC": [
+        "DISTRICT_NAME"
+      ],
+      "Inexperienced_Teachers_and_Principals": []
+    }
+  },
+  {
+    "question_id": 80,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "How many locations were a randomly generated plot that was found to have an infestation?",
+    "raw_llm_output": "select count(*) PlotCount from tbl_Locations where Rnd_Plt_In = 'Infestation'",
+    "extracted_sql": "select count(*) PlotCount from tbl_Locations where Rnd_Plt_In = 'Infestation'",
+    "schema_links": {
+      "tbl_Locations": [
+        "Rnd_Plt_In"
+      ]
+    }
+  },
+  {
+    "question_id": 81,
+    "db_id": "SBODemoUS-Finance",
+    "question": "Show the account name, the average monthly budget debit, and average monthly budget credit totals for general ledger accounts with the words 'Travel Expense' in their account name.",
+    "raw_llm_output": "T2: Code, Level, Base, Years, Percentage, LogInstanc, Amount, SnapshotId\nODT2: Code, Descr, BalanceAct, ClrAcqAct, RevResvAct, OrdDprAct, OrdDprAcc, UnpDprAct, UnpDprAcc, SpDprAct, SpDprAcc, SaRevNAct, ReExpNAct, ReRevNAct, ReNBVeAct, ReNBVrAct, ClrDscAct, RevReAct, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, ClearAccRe, RevResvClr, SnapshotId\nODT3: Code, Descr, BalanceAct, ClrAcqAct, RevResvAct, OrdDprAct, OrdDprAcc, UnpDprAct, UnpDprAcc, SpDprAct, SpDprAcc, SaRevNAct, ReExpNAct, ReRevNAct, ReNBVeAct, ReNBVrAct, ClrDscAct, RevReAct, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, ClearAcc",
+    "extracted_sql": "T2: Code, Level, Base, Years, Percentage, LogInstanc, Amount, SnapshotId\nODT2: Code, Descr, BalanceAct, ClrAcqAct, RevResvAct, OrdDprAct, OrdDprAcc, UnpDprAct, UnpDprAcc, SpDprAct, SpDprAcc, SaRevNAct, ReExpNAct, ReRevNAct, ReNBVeAct, ReNBVrAct, ClrDscAct, RevReAct, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, ClearAccRe, RevResvClr, SnapshotId\nODT3: Code, Descr, BalanceAct, ClrAcqAct, RevResvAct, OrdDprAct, OrdDprAcc, UnpDprAct, UnpDprAcc, SpDprAct, SpDprAcc, SaRevNAct, ReExpNAct, ReRevNAct, ReNBVeAct, ReNBVrAct, ClrDscAct, RevReAct, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, ClearAcc",
+    "schema_links": {}
+  },
+  {
+    "question_id": 82,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "What is the job title code of the employee with the last name  Chan?",
+    "raw_llm_output": "select jobTitle, jobTitleCode from OHEM where lastName = 'Chan'",
+    "extracted_sql": "select jobTitle, jobTitleCode from OHEM where lastName = 'Chan'",
+    "schema_links": {
+      "OHEM": [
+        "jobTitle",
+        "lastName"
+      ]
+    }
+  },
+  {
+    "question_id": 83,
+    "db_id": "NTSB",
+    "question": "Show the first recommended front and rear tire sizes for all of the Subaru WRXs in the dataset.",
+    "raw_llm_output": "select TIRETIN, TIRETREAD from TIRE where VEHICLE = 'Subaru WRX' \tand TIREMANUF = 'Subaru' \tand TIREMODEL = 'WRX' \tand TIRETIN in (10, 12)",
+    "extracted_sql": "select TIRETIN, TIRETREAD from TIRE where VEHICLE = 'Subaru WRX' \tand TIREMANUF = 'Subaru' \tand TIREMODEL = 'WRX' \tand TIRETIN in (10, 12)",
+    "schema_links": {
+      "TIRE": [
+        "TIREMANUF",
+        "TIREMODEL",
+        "TIRETIN",
+        "TIRETREAD"
+      ]
+    }
+  },
+  {
+    "question_id": 84,
+    "db_id": "NYSED_SRC2022",
+    "question": "What is the overall acountability status for each school type and student subgroup in 2021 for the entity named 'albany city SD'?",
+    "raw_llm_output": "select entity_name, school_type, subgroup_name, overall_status from [Accountability_Status_by_Subgroup] where entity_name = 'ALBANY CITY SD' and year = 2021",
+    "extracted_sql": "select entity_name, school_type, subgroup_name, overall_status from [Accountability_Status_by_Subgroup] where entity_name = 'ALBANY CITY SD' and year = 2021",
+    "schema_links": {
+      "Accountability_Status_by_Subgroup": [
+        "ENTITY_NAME",
+        "OVERALL_STATUS",
+        "SCHOOL_TYPE",
+        "SUBGROUP_NAME",
+        "YEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 85,
+    "db_id": "SBODemoUS-Inventory and Production",
+    "question": "What is the number of commited items, the price-per-item, and the total price of the commited items for the item called 'Memory Chip?",
+    "raw_llm_output": "select count(distinct itemCode), pricePerItem, sum(price) totalPrice from OITM where itemCode = 'Memory Chip'",
+    "extracted_sql": "select count(distinct itemCode), pricePerItem, sum(price) totalPrice from OITM where itemCode = 'Memory Chip'",
+    "schema_links": {
+      "OITM": [
+        "ItemCode"
+      ]
+    }
+  },
+  {
+    "question_id": 86,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What are the First names, last names, and position titles of contacts who uploaded an event that started in August of 2021? Include only one row per contact",
+    "raw_llm_output": "select first_name, last_name, position_title from tlu_contacts where upload_date between '2021-08-01' and '2021-08-31'",
+    "extracted_sql": "select first_name, last_name, position_title from tlu_contacts where upload_date between '2021-08-01' and '2021-08-31'",
+    "schema_links": {
+      "tlu_Contacts": [
+        "First_Name",
+        "Last_Name",
+        "Position_Title"
+      ]
+    }
+  },
+  {
+    "question_id": 87,
+    "db_id": "SBODemoUS-Inventory and Production",
+    "question": "What is the average volume of items in the 'Items' Item group?",
+    "raw_llm_output": "select avg(volume) avgVolume from OITM where itemgroup = 'Items'",
+    "extracted_sql": "select avg(volume) avgVolume from OITM where itemgroup = 'Items'",
+    "schema_links": {
+      "OITM": []
+    }
+  },
+  {
+    "question_id": 88,
+    "db_id": "ATBI",
+    "question": "What is the decay stage description for the decay stage associated with the shortest recorded length?",
+    "raw_llm_output": "select DecayStage_Descr from tlu_DecayStage where Decay = (select min(Decay) from tbl_Deadwood)",
+    "extracted_sql": "select DecayStage_Descr from tlu_DecayStage where Decay = (select min(Decay) from tbl_Deadwood)",
+    "schema_links": {
+      "tlu_DecayStage": [
+        "DecayStage_Descr"
+      ],
+      "tbl_Deadwood": [
+        "Decay"
+      ]
+    }
+  },
+  {
+    "question_id": 89,
+    "db_id": "SBODemoUS-Business Partners",
+    "question": "Make a contact roster that includes the name, address, cell phone number, and email address of all persons currently in either a CEO or COO position.",
+    "raw_llm_output": "select Name, Address, CellPhone, Email from OCLG where Active = 1 and Position = 'CEO' or Position = 'COO'",
+    "extracted_sql": "select Name, Address, CellPhone, Email from OCLG where Active = 1 and Position = 'CEO' or Position = 'COO'",
+    "schema_links": {
+      "OCLG": []
+    }
+  },
+  {
+    "question_id": 90,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What is the name and number of sites of the site with the most locations?",
+    "raw_llm_output": "select count(distinct Site_ID), site_name from tbl_Sites s join tbl_locations l on s.Site_ID = l.Site_ID group by site_name order by count(distinct Site_ID) desc",
+    "extracted_sql": "select count(distinct Site_ID), site_name from tbl_Sites s join tbl_locations l on s.Site_ID = l.Site_ID group by site_name order by count(distinct Site_ID) desc",
+    "schema_links": {
+      "tbl_Sites": [
+        "Site_ID",
+        "Site_Name"
+      ],
+      "tbl_Locations": [
+        "Site_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 91,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show the observation notes entered by observer stefanic for observations of vertebrates with the Common_Name dusky flycatcher",
+    "raw_llm_output": "select Notes  from VERTEBRATES where Common_Name = 'Dusky Flycatcher' and Observer = 'Stefanik'",
+    "extracted_sql": "select Notes  from VERTEBRATES where Common_Name = 'Dusky Flycatcher' and Observer = 'Stefanik'",
+    "schema_links": {
+      "VERTEBRATES": [
+        "Common_Name",
+        "Notes",
+        "Observer"
+      ]
+    }
+  },
+  {
+    "question_id": 92,
+    "db_id": "ATBI",
+    "question": "Show me the different decay stages and their descriptions",
+    "raw_llm_output": "select DecayStage_Descr, DecayStage_ID from tlu_DecayStage",
+    "extracted_sql": "select DecayStage_Descr, DecayStage_ID from tlu_DecayStage",
+    "schema_links": {
+      "tlu_DecayStage": [
+        "DecayStage_Descr",
+        "DecayStage_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 93,
+    "db_id": "NTSB",
+    "question": "How many events were recorded by an event data recorder?",
+    "raw_llm_output": "select count(*) eventCount from [EDRDATA]",
+    "extracted_sql": "select count(*) eventCount from [EDRDATA]",
+    "schema_links": {}
+  },
+  {
+    "question_id": 94,
+    "db_id": "ATBI",
+    "question": "For each presence class text description, how many nested subplots records are there where the presence class is the presence class of species in the firsted nested corner within a module?",
+    "raw_llm_output": "select coverclass_text, count(*) nestedSubplotCount from tlu_Cover_Cls c join tbl_Nests n on c.CoverClass_Num = n.presure_first join tbl_Saplings s on n.SpCode = s.SpCode group by coverclass_text",
+    "extracted_sql": "select coverclass_text, count(*) nestedSubplotCount from tlu_Cover_Cls c join tbl_Nests n on c.CoverClass_Num = n.presure_first join tbl_Saplings s on n.SpCode = s.SpCode group by coverclass_text",
+    "schema_links": {
+      "tlu_Cover_Cls": [
+        "CoverClass_Num",
+        "CoverClass_Text"
+      ],
+      "tbl_Nests": [
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "spcode"
+      ]
+    }
+  },
+  {
+    "question_id": 95,
+    "db_id": "SBODemoUS-Banking",
+    "question": "What is the card code, card name, address, and functional currency transfer amount for the incoming payments created in the year 2012 where the document summary currency code is 'EUR'",
+    "raw_llm_output": "select CardCode, CardName, Address, Currency from OUYM where year(PaymDate) = 2012 and DocCurr = 'EUR'",
+    "extracted_sql": "select CardCode, CardName, Address, Currency from OUYM where year(PaymDate) = 2012 and DocCurr = 'EUR'",
+    "schema_links": {}
+  },
+  {
+    "question_id": 96,
+    "db_id": "CratersWildlifeObservations",
+    "question": "For each breeding code, show the breeding code definition and count of vertebrate observations for observations of the species with the Common_Name 'mule deer'.",
+    "raw_llm_output": "select breed, count(*) obsCount from Breeding_Codes c join VERTEBRATES v on c.Breed = v.Common_Name group by breed",
+    "extracted_sql": "select breed, count(*) obsCount from Breeding_Codes c join VERTEBRATES v on c.Breed = v.Common_Name group by breed",
+    "schema_links": {
+      "Breeding_Codes": [
+        "Breed"
+      ],
+      "VERTEBRATES": [
+        "Common_Name"
+      ]
+    }
+  },
+  {
+    "question_id": 97,
+    "db_id": "PacificIslandLandbirds",
+    "question": "How many events have a half meter density count greater than 8?",
+    "raw_llm_output": "select count(*) eventCount from tbl_Density where Half_meter > 8",
+    "extracted_sql": "select count(*) eventCount from tbl_Density where Half_meter > 8",
+    "schema_links": {
+      "tbl_Density": [
+        "Half_meter"
+      ]
+    }
+  },
+  {
+    "question_id": 98,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "What are the first and last names of employees on the Sales team?",
+    "raw_llm_output": "select fname, surname from OHEM where teamID = 1",
+    "extracted_sql": "select fname, surname from OHEM where teamID = 1",
+    "schema_links": {
+      "OHEM": []
+    }
+  },
+  {
+    "question_id": 99,
+    "db_id": "SBODemoUS-Sales Opportunities",
+    "question": "For each sales opportunity, show sequence number and, carde code, the average percentage rate of all the rows associated with the opportunity",
+    "raw_llm_output": "select seq, CarCode, avg(CloPrcnt) avgRate from OOPR group by seq, CarCode",
+    "extracted_sql": "select seq, CarCode, avg(CloPrcnt) avgRate from OOPR group by seq, CarCode",
+    "schema_links": {
+      "OOPR": [
+        "CloPrcnt"
+      ]
+    }
+  },
+  {
+    "question_id": 100,
+    "db_id": "PacificIslandLandbirds",
+    "question": "At stations 2 and 3, show the station name and common names of each species observed at each station, and include the total count of observations per species.",
+    "raw_llm_output": "select station, common_name, sum(observation_count) obsCount from tbl_observation where station in (2,3) group by station, common_name",
+    "extracted_sql": "select station, common_name, sum(observation_count) obsCount from tbl_observation where station in (2,3) group by station, common_name",
+    "schema_links": {}
+  },
+  {
+    "question_id": 101,
+    "db_id": "NYSED_SRC2022",
+    "question": "For each subject, what is the average percent of students scoring at the entering level on the new york state english as a second language achievement test in 2021 for students at public schools? Exclude score values of 's'.",
+    "raw_llm_output": "select subject, avg(LEVEL1_%TESTED) avgLevel1 from [Annual_NYSAA] where year = 2021 and entity_name like 'Public School' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd",
+    "extracted_sql": "select subject, avg(LEVEL1_%TESTED) avgLevel1 from [Annual_NYSAA] where year = 2021 and entity_name like 'Public School' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd = 'PUB' and entity_cd",
+    "schema_links": {
+      "Annual_NYSAA": [
+        "ENTITY_CD",
+        "ENTITY_NAME",
+        "SUBJECT",
+        "TESTED",
+        "YEAR"
+      ]
+    }
+  }
+]
