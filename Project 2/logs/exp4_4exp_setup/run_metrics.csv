@@ -1,0 +1,4 @@
+experiment_name,run_id,output_strategy,global_step,epoch,base_model,lora_r,lora_alpha,lora_target_modules,train_loss,val_error
+exp4_4exp_setup,1,direct_schema,301,1.0,Qwen/Qwen3-0.6B,32,64,"v_proj,q_proj,k_proj,o_proj",0.023282627161747723,name 'links_from_output_by_strategy' is not defined
+exp4_4exp_setup,2,combined_union,301,1.0,Qwen/Qwen3-0.6B,32,64,"v_proj,q_proj,k_proj,o_proj",0.05546292714775382,name 'links_from_output_by_strategy' is not defined
+exp4_4exp_setup,3,combined_intersection,301,1.0,Qwen/Qwen3-0.6B,32,64,"v_proj,q_proj,k_proj,o_proj",0.054376870236727735,name 'links_from_output_by_strategy' is not defined
