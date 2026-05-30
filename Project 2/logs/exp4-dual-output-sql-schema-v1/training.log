@@ -1,0 +1,108 @@
+2026-05-29 14:51:49 | exp4-dual-output-sql-schema-v1 | worker_0 | INFO | worker.py:644 | {'loss': 0.5419, 'grad_norm': 0.0, 'learning_rate': 9.687500000000001e-05, 'num_tokens': 4347.0, 'mean_token_accuracy': 0.40963855385780334, 'epoch': 0.006644518272425249}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.062500000000001e-05, 'num_tokens': 10491.0, 'mean_token_accuracy': 0.0, 'epoch': 0.013289036544850499}
+{'loss': 0.6137, 'grad_norm': 0.0, 'learning_rate': 8.4375e-05, 'num_tokens': 14134.0, 'mean_token_accuracy': 0.4135802388191223, 'epoch': 0.019933554817275746}
+{'loss': 0.4025, 'grad_norm': 0.0, 'learning_rate': 7.8125e-05, 'num_tokens': 18514.0, 'mean_token_accuracy': 0.4296296238899231, 'epoch': 0.026578073089700997}
+{'loss': 0.4131, 'grad_norm': 0.0, 'learning_rate': 7.1875e-05, 'num_tokens': 22598.0, 'mean_token_accuracy': 0.43918919563293457, 'epoch': 0.03322259136212625}
+{'loss': 0.5154, 'grad_norm': 0.0, 'learning_rate': 6.562500000000001e-05, 'num_tokens': 27186.0, 'mean_token_accuracy': 0.4243323504924774, 'epoch': 0.03986710963455149}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.9375e-05, 'num_tokens': 33330.0, 'mean_token_accuracy': 0.0, 'epoch': 0.046511627906976744}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.3125000000000004e-05, 'num_tokens': 39474.0, 'mean_token_accuracy': 0.0, 'epoch': 0.053156146179401995}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 4.6875e-05, 'num_tokens': 45618.0, 'mean_token_accuracy': 0.0, 'epoch': 0.059800664451827246}
+{'loss': 0.5597, 'grad_norm': 0.0, 'learning_rate': 4.0625000000000005e-05, 'num_tokens': 49243.0, 'mean_token_accuracy': 0.40740740299224854, 'epoch': 0.0664451827242525}
+{'loss': 0.4799, 'grad_norm': 0.0, 'learning_rate': 3.4375e-05, 'num_tokens': 53577.0, 'mean_token_accuracy': 0.41847825050354004, 'epoch': 0.07308970099667775}
+{'loss': 0.8461, 'grad_norm': 0.0, 'learning_rate': 2.8125000000000003e-05, 'num_tokens': 56240.0, 'mean_token_accuracy': 0.828618198633194, 'epoch': 0.07973421926910298}
+{'loss': 0.6283, 'grad_norm': 0.0, 'learning_rate': 2.1875e-05, 'num_tokens': 58568.0, 'mean_token_accuracy': 0.875, 'epoch': 0.08637873754152824}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 1.5625e-05, 'num_tokens': 64712.0, 'mean_token_accuracy': 0.0, 'epoch': 0.09302325581395349}
+{'loss': 0.4189, 'grad_norm': 0.0, 'learning_rate': 9.375000000000001e-06, 'num_tokens': 68342.0, 'mean_token_accuracy': 0.38793104887008667, 'epoch': 0.09966777408637874}
+{'loss': 0.8682, 'grad_norm': 0.0, 'learning_rate': 3.125e-06, 'num_tokens': 70101.0, 'mean_token_accuracy': 0.8452380895614624, 'epoch': 0.10631229235880399}
+{'train_runtime': 85.265, 'train_samples_per_second': 0.375, 'train_steps_per_second': 0.375, 'train_loss': 0.39298817701637745, 'epoch': 0.10631229235880399}
+
+2026-05-29 14:51:49 | exp4-dual-output-sql-schema-v1 | worker_0 | ERROR | worker.py:646 | Map:   0%|          | 0/301 [00:00<?, ? examples/s]Map:  35%|███▌      | 106/301 [00:00<00:00, 802.62 examples/s]Map:  95%|█████████▍| 285/301 [00:00<00:00, 1313.03 examples/s]Map: 100%|██████████| 301/301 [00:00<00:00, 1175.37 examples/s]
+Map:   0%|          | 0/32 [00:00<?, ? examples/s]Map: 100%|██████████| 32/32 [00:00<00:00, 1349.97 examples/s]
+Tokenizing train dataset:   0%|          | 0/301 [00:00<?, ? examples/s]Tokenizing train dataset:   6%|▋         | 19/301 [00:00<00:01, 182.96 examples/s]Tokenizing train dataset:  14%|█▍        | 42/301 [00:00<00:01, 209.66 examples/s]Tokenizing train dataset:  21%|██▏       | 64/301 [00:00<00:01, 205.27 examples/s]Tokenizing train dataset:  30%|██▉       | 90/301 [00:00<00:01, 186.81 examples/s]Tokenizing train dataset:  37%|███▋      | 111/301 [00:00<00:01, 188.13 examples/s]Tokenizing train dataset:  48%|████▊     | 144/301 [00:00<00:00, 196.50 examples/s]Tokenizing train dataset:  58%|█████▊    | 174/301 [00:00<00:00, 220.30 examples/s]Tokenizing train dataset:  67%|██████▋   | 203/301 [00:01<00:00, 207.56 examples/s]Tokenizing train dataset:  77%|███████▋  | 231/301 [00:01<00:00, 199.10 examples/s]Tokenizing train dataset:  84%|████████▍ | 253/301 [00:01<00:00, 197.88 examples/s]Tokenizing train dataset:  93%|█████████▎| 280/301 [00:01<00:00, 188.16 examples/s]Tokenizing train dataset: 100%|██████████| 301/301 [00:01<00:00, 120.81 examples/s]Tokenizing train dataset: 100%|██████████| 301/301 [00:01<00:00, 169.08 examples/s]
+Truncating train dataset:   0%|          | 0/301 [00:00<?, ? examples/s]Truncating train dataset: 100%|██████████| 301/301 [00:00<00:00, 20685.63 examples/s]
+Tokenizing eval dataset:   0%|          | 0/32 [00:00<?, ? examples/s]Tokenizing eval dataset:  69%|██████▉   | 22/32 [00:00<00:00, 202.20 examples/s]Tokenizing eval dataset: 100%|██████████| 32/32 [00:00<00:00, 169.69 examples/s]
+Truncating eval dataset:   0%|          | 0/32 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 32/32 [00:00<00:00, 8507.72 examples/s]
+/opt/conda/envs/cse234/lib/python3.12/site-packages/bitsandbytes/autograd/_functions.py:123: UserWarning: MatMul8bitLt: inputs will be cast from torch.float32 to float16 during quantization
+  warnings.warn(f"MatMul8bitLt: inputs will be cast from {A.dtype} to float16 during quantization")
+/opt/conda/envs/cse234/lib/python3.12/site-packages/bitsandbytes/autograd/_functions.py:123: UserWarning: MatMul8bitLt: inputs will be cast from torch.bfloat16 to float16 during quantization
+  warnings.warn(f"MatMul8bitLt: inputs will be cast from {A.dtype} to float16 during quantization")
+
+2026-05-29 14:54:46 | exp4-dual-output-sql-schema-v1 | worker_0 | INFO | worker.py:644 | {'loss': 1.7568, 'grad_norm': 11.495833396911621, 'learning_rate': 9.687500000000001e-05, 'num_tokens': 3340.0, 'mean_token_accuracy': 0.7632394134998322, 'epoch': 0.006644518272425249}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.062500000000001e-05, 'num_tokens': 9484.0, 'mean_token_accuracy': 0.0, 'epoch': 0.013289036544850499}
+{'loss': 1.5092, 'grad_norm': 17.157901763916016, 'learning_rate': 8.4375e-05, 'num_tokens': 12176.0, 'mean_token_accuracy': 0.8086544275283813, 'epoch': 0.019933554817275746}
+{'loss': 1.0524, 'grad_norm': 12.662965774536133, 'learning_rate': 7.8125e-05, 'num_tokens': 15462.0, 'mean_token_accuracy': 0.8065969347953796, 'epoch': 0.026578073089700997}
+{'loss': 0.5372, 'grad_norm': 0.0, 'learning_rate': 7.1875e-05, 'num_tokens': 19390.0, 'mean_token_accuracy': 0.44366195797920227, 'epoch': 0.03322259136212625}
+{'loss': 0.9519, 'grad_norm': 5.353980541229248, 'learning_rate': 6.562500000000001e-05, 'num_tokens': 22891.0, 'mean_token_accuracy': 0.7774704694747925, 'epoch': 0.03986710963455149}
+{'loss': 0.647, 'grad_norm': 0.0, 'learning_rate': 5.9375e-05, 'num_tokens': 28206.0, 'mean_token_accuracy': 0.41904762387275696, 'epoch': 0.046511627906976744}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.3125000000000004e-05, 'num_tokens': 34350.0, 'mean_token_accuracy': 0.0, 'epoch': 0.053156146179401995}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 4.6875e-05, 'num_tokens': 40494.0, 'mean_token_accuracy': 0.0, 'epoch': 0.059800664451827246}
+{'loss': 0.3384, 'grad_norm': 4.9710187911987305, 'learning_rate': 4.0625000000000005e-05, 'num_tokens': 44060.0, 'mean_token_accuracy': 0.4272727370262146, 'epoch': 0.0664451827242525}
+{'loss': 0.4694, 'grad_norm': 0.0, 'learning_rate': 3.4375e-05, 'num_tokens': 48182.0, 'mean_token_accuracy': 0.41999998688697815, 'epoch': 0.07308970099667775}
+{'loss': 0.6213, 'grad_norm': 5.018268585205078, 'learning_rate': 2.8125000000000003e-05, 'num_tokens': 50488.0, 'mean_token_accuracy': 0.8673719167709351, 'epoch': 0.07973421926910298}
+{'loss': 0.6272, 'grad_norm': 6.826547622680664, 'learning_rate': 2.1875e-05, 'num_tokens': 52427.0, 'mean_token_accuracy': 0.8703816533088684, 'epoch': 0.08637873754152824}
+{'loss': 0.8379, 'grad_norm': 0.0, 'learning_rate': 1.5625e-05, 'num_tokens': 57893.0, 'mean_token_accuracy': 0.3767123222351074, 'epoch': 0.09302325581395349}
+{'loss': 0.1815, 'grad_norm': 3.6044816970825195, 'learning_rate': 9.375000000000001e-06, 'num_tokens': 61464.0, 'mean_token_accuracy': 0.4661017060279846, 'epoch': 0.09966777408637874}
+{'loss': 0.5473, 'grad_norm': 4.672591209411621, 'learning_rate': 3.125e-06, 'num_tokens': 62966.0, 'mean_token_accuracy': 0.8634751737117767, 'epoch': 0.10631229235880399}
+{'train_runtime': 16.7741, 'train_samples_per_second': 1.908, 'train_steps_per_second': 1.908, 'train_loss': 0.6298529542982578, 'epoch': 0.10631229235880399}
+
+2026-05-29 14:54:46 | exp4-dual-output-sql-schema-v1 | worker_0 | ERROR | worker.py:646 | Tokenizing train dataset:   0%|          | 0/301 [00:00<?, ? examples/s]Tokenizing train dataset:   5%|▌         | 16/301 [00:00<00:01, 150.58 examples/s]Tokenizing train dataset:  12%|█▏        | 37/301 [00:00<00:01, 176.20 examples/s]Tokenizing train dataset:  19%|█▊        | 56/301 [00:00<00:01, 179.03 examples/s]Tokenizing train dataset:  28%|██▊       | 84/301 [00:00<00:01, 172.01 examples/s]Tokenizing train dataset:  37%|███▋      | 110/301 [00:00<00:01, 169.18 examples/s]Tokenizing train dataset:  43%|████▎     | 128/301 [00:00<00:01, 168.73 examples/s]Tokenizing train dataset:  50%|████▉     | 150/301 [00:00<00:00, 181.19 examples/s]Tokenizing train dataset:  59%|█████▉    | 178/301 [00:00<00:00, 204.51 examples/s]Tokenizing train dataset:  67%|██████▋   | 201/301 [00:01<00:00, 184.41 examples/s]Tokenizing train dataset:  76%|███████▌  | 228/301 [00:01<00:00, 178.51 examples/s]Tokenizing train dataset:  82%|████████▏ | 248/301 [00:01<00:00, 175.01 examples/s]Tokenizing train dataset:  90%|█████████ | 272/301 [00:01<00:00, 164.61 examples/s]Tokenizing train dataset:  96%|█████████▌| 289/301 [00:01<00:00, 160.20 examples/s]Tokenizing train dataset: 100%|██████████| 301/301 [00:01<00:00, 153.67 examples/s]
+Truncating train dataset:   0%|          | 0/301 [00:00<?, ? examples/s]Truncating train dataset: 100%|██████████| 301/301 [00:00<00:00, 20725.70 examples/s]
+Tokenizing eval dataset:   0%|          | 0/32 [00:00<?, ? examples/s]Tokenizing eval dataset:  59%|█████▉    | 19/32 [00:00<00:00, 185.09 examples/s]Tokenizing eval dataset: 100%|██████████| 32/32 [00:00<00:00, 155.51 examples/s]
+Truncating eval dataset:   0%|          | 0/32 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 32/32 [00:00<00:00, 8817.35 examples/s]
+
+2026-05-29 14:56:33 | exp4-dual-output-sql-schema-v1 | worker_0 | INFO | worker.py:644 | {'loss': 3.0761, 'grad_norm': 0.0, 'learning_rate': 9.687500000000001e-05, 'num_tokens': 3340.0, 'mean_token_accuracy': 0.7737809717655182, 'epoch': 0.006644518272425249}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.062500000000001e-05, 'num_tokens': 9484.0, 'mean_token_accuracy': 0.0, 'epoch': 0.013289036544850499}
+{'loss': 3.8339, 'grad_norm': 0.0, 'learning_rate': 8.4375e-05, 'num_tokens': 12176.0, 'mean_token_accuracy': 0.7507188022136688, 'epoch': 0.019933554817275746}
+{'loss': 3.1608, 'grad_norm': 0.0, 'learning_rate': 7.8125e-05, 'num_tokens': 15462.0, 'mean_token_accuracy': 0.7933225929737091, 'epoch': 0.026578073089700997}
+{'loss': 2.0786, 'grad_norm': 0.0, 'learning_rate': 7.1875e-05, 'num_tokens': 19390.0, 'mean_token_accuracy': 0.40140846371650696, 'epoch': 0.03322259136212625}
+{'loss': 2.7929, 'grad_norm': 0.0, 'learning_rate': 6.562500000000001e-05, 'num_tokens': 22891.0, 'mean_token_accuracy': 0.7773696184158325, 'epoch': 0.03986710963455149}
+{'loss': 2.4518, 'grad_norm': 0.0, 'learning_rate': 5.9375e-05, 'num_tokens': 28206.0, 'mean_token_accuracy': 0.4000000059604645, 'epoch': 0.046511627906976744}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.3125000000000004e-05, 'num_tokens': 34350.0, 'mean_token_accuracy': 0.0, 'epoch': 0.053156146179401995}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 4.6875e-05, 'num_tokens': 40494.0, 'mean_token_accuracy': 0.0, 'epoch': 0.059800664451827246}
+{'loss': 2.001, 'grad_norm': 0.0, 'learning_rate': 4.0625000000000005e-05, 'num_tokens': 44060.0, 'mean_token_accuracy': 0.37272727489471436, 'epoch': 0.0664451827242525}
+{'loss': 2.8505, 'grad_norm': 0.0, 'learning_rate': 3.4375e-05, 'num_tokens': 48182.0, 'mean_token_accuracy': 0.3733333349227905, 'epoch': 0.07308970099667775}
+{'loss': 4.148, 'grad_norm': 0.0, 'learning_rate': 2.8125000000000003e-05, 'num_tokens': 50488.0, 'mean_token_accuracy': 0.7360552549362183, 'epoch': 0.07973421926910298}
+{'loss': 2.7011, 'grad_norm': 0.0, 'learning_rate': 2.1875e-05, 'num_tokens': 52427.0, 'mean_token_accuracy': 0.8065648972988129, 'epoch': 0.08637873754152824}
+{'loss': 2.3937, 'grad_norm': 0.0, 'learning_rate': 1.5625e-05, 'num_tokens': 57893.0, 'mean_token_accuracy': 0.344748854637146, 'epoch': 0.09302325581395349}
+{'loss': 1.8567, 'grad_norm': 0.0, 'learning_rate': 9.375000000000001e-06, 'num_tokens': 61464.0, 'mean_token_accuracy': 0.38983049988746643, 'epoch': 0.09966777408637874}
+{'loss': 3.8033, 'grad_norm': 0.0, 'learning_rate': 3.125e-06, 'num_tokens': 62966.0, 'mean_token_accuracy': 0.7732466757297516, 'epoch': 0.10631229235880399}
+{'train_runtime': 77.9814, 'train_samples_per_second': 0.41, 'train_steps_per_second': 0.41, 'train_loss': 2.3217781260609627, 'epoch': 0.10631229235880399}
+
+2026-05-29 14:56:33 | exp4-dual-output-sql-schema-v1 | worker_0 | ERROR | worker.py:646 | Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:06<00:06,  6.07s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.03s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.18s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.79it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.53it/s]
+Tokenizing train dataset:   0%|          | 0/301 [00:00<?, ? examples/s]Tokenizing train dataset:   6%|▋         | 19/301 [00:00<00:01, 175.06 examples/s]Tokenizing train dataset:  13%|█▎        | 38/301 [00:00<00:01, 181.70 examples/s]Tokenizing train dataset:  20%|█▉        | 60/301 [00:00<00:01, 183.91 examples/s]Tokenizing train dataset:  28%|██▊       | 85/301 [00:00<00:01, 170.24 examples/s]Tokenizing train dataset:  34%|███▍      | 103/301 [00:00<00:01, 170.37 examples/s]Tokenizing train dataset:  43%|████▎     | 129/301 [00:00<00:01, 163.34 examples/s]Tokenizing train dataset:  51%|█████▏    | 155/301 [00:00<00:00, 187.58 examples/s]Tokenizing train dataset:  59%|█████▉    | 179/301 [00:00<00:00, 199.47 examples/s]Tokenizing train dataset:  68%|██████▊   | 206/301 [00:01<00:00, 184.75 examples/s]Tokenizing train dataset:  77%|███████▋  | 233/301 [00:01<00:00, 177.85 examples/s]Tokenizing train dataset:  84%|████████▎ | 252/301 [00:01<00:00, 175.83 examples/s]Tokenizing train dataset:  92%|█████████▏| 276/301 [00:01<00:00, 166.36 examples/s]Tokenizing train dataset: 100%|██████████| 301/301 [00:01<00:00, 112.50 examples/s]Tokenizing train dataset: 100%|██████████| 301/301 [00:01<00:00, 153.90 examples/s]
+Truncating train dataset:   0%|          | 0/301 [00:00<?, ? examples/s]Truncating train dataset: 100%|██████████| 301/301 [00:00<00:00, 22442.59 examples/s]
+Tokenizing eval dataset:   0%|          | 0/32 [00:00<?, ? examples/s]Tokenizing eval dataset:  66%|██████▌   | 21/32 [00:00<00:00, 195.66 examples/s]Tokenizing eval dataset: 100%|██████████| 32/32 [00:00<00:00, 155.25 examples/s]
+Truncating eval dataset:   0%|          | 0/32 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 32/32 [00:00<00:00, 6971.26 examples/s]
+/opt/conda/envs/cse234/lib/python3.12/site-packages/bitsandbytes/autograd/_functions.py:123: UserWarning: MatMul8bitLt: inputs will be cast from torch.float32 to float16 during quantization
+  warnings.warn(f"MatMul8bitLt: inputs will be cast from {A.dtype} to float16 during quantization")
+/opt/conda/envs/cse234/lib/python3.12/site-packages/bitsandbytes/autograd/_functions.py:123: UserWarning: MatMul8bitLt: inputs will be cast from torch.bfloat16 to float16 during quantization
+  warnings.warn(f"MatMul8bitLt: inputs will be cast from {A.dtype} to float16 during quantization")
+
+2026-05-29 14:58:03 | exp4-dual-output-sql-schema-v1 | worker_0 | INFO | worker.py:644 | {'loss': 1.2629, 'grad_norm': 0.0, 'learning_rate': 9.687500000000001e-05, 'num_tokens': 3332.0, 'mean_token_accuracy': 0.7676470577716827, 'epoch': 0.006644518272425249}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 9.062500000000001e-05, 'num_tokens': 9476.0, 'mean_token_accuracy': 0.0, 'epoch': 0.013289036544850499}
+{'loss': 1.8095, 'grad_norm': 0.0, 'learning_rate': 8.4375e-05, 'num_tokens': 12160.0, 'mean_token_accuracy': 0.7416943311691284, 'epoch': 0.019933554817275746}
+{'loss': 1.4925, 'grad_norm': 0.0, 'learning_rate': 7.8125e-05, 'num_tokens': 15438.0, 'mean_token_accuracy': 0.7768483757972717, 'epoch': 0.026578073089700997}
+{'loss': 0.9615, 'grad_norm': 0.0, 'learning_rate': 7.1875e-05, 'num_tokens': 19362.0, 'mean_token_accuracy': 0.4253731369972229, 'epoch': 0.03322259136212625}
+{'loss': 1.1057, 'grad_norm': 0.0, 'learning_rate': 6.562500000000001e-05, 'num_tokens': 22855.0, 'mean_token_accuracy': 0.756382405757904, 'epoch': 0.03986710963455149}
+{'loss': 0.965, 'grad_norm': 0.0, 'learning_rate': 5.9375e-05, 'num_tokens': 28166.0, 'mean_token_accuracy': 0.3861386179924011, 'epoch': 0.046511627906976744}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5.3125000000000004e-05, 'num_tokens': 34310.0, 'mean_token_accuracy': 0.0, 'epoch': 0.053156146179401995}
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 4.6875e-05, 'num_tokens': 40454.0, 'mean_token_accuracy': 0.0, 'epoch': 0.059800664451827246}
+{'loss': 0.9556, 'grad_norm': 0.0, 'learning_rate': 4.0625000000000005e-05, 'num_tokens': 44016.0, 'mean_token_accuracy': 0.37254902720451355, 'epoch': 0.0664451827242525}
+{'loss': 1.0885, 'grad_norm': 0.0, 'learning_rate': 3.4375e-05, 'num_tokens': 48134.0, 'mean_token_accuracy': 0.3802816867828369, 'epoch': 0.07308970099667775}
+{'loss': 1.6619, 'grad_norm': 0.0, 'learning_rate': 2.8125000000000003e-05, 'num_tokens': 50432.0, 'mean_token_accuracy': 0.7799642384052277, 'epoch': 0.07973421926910298}
+{'loss': 1.3062, 'grad_norm': 0.0, 'learning_rate': 2.1875e-05, 'num_tokens': 52363.0, 'mean_token_accuracy': 0.8105100989341736, 'epoch': 0.08637873754152824}
+{'loss': 1.0254, 'grad_norm': 0.0, 'learning_rate': 1.5625e-05, 'num_tokens': 57825.0, 'mean_token_accuracy': 0.3581395447254181, 'epoch': 0.09302325581395349}
+{'loss': 0.7448, 'grad_norm': 0.0, 'learning_rate': 9.375000000000001e-06, 'num_tokens': 61392.0, 'mean_token_accuracy': 0.4000000059604645, 'epoch': 0.09966777408637874}
+{'loss': 1.8186, 'grad_norm': 0.0, 'learning_rate': 3.125e-06, 'num_tokens': 62886.0, 'mean_token_accuracy': 0.7469767332077026, 'epoch': 0.10631229235880399}
+{'train_runtime': 61.6234, 'train_samples_per_second': 0.519, 'train_steps_per_second': 0.519, 'train_loss': 1.0123842917382717, 'epoch': 0.10631229235880399}
+
+2026-05-29 14:58:03 | exp4-dual-output-sql-schema-v1 | worker_0 | ERROR | worker.py:646 | Tokenizing train dataset:   0%|          | 0/301 [00:00<?, ? examples/s]Tokenizing train dataset:   6%|▌         | 17/301 [00:00<00:01, 152.48 examples/s]Tokenizing train dataset:  13%|█▎        | 38/301 [00:00<00:01, 183.60 examples/s]Tokenizing train dataset:  20%|██        | 61/301 [00:00<00:01, 192.84 examples/s]Tokenizing train dataset:  29%|██▉       | 88/301 [00:00<00:01, 181.72 examples/s]Tokenizing train dataset:  36%|███▌      | 107/301 [00:00<00:01, 179.68 examples/s]Tokenizing train dataset:  44%|████▍     | 133/301 [00:00<00:00, 175.51 examples/s]Tokenizing train dataset:  55%|█████▌    | 166/301 [00:00<00:00, 210.52 examples/s]Tokenizing train dataset:  65%|██████▍   | 195/301 [00:01<00:00, 199.67 examples/s]Tokenizing train dataset:  72%|███████▏  | 217/301 [00:01<00:00, 200.75 examples/s]Tokenizing train dataset:  81%|████████▏ | 245/301 [00:01<00:00, 193.11 examples/s]Tokenizing train dataset:  90%|████████▉ | 270/301 [00:01<00:00, 178.14 examples/s]Tokenizing train dataset:  98%|█████████▊| 295/301 [00:01<00:00, 173.80 examples/s]Tokenizing train dataset: 100%|██████████| 301/301 [00:01<00:00, 164.05 examples/s]
+Truncating train dataset:   0%|          | 0/301 [00:00<?, ? examples/s]Truncating train dataset: 100%|██████████| 301/301 [00:00<00:00, 22221.38 examples/s]
+Tokenizing eval dataset:   0%|          | 0/32 [00:00<?, ? examples/s]Tokenizing eval dataset:  69%|██████▉   | 22/32 [00:00<00:00, 190.13 examples/s]Tokenizing eval dataset: 100%|██████████| 32/32 [00:00<00:00, 168.60 examples/s]
+Truncating eval dataset:   0%|          | 0/32 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 32/32 [00:00<00:00, 8828.37 examples/s]
+/opt/conda/envs/cse234/lib/python3.12/site-packages/bitsandbytes/autograd/_functions.py:123: UserWarning: MatMul8bitLt: inputs will be cast from torch.float32 to float16 during quantization
+  warnings.warn(f"MatMul8bitLt: inputs will be cast from {A.dtype} to float16 during quantization")
+/opt/conda/envs/cse234/lib/python3.12/site-packages/bitsandbytes/autograd/_functions.py:123: UserWarning: MatMul8bitLt: inputs will be cast from torch.bfloat16 to float16 during quantization
+  warnings.warn(f"MatMul8bitLt: inputs will be cast from {A.dtype} to float16 during quantization")
+
