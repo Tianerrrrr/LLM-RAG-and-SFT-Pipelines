@@ -1,0 +1,673 @@
+2026-05-29 22:23:42 | exp4-output-strategy-qwen06b-3epoch-v1 | experiment | INFO | experiment.py:104 | Experiment exp4-output-strategy-qwen06b-3epoch-v1 created with Experiment ID: 10 and Metric Experiment ID: exp4-output-strategy-qwen06b-3epoch-v1 at /home/yuz398/rapidfireai/rapidfire_experiments/exp4-output-strategy-qwen06b-3epoch-v1
+2026-05-29 22:23:42 | exp4-output-strategy-qwen06b-3epoch-v1 | experiment | INFO | experiment.py:106 | Running RapidFire AI version 0.15.2
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:67 | Found 1 workers/GPUs.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:95 | Controller initialized
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:594 | Set experiment task to Create Models.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:607 | Saved datasets to /home/yuz398/rapidfireai/rapidfire_experiments/exp4-output-strategy-qwen06b-3epoch-v1/datasets.dill
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | INFO | controller.py:613 | Set seed to 42
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 1.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 2.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 3.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 4.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | INFO | controller.py:220 | Created 4 runs - 
+{   1: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 8192,
+           'training_args.max_steps': 903,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    2: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 8192,
+           'training_args.max_steps': 903,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    3: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 8192,
+           'training_args.max_steps': 903,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    4: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_steps': 16,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 2,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 8192,
+           'training_args.max_steps': 903,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1}}
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:223 | Got 4 runs for Initial.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:227 | Completed creating models.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:625 | Created models.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:631 | Set experiment task to Training and Validation.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | DEBUG | worker_manager.py:115 | Creating 1 worker processes...
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | DEBUG | worker_manager.py:121 | Starting worker processes in process group 4183
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | DEBUG | worker_manager.py:149 | Started Worker 0 with PID 4351
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | INFO | worker_manager.py:156 | Started 1 worker processes successfully
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:637 | Created 1 workers.
+2026-05-29 22:23:44 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | INFO | controller.py:659 | Starting Training and Validation
+2026-05-29 22:23:45 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:886 | Scheduled run 4 on workers (0,) for chunk 0
+2026-05-29 22:24:02 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:157 | Worker 0 initialized with PID 4351
+2026-05-29 22:24:02 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 22:24:02 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:192 | Loaded datasets
+2026-05-29 22:24:02 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 4
+2026-05-29 22:24:02 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 4 with chunk 0
+2026-05-29 22:24:52 | exp4-output-strategy-qwen06b-3epoch-v1 | worker-0-shm | DEBUG | shm_manager.py:348 | Saved base_model for run Qwen/Qwen3-0.6B
+2026-05-29 22:25:04 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 4: name '_load_serialized_schema' is not defined
+2026-05-29 22:25:05 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 4 and chunk 0: name '_load_serialized_schema' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7f6b6cf42e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7f6b6d02d1c0>
+           └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7f6b6d02c720>
+    └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=4183 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7f68d9bb2d80>, <AcquirerProxy object, typeid 'Lock' at 0x7f68d7f83020>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=4183 started>
+    │    └ <function worker_process_target at 0x7f6b21572700>
+    └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7f68d7ff5f80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f6b6cf276b0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7f68d7ff5ee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f6b6cf276b0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7f6900810180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7f68fdd6be20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7f690343f7e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_combined_intersection at 0x7f68d7eacb80>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7f690343f740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7f690343f880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7f65ed09b600>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7f65e6e7e980>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7f65e6e7eb60>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_combined_intersection at 0x7f68d7eacb80>
+
+  File "/tmp/ipykernel_4183/3503482251.py", line 177, in formatting_function_combined_intersection
+
+  File "/tmp/ipykernel_4183/3503482251.py", line 83, in formatting_function_with_strategy
+
+NameError: name '_load_serialized_schema' is not defined
+2026-05-29 22:25:06 | exp4-output-strategy-qwen06b-3epoch-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '4' not found in shared memory during delete
+2026-05-29 22:25:06 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | ERROR | controller.py:788 | Run 4 has failed: name '_load_serialized_schema' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_4183/3503482251.py", line 177, in formatting_function_combined_intersection
+  File "/tmp/ipykernel_4183/3503482251.py", line 83, in formatting_function_with_strategy
+NameError: name '_load_serialized_schema' is not defined
+
+2026-05-29 22:25:06 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:789 | Removed run 4 from scheduler
+2026-05-29 22:25:06 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:886 | Scheduled run 2 on workers (0,) for chunk 0
+2026-05-29 22:25:07 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 2
+2026-05-29 22:25:07 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 2 with chunk 0
+2026-05-29 22:25:31 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 2: name '_load_serialized_schema' is not defined
+2026-05-29 22:25:32 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 2 and chunk 0: name '_load_serialized_schema' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7f6b6cf42e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7f6b6d02d1c0>
+           └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7f6b6d02c720>
+    └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=4183 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7f68d9bb2d80>, <AcquirerProxy object, typeid 'Lock' at 0x7f68d7f83020>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=4183 started>
+    │    └ <function worker_process_target at 0x7f6b21572700>
+    └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7f68d7ff5f80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f6b6cf276b0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7f68d7ff5ee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f6b6cf276b0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7f6900810180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7f68fdd6be20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7f690343f7e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_direct_schema at 0x7f65e63939c0>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7f690343f740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7f690343f880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7f66501134c0>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7f68d48a4680>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7f68d48a44a0>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_direct_schema at 0x7f65e63939c0>
+
+  File "/tmp/ipykernel_4183/3503482251.py", line 169, in formatting_function_direct_schema
+
+  File "/tmp/ipykernel_4183/3503482251.py", line 83, in formatting_function_with_strategy
+
+NameError: name '_load_serialized_schema' is not defined
+2026-05-29 22:25:33 | exp4-output-strategy-qwen06b-3epoch-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '2' not found in shared memory during delete
+2026-05-29 22:25:33 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | ERROR | controller.py:788 | Run 2 has failed: name '_load_serialized_schema' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_4183/3503482251.py", line 169, in formatting_function_direct_schema
+  File "/tmp/ipykernel_4183/3503482251.py", line 83, in formatting_function_with_strategy
+NameError: name '_load_serialized_schema' is not defined
+
+2026-05-29 22:25:33 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:789 | Removed run 2 from scheduler
+2026-05-29 22:25:33 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:886 | Scheduled run 3 on workers (0,) for chunk 0
+2026-05-29 22:25:33 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 3
+2026-05-29 22:25:33 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 3 with chunk 0
+2026-05-29 22:25:57 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 3: name '_load_serialized_schema' is not defined
+2026-05-29 22:25:58 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 3 and chunk 0: name '_load_serialized_schema' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7f6b6cf42e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7f6b6d02d1c0>
+           └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7f6b6d02c720>
+    └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=4183 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7f68d9bb2d80>, <AcquirerProxy object, typeid 'Lock' at 0x7f68d7f83020>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=4183 started>
+    │    └ <function worker_process_target at 0x7f6b21572700>
+    └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7f68d7ff5f80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f6b6cf276b0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7f68d7ff5ee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f6b6cf276b0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7f6900810180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7f68fdd6be20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7f690343f7e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_combined_union at 0x7f68d7eacb80>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7f690343f740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7f690343f880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7f65e63c36f0>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7f65e63936a0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7f65e6e7e980>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_combined_union at 0x7f68d7eacb80>
+
+  File "/tmp/ipykernel_4183/3503482251.py", line 173, in formatting_function_combined_union
+
+  File "/tmp/ipykernel_4183/3503482251.py", line 83, in formatting_function_with_strategy
+
+NameError: name '_load_serialized_schema' is not defined
+2026-05-29 22:25:58 | exp4-output-strategy-qwen06b-3epoch-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '3' not found in shared memory during delete
+2026-05-29 22:25:58 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | ERROR | controller.py:788 | Run 3 has failed: name '_load_serialized_schema' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_4183/3503482251.py", line 173, in formatting_function_combined_union
+  File "/tmp/ipykernel_4183/3503482251.py", line 83, in formatting_function_with_strategy
+NameError: name '_load_serialized_schema' is not defined
+
+2026-05-29 22:25:58 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:789 | Removed run 3 from scheduler
+2026-05-29 22:25:58 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:886 | Scheduled run 1 on workers (0,) for chunk 0
+2026-05-29 22:25:59 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 1
+2026-05-29 22:25:59 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 1 with chunk 0
+2026-05-29 22:26:23 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 1: name '_load_serialized_schema' is not defined
+2026-05-29 22:26:24 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 1 and chunk 0: name '_load_serialized_schema' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7f6b6cf42e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7f6b6d02d1c0>
+           └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7f6b6d02c720>
+    └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=4183 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7f68d9bb2d80>, <AcquirerProxy object, typeid 'Lock' at 0x7f68d7f83020>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=4183 started>
+    │    └ <function worker_process_target at 0x7f6b21572700>
+    └ <Process name='Process-2' parent=4183 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7f68d7ff5f80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f6b6cf276b0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7f68d7ff5ee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f6b6cf276b0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7f6900810180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7f68fdd6be20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7f690343f7e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_sql_first at 0x7f65e6393f60>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7f690343f740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7f690343f880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7f68d7ea3150>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7f68d48a4680>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7f68d48a40e0>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_sql_first at 0x7f65e6393f60>
+
+  File "/tmp/ipykernel_4183/3503482251.py", line 165, in formatting_function_sql_first
+
+  File "/tmp/ipykernel_4183/3503482251.py", line 83, in formatting_function_with_strategy
+
+NameError: name '_load_serialized_schema' is not defined
+2026-05-29 22:26:24 | exp4-output-strategy-qwen06b-3epoch-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '1' not found in shared memory during delete
+2026-05-29 22:26:24 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | ERROR | controller.py:788 | Run 1 has failed: name '_load_serialized_schema' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_4183/3503482251.py", line 165, in formatting_function_sql_first
+  File "/tmp/ipykernel_4183/3503482251.py", line 83, in formatting_function_with_strategy
+NameError: name '_load_serialized_schema' is not defined
+
+2026-05-29 22:26:24 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:789 | Removed run 1 from scheduler
+2026-05-29 22:26:24 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | INFO | controller.py:848 | Scheduler indicates all runs have completed all chunks
+2026-05-29 22:26:24 | exp4-output-strategy-qwen06b-3epoch-v1 | controller | DEBUG | controller.py:904 | Set experiment task to Idle.
+2026-05-29 22:26:24 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | DEBUG | worker_manager.py:163 | WorkerManager shutdown initiated...
+2026-05-29 22:26:24 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | DEBUG | worker_manager.py:167 | Signaling graceful shutdown...
+2026-05-29 22:26:25 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:712 | Worker 0 shutdown requested
+2026-05-29 22:26:25 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | INFO | worker_manager.py:50 | Worker 0 process exiting
+2026-05-29 22:26:25 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_0 | DEBUG | worker.py:712 | Worker 0 shutdown requested
+2026-05-29 22:26:27 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | DEBUG | worker_manager.py:186 | All workers shutdown gracefully
+2026-05-29 22:26:27 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | DEBUG | worker_manager.py:163 | WorkerManager shutdown initiated...
+2026-05-29 22:26:27 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | DEBUG | worker_manager.py:167 | Signaling graceful shutdown...
+2026-05-29 22:26:27 | exp4-output-strategy-qwen06b-3epoch-v1 | worker_manager | DEBUG | worker_manager.py:186 | All workers shutdown gracefully
+2026-05-29 22:26:28 | exp4-output-strategy-qwen06b-3epoch-v1 | exp4-output-strategy-qwen06b-3epoch-v1 | DEBUG | experiment_utils.py:271 | Reset experiment states and set current experiment task to idle
+2026-05-29 22:26:28 | exp4-output-strategy-qwen06b-3epoch-v1 | exp4-output-strategy-qwen06b-3epoch-v1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 22:26:28 | exp4-output-strategy-qwen06b-3epoch-v1 | exp4-output-strategy-qwen06b-3epoch-v1 | INFO | experiment_utils.py:240 | Experiment exp4-output-strategy-qwen06b-3epoch-v1 ended

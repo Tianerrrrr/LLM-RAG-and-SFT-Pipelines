@@ -1,0 +1,4149 @@
+[
+  {
+    "question_id": 1,
+    "db_id": "SBODemoUS-Reports",
+    "question": "Show the Action for extension error, and the number of repetetive areas for documents that require conversion font for email (indicated by 'Y' value).",
+    "raw_llm_output": "{\"schema_links\": {\"ECM1\": [\"ParamType\", \"ParamVisib\", \"ParamName\", \"ParamValue\"], \"SRA3\": [\"ParamCode\", \"ParamValAmt\", \"ParamValNum\", \"ParamValStr\"], \"RDOC\": [\"CanChange\", \"FontName\", \"FontSize\", \"FontType\"], \"RITM\": [\"FontName\", \"FontSize\"], \"SRT1\": [\"BaseAmt\"], \"SRT2\": [\"BaseAmt\", \"TaxAmt\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "ECM1": [
+        "ParamName",
+        "ParamType",
+        "ParamValue",
+        "ParamVisib"
+      ],
+      "SRA3": [
+        "ParamCode",
+        "ParamValAmt",
+        "ParamValNum",
+        "ParamValStr"
+      ],
+      "RDOC": [
+        "CanChange",
+        "FontName",
+        "FontSize",
+        "FontType"
+      ],
+      "RITM": [
+        "FontName",
+        "FontSize"
+      ],
+      "SRT1": [
+        "BaseAmt"
+      ],
+      "SRT2": [
+        "BaseAmt",
+        "TaxAmt"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "ECM1": [
+        "ParamName",
+        "ParamType",
+        "ParamValue",
+        "ParamVisib"
+      ],
+      "SRA3": [
+        "ParamCode",
+        "ParamValAmt",
+        "ParamValNum",
+        "ParamValStr"
+      ],
+      "RDOC": [
+        "CanChange",
+        "FontName",
+        "FontSize",
+        "FontType"
+      ],
+      "RITM": [
+        "FontName",
+        "FontSize"
+      ],
+      "SRT1": [
+        "BaseAmt"
+      ],
+      "SRT2": [
+        "BaseAmt",
+        "TaxAmt"
+      ]
+    }
+  },
+  {
+    "question_id": 2,
+    "db_id": "NTSB",
+    "question": "What is the maximum depth of crush measured? Codes 888 and 999 should be ignored.",
+    "raw_llm_output": "{\"schema_links\": {\"CRASH\": [\"CASENUMBER\", \"CRASHMONTH\", \"DAYOFWEEK\", \"CTREAT\", \"ALCOLL\"], \"EDRPOSTCRASH\": [\"CASENUMBER\"], \"EDRREST\": [\"CASENUMBER\"], \"FIRE\": [\"CASENUMBER\"], \"INTEGRITY\": [\"CASENUMBER\"], \"EMSCARE\": [\"CASENUMBER\"], \"VEHSPEC\": [\"MAXWIDTH\"], \"EDRSUMM\": [\"CASENUMBER\", \"MAXDVLONG\"], \"TIREPLAC\": [\"CASENUMBER\"], \"EDREVENT\": [\"CASENUMBER\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "CRASH": [
+        "ALCOLL",
+        "CASENUMBER",
+        "CRASHMONTH",
+        "CTREAT",
+        "DAYOFWEEK"
+      ],
+      "EDRPOSTCRASH": [
+        "CASENUMBER"
+      ],
+      "EDRREST": [
+        "CASENUMBER"
+      ],
+      "FIRE": [
+        "CASENUMBER"
+      ],
+      "INTEGRITY": [
+        "CASENUMBER"
+      ],
+      "EMSCARE": [
+        "CASENUMBER"
+      ],
+      "VEHSPEC": [
+        "MAXWIDTH"
+      ],
+      "EDRSUMM": [
+        "CASENUMBER",
+        "MAXDVLONG"
+      ],
+      "TIREPLAC": [
+        "CASENUMBER"
+      ],
+      "EDREVENT": [
+        "CASENUMBER"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "CRASH": [
+        "ALCOLL",
+        "CASENUMBER",
+        "CRASHMONTH",
+        "CTREAT",
+        "DAYOFWEEK"
+      ],
+      "EDRPOSTCRASH": [
+        "CASENUMBER"
+      ],
+      "EDRREST": [
+        "CASENUMBER"
+      ],
+      "FIRE": [
+        "CASENUMBER"
+      ],
+      "INTEGRITY": [
+        "CASENUMBER"
+      ],
+      "EMSCARE": [
+        "CASENUMBER"
+      ],
+      "VEHSPEC": [
+        "MAXWIDTH"
+      ],
+      "EDRSUMM": [
+        "CASENUMBER",
+        "MAXDVLONG"
+      ],
+      "TIREPLAC": [
+        "CASENUMBER"
+      ],
+      "EDREVENT": [
+        "CASENUMBER"
+      ]
+    }
+  },
+  {
+    "question_id": 3,
+    "db_id": "NTSB",
+    "question": "How many crashes involved vehicles that were equipped with crash avoidance features?",
+    "raw_llm_output": "{\"schema_links\": {\"CRASH\": [\"VEHICLES\"], \"FIRE\": [\"VEHNO\"], \"EDRPOSTCRASH\": [\"VEHNO\"], \"EJECT\": [\"VEHNO\"], \"INTEGRITY\": [\"VEHNO\"], \"EMSCARE\": [\"VEHNO\"], \"VEHMEAS\": [\"VEHNO\"], \"TIRE\": [\"VEHNO\"], \"SEAT\": [\"VEHNO\"], \"TIREDAMAGE\": [\"VEHNO\"], \"DISTRACT\": [\"VEHNO\"], \"TIREPLAC\": [\"VEHNO\"], \"EDRCOLLECT\": [\"VEHNO\"], \"VEHSPEC\": [\"VEHNO\"], \"AVOID\": [\"VEHNO\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "CRASH": [
+        "VEHICLES"
+      ],
+      "FIRE": [
+        "VEHNO"
+      ],
+      "EDRPOSTCRASH": [
+        "VEHNO"
+      ],
+      "EJECT": [
+        "VEHNO"
+      ],
+      "INTEGRITY": [
+        "VEHNO"
+      ],
+      "EMSCARE": [
+        "VEHNO"
+      ],
+      "VEHMEAS": [
+        "VEHNO"
+      ],
+      "TIRE": [
+        "VEHNO"
+      ],
+      "SEAT": [
+        "VEHNO"
+      ],
+      "TIREDAMAGE": [
+        "VEHNO"
+      ],
+      "DISTRACT": [
+        "VEHNO"
+      ],
+      "TIREPLAC": [
+        "VEHNO"
+      ],
+      "EDRCOLLECT": [
+        "VEHNO"
+      ],
+      "VEHSPEC": [
+        "VEHNO"
+      ],
+      "AVOID": [
+        "VEHNO"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "CRASH": [
+        "VEHICLES"
+      ],
+      "FIRE": [
+        "VEHNO"
+      ],
+      "EDRPOSTCRASH": [
+        "VEHNO"
+      ],
+      "EJECT": [
+        "VEHNO"
+      ],
+      "INTEGRITY": [
+        "VEHNO"
+      ],
+      "EMSCARE": [
+        "VEHNO"
+      ],
+      "VEHMEAS": [
+        "VEHNO"
+      ],
+      "TIRE": [
+        "VEHNO"
+      ],
+      "SEAT": [
+        "VEHNO"
+      ],
+      "TIREDAMAGE": [
+        "VEHNO"
+      ],
+      "DISTRACT": [
+        "VEHNO"
+      ],
+      "TIREPLAC": [
+        "VEHNO"
+      ],
+      "EDRCOLLECT": [
+        "VEHNO"
+      ],
+      "VEHSPEC": [
+        "VEHNO"
+      ],
+      "AVOID": [
+        "VEHNO"
+      ]
+    }
+  },
+  {
+    "question_id": 4,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "what are the Universal Transverse Mercator x and y coordinates for locations where time constrained searches were conducted? Include the location ID and x and y point coordinate averages in the result.",
+    "raw_llm_output": "{\"schema_links\": {\"tblFieldDataAmphibianCallCounts\": [\"LocationID\"], \"tblFieldDataCoverBoard\": [\"LocationID\"], \"tblFieldDataGreenCardObservations\": [\"LocationID\"], \"tblFieldDataMinnowTrapSurveys\": [\"LocationID\"], \"tblFieldDataSnakeDataCollection\": [\"LocationID\"], \"tblFieldDataTimeConstrainedSearches\": [\"LocationID\", \"Stage\", \"SSMA_TimeStamp\"], \"tblFieldDataTurtleMeasurements\": [\"LocationID\"], \"tblFieldDataTurtleTrapSurveys\": [\"LocationID\"], \"tblFieldDataWaterProperties\": [\"LocationID\"], \"tblLocations\": [\"LocationID\", \"StartUTMX\", \"StartUTMY\", \"StopUTMX\", \"StopUTMY\"], \"tblLocationsPoints\": [\"LocationID\", \"UTMX\", \"UTMY\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tblFieldDataAmphibianCallCounts": [
+        "LocationID"
+      ],
+      "tblFieldDataCoverBoard": [
+        "LocationID"
+      ],
+      "tblFieldDataGreenCardObservations": [
+        "LocationID"
+      ],
+      "tblFieldDataMinnowTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "LocationID"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "LocationID",
+        "SSMA_TimeStamp",
+        "Stage"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataWaterProperties": [
+        "LocationID"
+      ],
+      "tblLocations": [
+        "LocationID",
+        "StartUTMX",
+        "StartUTMY",
+        "StopUTMX",
+        "StopUTMY"
+      ],
+      "tblLocationsPoints": [
+        "LocationID",
+        "UTMX",
+        "UTMY"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tblFieldDataAmphibianCallCounts": [
+        "LocationID"
+      ],
+      "tblFieldDataCoverBoard": [
+        "LocationID"
+      ],
+      "tblFieldDataGreenCardObservations": [
+        "LocationID"
+      ],
+      "tblFieldDataMinnowTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "LocationID"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "LocationID",
+        "SSMA_TimeStamp",
+        "Stage"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataWaterProperties": [
+        "LocationID"
+      ],
+      "tblLocations": [
+        "LocationID",
+        "StartUTMX",
+        "StartUTMY",
+        "StopUTMX",
+        "StopUTMY"
+      ],
+      "tblLocationsPoints": [
+        "LocationID",
+        "UTMX",
+        "UTMY"
+      ]
+    }
+  },
+  {
+    "question_id": 5,
+    "db_id": "NTSB",
+    "question": "How many crashes involved vehicles with after-marked adaptive driving equipment?",
+    "raw_llm_output": "{\"schema_links\": {\"CRASH\": [\"VEHICLES\"], \"FIRE\": [\"VEHNO\"], \"EDRPOSTCRASH\": [\"VEHNO\"], \"TIRE\": [\"VEHNO\"], \"SEAT\": [\"VEHNO\"], \"TIREDAMAGE\": [\"VEHNO\"], \"DISTRACT\": [\"VEHNO\"], \"TIREPLAC\": [\"VEHNO\"], \"VEHSPEC\": [\"VEHNO\"], \"EDREVENT\": [\"VEHNO\"], \"AVOID\": [\"VEHNO\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "CRASH": [
+        "VEHICLES"
+      ],
+      "FIRE": [
+        "VEHNO"
+      ],
+      "EDRPOSTCRASH": [
+        "VEHNO"
+      ],
+      "TIRE": [
+        "VEHNO"
+      ],
+      "SEAT": [
+        "VEHNO"
+      ],
+      "TIREDAMAGE": [
+        "VEHNO"
+      ],
+      "DISTRACT": [
+        "VEHNO"
+      ],
+      "TIREPLAC": [
+        "VEHNO"
+      ],
+      "VEHSPEC": [
+        "VEHNO"
+      ],
+      "EDREVENT": [
+        "VEHNO"
+      ],
+      "AVOID": [
+        "VEHNO"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "CRASH": [
+        "VEHICLES"
+      ],
+      "FIRE": [
+        "VEHNO"
+      ],
+      "EDRPOSTCRASH": [
+        "VEHNO"
+      ],
+      "TIRE": [
+        "VEHNO"
+      ],
+      "SEAT": [
+        "VEHNO"
+      ],
+      "TIREDAMAGE": [
+        "VEHNO"
+      ],
+      "DISTRACT": [
+        "VEHNO"
+      ],
+      "TIREPLAC": [
+        "VEHNO"
+      ],
+      "VEHSPEC": [
+        "VEHNO"
+      ],
+      "EDREVENT": [
+        "VEHNO"
+      ],
+      "AVOID": [
+        "VEHNO"
+      ]
+    }
+  },
+  {
+    "question_id": 6,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What is the species code and cover class text description of the nested subplot with ID 48?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Nests\": [\"Nest_ID\", \"SpCode\"], \"tlu_Cover_Cls\": [\"CoverClass_Num\", \"CoverClass_Text\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Nests": [
+        "Nest_ID",
+        "SpCode"
+      ],
+      "tlu_Cover_Cls": [
+        "CoverClass_Num",
+        "CoverClass_Text"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Nests": [
+        "Nest_ID",
+        "SpCode"
+      ],
+      "tlu_Cover_Cls": [
+        "CoverClass_Num",
+        "CoverClass_Text"
+      ]
+    }
+  },
+  {
+    "question_id": 7,
+    "db_id": "PacificIslandLandbirds",
+    "question": "how many events occurred on the most windy days?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Event_Details\": [\"Event_ID\", \"Wind\"], \"tbl_Events\": [\"Event_ID\"], \"tbl_Plot\": [], \"tlu_Enumerations\": [\"Enum_Code\"], \"xref_Event_Contacts\": [\"Event_ID\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Event_Details": [
+        "Event_ID",
+        "Wind"
+      ],
+      "tbl_Events": [
+        "Event_ID"
+      ],
+      "tbl_Plot": [],
+      "tlu_Enumerations": [
+        "Enum_Code"
+      ],
+      "xref_Event_Contacts": [
+        "Event_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Event_Details": [
+        "Event_ID",
+        "Wind"
+      ],
+      "tbl_Events": [
+        "Event_ID"
+      ],
+      "tbl_Plot": [],
+      "tlu_Enumerations": [
+        "Enum_Code"
+      ],
+      "xref_Event_Contacts": [
+        "Event_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 8,
+    "db_id": "CratersWildlifeObservations",
+    "question": "For each vertebrate observation type, show how many observations the observer named Buckley made",
+    "raw_llm_output": "{\"schema_links\": {\"INVERTEBRATES\": [\"Observer\", \"OBS_TYPE\"], \"VERTEBRATES\": [\"Observer\", \"OBS_TYPE\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "INVERTEBRATES": [
+        "OBS_TYPE",
+        "Observer"
+      ],
+      "VERTEBRATES": [
+        "OBS_TYPE",
+        "Observer"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "INVERTEBRATES": [
+        "OBS_TYPE",
+        "Observer"
+      ],
+      "VERTEBRATES": [
+        "OBS_TYPE",
+        "Observer"
+      ]
+    }
+  },
+  {
+    "question_id": 9,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What are the location notes for the location that has the phrase 'probably post logging' in the other disturbance entry?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Locations\": [\"Location_ID\", \"Loc_Notes\"], \"tbl_Tree_Tags\": [\"Location_ID\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Locations": [
+        "Loc_Notes",
+        "Location_ID"
+      ],
+      "tbl_Tree_Tags": [
+        "Location_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Locations": [
+        "Loc_Notes",
+        "Location_ID"
+      ],
+      "tbl_Tree_Tags": [
+        "Location_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 10,
+    "db_id": "NYSED_SRC2022",
+    "question": "Show the name of the public elementary school entity that has the lowest chronic absence rate of students with disabilities. Exclude data where the rate value is 's'.",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"SUBJECT\", \"SUBGROUP_NAME\", \"ENROLLMENT\", \"ABSENT_RATE\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_EM_ELP\": [\"ENTITY_NAME\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_NAME\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_NAME\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"SUBJECT\", \"SUBGROUP_NAME\", \"ENROLLMENT\", \"ABSENT_RATE\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_HS_ELP\": [\"ENTITY_NAME\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_NAME\", \"SUBGROUP_NAME\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_NAME\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"Accountability_Levels\": [\"ENTITY_NAME\", \"SUBGROUP_NAME\"], \"Accountability_Status\": [\"ENTITY",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 11,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show all of the family values in the invertebrates table that are not in the invertebrates family table. Exclude null values and include only one entry per type.",
+    "raw_llm_output": "{\"schema_links\": {\"INVERTEBRATES\": [\"Family\"], \"Paste_Errors\": [], \"Roadkill\": [], \"VERTEBRATES\": [\"Family\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "INVERTEBRATES": [
+        "Family"
+      ],
+      "Paste_Errors": [],
+      "Roadkill": [],
+      "VERTEBRATES": [
+        "Family"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "INVERTEBRATES": [
+        "Family"
+      ],
+      "Paste_Errors": [],
+      "Roadkill": [],
+      "VERTEBRATES": [
+        "Family"
+      ]
+    }
+  },
+  {
+    "question_id": 12,
+    "db_id": "SBODemoUS-General",
+    "question": "Show the project name and open issue remarks, and open issue solution for projects that have open issues.",
+    "raw_llm_output": "{\"schema_links\": {\"PMG8\": [\"OpenAmtAP\", \"InvoicedAP\", \"TotalAP\", \"TotVarAP\", \"AccPhBudg\", \"AccOpAmAP\", \"AccInvAP\", \"AccTotAP\", \"AccTVarAP\", \"AccVPercAP\", \"PoPhAmt\", \"OpenAmtAR\", \"InvoicedAR\", \"TotalAR\", \"TotVarAR\", \"VarPercAR\"], \"PMG1\": [\"AbsEntry\", \"LineID\", \"StageID\", \"POS\", \"START\", \"CLOSE\", \"FINISHDATE\", \"Task\", \"DSRCOSTS\", \"InvAmtAR\", \"OpenAmtAR\", \"InvAmtAP\", \"OpenAmtAP\", \"PERCENT\", \"FINISH\", \"OWNER\"], \"PH1\": [\"AbsEntry\", \"LineID\", \"StageID\", \"POS\", \"START\", \"CLOSE\", \"FINISHDATE\", \"Task\", \"DSRCOSTS\", \"InvAmtAR\", \"OpenAmtAR\", \"InvAmtAP\", \"OpenAmtAP\", \"PERCENT\", \"FINISH\", \"OWNER\"], \"APM2\": [\"AbsEntry\", \"LineID\", \"StageID\", \"AREA\",",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 13,
+    "db_id": "NTSB",
+    "question": "Display a count of crashes by lighting condition",
+    "raw_llm_output": "{\"schema_links\": {\"CRASH\": [\"CASEWGT\"], \"EDRPRECRASH\": [\"CASEWGT\", \"EDRSUMMNO\"], \"EDRREST\": [\"CASEWGT\"], \"FIRE\": [\"CASEWGT\"], \"INTEGRITY\": [\"CASEWGT\"], \"EMSCARE\": [\"CASEWGT\"], \"GLAZING\": [\"CASEWGT\"], \"VEHSPEC\": [\"CASEWGT\"], \"EDREVENT\": [\"CASEWGT\"], \"TIREPLAC\": [\"CASEWGT\"], \"EDRCOLLECT\": [\"CASEWGT\"], \"VEHSPEC\": [\"CASEWGT\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "CRASH": [
+        "CASEWGT"
+      ],
+      "EDRPRECRASH": [
+        "CASEWGT",
+        "EDRSUMMNO"
+      ],
+      "EDRREST": [
+        "CASEWGT"
+      ],
+      "FIRE": [
+        "CASEWGT"
+      ],
+      "INTEGRITY": [
+        "CASEWGT"
+      ],
+      "EMSCARE": [
+        "CASEWGT"
+      ],
+      "GLAZING": [
+        "CASEWGT"
+      ],
+      "VEHSPEC": [
+        "CASEWGT"
+      ],
+      "EDREVENT": [
+        "CASEWGT"
+      ],
+      "TIREPLAC": [
+        "CASEWGT"
+      ],
+      "EDRCOLLECT": [
+        "CASEWGT"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "CRASH": [
+        "CASEWGT"
+      ],
+      "EDRPRECRASH": [
+        "CASEWGT",
+        "EDRSUMMNO"
+      ],
+      "EDRREST": [
+        "CASEWGT"
+      ],
+      "FIRE": [
+        "CASEWGT"
+      ],
+      "INTEGRITY": [
+        "CASEWGT"
+      ],
+      "EMSCARE": [
+        "CASEWGT"
+      ],
+      "GLAZING": [
+        "CASEWGT"
+      ],
+      "VEHSPEC": [
+        "CASEWGT"
+      ],
+      "EDREVENT": [
+        "CASEWGT"
+      ],
+      "TIREPLAC": [
+        "CASEWGT"
+      ],
+      "EDRCOLLECT": [
+        "CASEWGT"
+      ]
+    }
+  },
+  {
+    "question_id": 14,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "Show the tree condition description and the total count of overstory in each condition category.",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Overstory\": [\"TreeCond\"], \"tlu_Tree_Cond\": [\"TreeCond_Num\", \"TreeCond_Text\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Overstory": [
+        "TreeCond"
+      ],
+      "tlu_Tree_Cond": [
+        "TreeCond_Num",
+        "TreeCond_Text"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Overstory": [
+        "TreeCond"
+      ],
+      "tlu_Tree_Cond": [
+        "TreeCond_Num",
+        "TreeCond_Text"
+      ]
+    }
+  },
+  {
+    "question_id": 15,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What is the average elevation of the Annie Creek Subwatershed?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Locations\": [\"Subwatershed\", \"Elevation\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Locations": [
+        "Elevation",
+        "Subwatershed"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Locations": [
+        "Elevation",
+        "Subwatershed"
+      ]
+    }
+  },
+  {
+    "question_id": 16,
+    "db_id": "NYSED_SRC2022",
+    "question": "What are the average public elementary school level 1, level 2, level 3, and level 4 percent tested for each science assessment? Exclude scores with the value 's'.",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_EM_ELP\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_HS_ELP\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\", \"SUBGROUP_NAME\"], \"Accountability_Levels\": [\"ENTITY",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 17,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "What is the average water temperature (celcius) at locations where amphibians were counted?",
+    "raw_llm_output": "{\"schema_links\": {\"tblEventDataHerps\": [\"WaterTemp\"], \"tblFieldDataAmphibianCallCounts\": [\"LocationID\", \"Number_Observed\"], \"tblFieldDataCoverBoard\": [\"LocationID\"], \"tblFieldDataGreenCardObservations\": [\"LocationID\"], \"tblFieldDataMinnowTrapSurveys\": [\"LocationID\", \"Count\"], \"tblFieldDataSnakeDataCollection\": [\"LocationID\"], \"tblFieldDataTimeConstrainedSearches\": [\"LocationID\"], \"tblFieldDataTurtleMeasurements\": [\"LocationID\"], \"tblFieldDataTurtleTrapSurveys\": [\"LocationID\"], \"tblFieldDataWaterProperties\": [\"LocationID\", \"TempC\"], \"tblLocations\": [\"LocationID\"], \"tblLocationsPoints\": [\"LocationID\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tblEventDataHerps": [
+        "WaterTemp"
+      ],
+      "tblFieldDataAmphibianCallCounts": [
+        "LocationID",
+        "Number_Observed"
+      ],
+      "tblFieldDataCoverBoard": [
+        "LocationID"
+      ],
+      "tblFieldDataGreenCardObservations": [
+        "LocationID"
+      ],
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count",
+        "LocationID"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "LocationID"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataWaterProperties": [
+        "LocationID",
+        "TempC"
+      ],
+      "tblLocations": [
+        "LocationID"
+      ],
+      "tblLocationsPoints": [
+        "LocationID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tblEventDataHerps": [
+        "WaterTemp"
+      ],
+      "tblFieldDataAmphibianCallCounts": [
+        "LocationID",
+        "Number_Observed"
+      ],
+      "tblFieldDataCoverBoard": [
+        "LocationID"
+      ],
+      "tblFieldDataGreenCardObservations": [
+        "LocationID"
+      ],
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count",
+        "LocationID"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "LocationID"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataWaterProperties": [
+        "LocationID",
+        "TempC"
+      ],
+      "tblLocations": [
+        "LocationID"
+      ],
+      "tblLocationsPoints": [
+        "LocationID"
+      ]
+    }
+  },
+  {
+    "question_id": 18,
+    "db_id": "NTSB",
+    "question": "Show the average height of all occupants by age. Ignore height values higher than 220 and age values higher than 120. Show in age order from youngest to oldest.",
+    "raw_llm_output": "{\"schema_links\": {\"OCC\": [\"AGE\", \"HEIGHT\"], \"INJURY\": [\"CASENUMBER\", \"AGE\"], \"EDRPOSTCRASH\": [\"CASENUMBER\", \"AGE\"], \"SEAT\": [\"AGE\"], \"INTEGRITY\": [\"CASENUMBER\"], \"EDRSUMM\": [\"CASENUMBER\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "OCC": [
+        "AGE",
+        "HEIGHT"
+      ],
+      "INJURY": [
+        "AGE",
+        "CASENUMBER"
+      ],
+      "EDRPOSTCRASH": [
+        "AGE",
+        "CASENUMBER"
+      ],
+      "SEAT": [
+        "AGE"
+      ],
+      "INTEGRITY": [
+        "CASENUMBER"
+      ],
+      "EDRSUMM": [
+        "CASENUMBER"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "OCC": [
+        "AGE",
+        "HEIGHT"
+      ],
+      "INJURY": [
+        "AGE",
+        "CASENUMBER"
+      ],
+      "EDRPOSTCRASH": [
+        "AGE",
+        "CASENUMBER"
+      ],
+      "SEAT": [
+        "AGE"
+      ],
+      "INTEGRITY": [
+        "CASENUMBER"
+      ],
+      "EDRSUMM": [
+        "CASENUMBER"
+      ]
+    }
+  },
+  {
+    "question_id": 19,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "Which species are in both the Oregon Caves National Monument species lookup table and the Lassen Volcanic National Park species lookup table? Include only one row per species.",
+    "raw_llm_output": "{\"schema_links\": {\"tlu_Species_CRLA\": [\"Species\"], \"tlu_Species_LABE\": [\"Species\"], \"tlu_Species_LAVO\": [\"Species\"], \"tlu_Species_ORCA\": [\"Species\"], \"tlu_Species_REDW\": [\"Species\"], \"tlu_Species_WHIS\": [\"Species\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tlu_Species_CRLA": [
+        "Species"
+      ],
+      "tlu_Species_LABE": [
+        "Species"
+      ],
+      "tlu_Species_LAVO": [
+        "Species"
+      ],
+      "tlu_Species_ORCA": [
+        "Species"
+      ],
+      "tlu_Species_REDW": [
+        "Species"
+      ],
+      "tlu_Species_WHIS": [
+        "Species"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tlu_Species_CRLA": [
+        "Species"
+      ],
+      "tlu_Species_LABE": [
+        "Species"
+      ],
+      "tlu_Species_LAVO": [
+        "Species"
+      ],
+      "tlu_Species_ORCA": [
+        "Species"
+      ],
+      "tlu_Species_REDW": [
+        "Species"
+      ],
+      "tlu_Species_WHIS": [
+        "Species"
+      ]
+    }
+  },
+  {
+    "question_id": 20,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "For each year, display a count of distinct species in the oregon caves national monument and preserve species lookup table.",
+    "raw_llm_output": "{\"schema_links\": {\"tlu_Species_CRLA\": [\"Species\", \"SampleYear\"], \"tlu_Species_LABE\": [\"Species\", \"SampleYear\"], \"tlu_Species_LAVO\": [\"Species\", \"SampleYear\"], \"tlu_Species_ORCA\": [\"Species\", \"SampleYear\"], \"tlu_Species_REDW\": [\"Species\", \"SampleYear\"], \"tlu_Species_WHIS\": [\"Species\", \"SampleYear\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tlu_Species_CRLA": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_LABE": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_LAVO": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_ORCA": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_REDW": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_WHIS": [
+        "SampleYear",
+        "Species"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tlu_Species_CRLA": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_LABE": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_LAVO": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_ORCA": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_REDW": [
+        "SampleYear",
+        "Species"
+      ],
+      "tlu_Species_WHIS": [
+        "SampleYear",
+        "Species"
+      ]
+    }
+  },
+  {
+    "question_id": 21,
+    "db_id": "PacificIslandLandbirds",
+    "question": "How many stations has the Hawaii Amakihi been observed at?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Events\": [\"Station_ID\"], \"tbl_Plot\": [\"Station_ID\"], \"tbl_Stations\": [\"Station_ID\"], \"tbl_Stations_Updates\": [\"Station_ID\"], \"tbl_Stations_UTMs\": [\"Station_ID\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Events": [
+        "Station_ID"
+      ],
+      "tbl_Plot": [
+        "Station_ID"
+      ],
+      "tbl_Stations": [
+        "Station_ID"
+      ],
+      "tbl_Stations_Updates": [
+        "Station_ID"
+      ],
+      "tbl_Stations_UTMs": [
+        "Station_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Events": [
+        "Station_ID"
+      ],
+      "tbl_Plot": [
+        "Station_ID"
+      ],
+      "tbl_Stations": [
+        "Station_ID"
+      ],
+      "tbl_Stations_Updates": [
+        "Station_ID"
+      ],
+      "tbl_Stations_UTMs": [
+        "Station_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 22,
+    "db_id": "SBODemoUS-Finance",
+    "question": "What year had the highest rate for currency type 'CAN' from data source I?",
+    "raw_llm_output": ", AcctDtn, TransId, OrdDprAct, SpDprAct, SpBalAct, OrdBalAct, OrdDprAmt, SpDprAmt, RevResAct, RevResClr, RevReserve, AssetClass, CancelId\nODPM: Code, Descr, DprMeth, DprTo, Rounding, InclSalv, SalvPerc, PerAcq, PerSubAcq, PerRet, AcqPRTyp, SubPRTyp, RetPRTyp, PerDpRev, ValidFrom, ValidTo, sCalcMeth, sPercent, dBase, dPercent, dFactor, dAltDprTyp, maDecBase, spMeth, spConcPer, spMaxPerc, spAdDpr, spAlDpr, PoolID, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, DprPer, PerFactor, spMaxAmnt, spMaxFlag, CalcBase, DeprEndLFY, AccuPriorP, DeltaCoeff, MaxDepr, FactorFFY, SnapshotId, PerTranSou, PerTranTar, TranSPRTyp, Tran",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 23,
+    "db_id": "CratersWildlifeObservations",
+    "question": "What is the species, year and month of the roadkill observation with the highest number killed documented?",
+    "raw_llm_output": "{\"schema_links\": {\"Roadkill\": [\"Year\", \"Month\", \"Species\"], \"VERTEBRATES\": [\"Species\"], \"Paste_Errors\": [\"Species\"], \"WILDLIFE_MASTERLIST\": [\"SPECIES\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "Roadkill": [
+        "Month",
+        "Species",
+        "Year"
+      ],
+      "VERTEBRATES": [
+        "Species"
+      ],
+      "Paste_Errors": [
+        "Species"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "SPECIES"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "Roadkill": [
+        "Month",
+        "Species",
+        "Year"
+      ],
+      "VERTEBRATES": [
+        "Species"
+      ],
+      "Paste_Errors": [
+        "Species"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "SPECIES"
+      ]
+    }
+  },
+  {
+    "question_id": 24,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show the comments for roadkill entries made before 1990",
+    "raw_llm_output": "{\"schema_links\": {\"Paste_Errors\": [\"Comments\"], \"Roadkill\": [\"Date\", \"Comments\"], \"VERTEBRATES\": [\"OBS_TYPE\", \"Date\", \"Comments\"], \"WILDLIFE_MASTERLIST\": [\"COMMON_NAME\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "Paste_Errors": [
+        "Comments"
+      ],
+      "Roadkill": [
+        "Comments",
+        "Date"
+      ],
+      "VERTEBRATES": [
+        "Comments",
+        "Date",
+        "OBS_TYPE"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "COMMON_NAME"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "Paste_Errors": [
+        "Comments"
+      ],
+      "Roadkill": [
+        "Comments",
+        "Date"
+      ],
+      "VERTEBRATES": [
+        "Comments",
+        "Date",
+        "OBS_TYPE"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "COMMON_NAME"
+      ]
+    }
+  },
+  {
+    "question_id": 25,
+    "db_id": "NYSED_SRC2022",
+    "question": "What are the entity codes, names and percentage inexperience teachers, of the five public schools with the highest percentage of inexperienced teachers in 2021?",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"ACC_EM_ELP\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"ACC_HS_ELP\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"Accountability_Levels\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"Accountability_Status\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"Accountability_Status_by_Subgroup\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"Annual_EM_ELA\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"Annual_EM_MATH\": [\"ENTITY_CD\", \"ENTITY_NAME\"], \"Annual_EM_SCIENCE\": [\"ENTITY",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 26,
+    "db_id": "NTSB",
+    "question": "Show a count of minor injuries by vehicle make. The lookup code for minor injuries is 1.",
+    "raw_llm_output": "{\"schema_links\": {\"FIRE\": [\"CASENUMBER\", \"CASEWGT\"], \"INJURY\": [\"CASENUMBER\", \"CASEWGT\"], \"EDRPOSTCRASH\": [\"CASENUMBER\", \"CASEWGT\"], \"EDRREST\": [\"CASENUMBER\", \"CASEWGT\"], \"FUEL\": [\"CASENUMBER\", \"CASEWGT\"], \"VEHMEAS\": [\"CASENUMBER\", \"CASEWGT\"], \"VEHSPEC\": [\"CASENUMBER\", \"CASEWGT\"], \"EDREVENT\": [\"CASENUMBER\", \"CASEWGT\"], \"INTEGRITY\": [\"CASENUMBER\", \"CASEWGT\"], \"EMSCARE\": [\"CASENUMBER\", \"CASEWGT\"], \"GLAZING\": [\"CASENUMBER\", \"CASEWGT\"], \"OCCONTACT\": [\"CASENUMBER\", \"CASEWGT\"], \"ADAPT\": [\"CASENUMBER\", \"CASEWGT\"], \"PRE_FHE\": [\"CASENUMBER\", \"CASEWGT\"], \"INTRUSION\": [\"CASENUMBER\", \"CASEWGT\"], \"SEATXBAG\": [\"CASENUMBER\", \"CASEWGT\"], \"JKCOEFF\": [\"REPLICATE\"], \"JKWGT\": [\"CASENUMBER\", \"CASEWGT\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "FIRE": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "INJURY": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "EDRPOSTCRASH": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "EDRREST": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "FUEL": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "VEHMEAS": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "VEHSPEC": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "EDREVENT": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "INTEGRITY": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "EMSCARE": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "GLAZING": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "OCCONTACT": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "ADAPT": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "PRE_FHE": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "INTRUSION": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "SEATXBAG": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "JKCOEFF": [
+        "REPLICATE"
+      ],
+      "JKWGT": [
+        "CASENUMBER",
+        "CASEWGT"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "FIRE": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "INJURY": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "EDRPOSTCRASH": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "EDRREST": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "FUEL": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "VEHMEAS": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "VEHSPEC": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "EDREVENT": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "INTEGRITY": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "EMSCARE": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "GLAZING": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "OCCONTACT": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "ADAPT": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "PRE_FHE": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "INTRUSION": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "SEATXBAG": [
+        "CASENUMBER",
+        "CASEWGT"
+      ],
+      "JKCOEFF": [
+        "REPLICATE"
+      ],
+      "JKWGT": [
+        "CASENUMBER",
+        "CASEWGT"
+      ]
+    }
+  },
+  {
+    "question_id": 27,
+    "db_id": "SBODemoUS-Service",
+    "question": "Show the assigned date, response date, and resolved date of service calls that originated on the web",
+    "raw_llm_output": "{\"schema_links\": {\"OSCL\": [\"resolDate\", \"resolOnDate\", \"resolOnTim\", \"resolOnDat\"], \"OSCL\": [\"resolDate\", \"resolOnDate\", \"resolOnTim\", \"resolOnDat\"], \"OSCL\": [\"resolDate\", \"resolOnDate\", \"resolOnTim\", \"resolOnDat\"], \"OSCL\": [\"resolDate\", \"resolOnDate\", \"resolOnTim\", \"resolOnDat\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "OSCL": [
+        "resolDate",
+        "resolOnDat",
+        "resolOnDate",
+        "resolOnTim"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "OSCL": [
+        "resolDate",
+        "resolOnDat",
+        "resolOnDate",
+        "resolOnTim"
+      ]
+    }
+  },
+  {
+    "question_id": 28,
+    "db_id": "PacificIslandLandbirds",
+    "question": "What species has Patrick Hart observed? List all of them by their scientific and common names. Don't include duplicate rows.",
+    "raw_llm_output": "{\"schema_links\": {\"tlu_Species\": [\"Scientific_Name\", \"Common_Name\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tlu_Species": [
+        "Common_Name",
+        "Scientific_Name"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tlu_Species": [
+        "Common_Name",
+        "Scientific_Name"
+      ]
+    }
+  },
+  {
+    "question_id": 29,
+    "db_id": "NTSB",
+    "question": "Which vehicle make has the most instances of mismatched front left tires? That is, where the left front tire size on the vehicle does not match the manufacturers first recommended front tire size.",
+    "raw_llm_output": "{\"schema_links\": {\"VEHNO\": [\"TIREMODEL\", \"TIRETIN\", \"TIRETREAD\", \"TIRETIREPLACE\"], \"TIRE\": [\"TIREMODEL\", \"TIRETIN\", \"TIRETREAD\", \"TIRETIREPLACE\"], \"VEHMEAS\": [\"LFOH\", \"LFBC\", \"WBLEFT\", \"LRBC\", \"RFOH\", \"RFBC\", \"WBRIGHT\", \"RRBC\"], \"VEHSPEC\": [\"WHEELBASE\", \"OAL\", \"MAXWIDTH\", \"CURBWT\", \"TRACKWIDTH\"], \"TIREPLAC\": [\"GVWR\", \"GAWRFRONT\", \"GAWRREAR\", \"RECFRONT1\", \"RECFRPRESS1\", \"RECREAR1\", \"RECRRPRESS1\", \"RECFRONT2\", \"RECFRPRESS2\", \"RECREAR2\", \"RECRRPRESS2\"], \"EDRSUMM\": [\"EDROBTAINED\", \"EDRMETHOD\"], \"EDRCOLLECT\": [\"EDROBTAINED\", \"EDRMETHOD\"], \"VEHMEAS\": [\"LFOH\", \"LFBC\", \"WBLEFT",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 30,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "show the heaviest turtle for each sex",
+    "raw_llm_output": "{\"schema_links\": {\"tblFieldDataMinnowTrapSurveys\": [\"Count\"], \"tblFieldDataTurtleMeasurements\": [\"Sex\", \"Weight\"], \"tblFieldDataTimeConstrainedSearches\": [\"Sex\"], \"tblFieldDataSnakeDataCollection\": [\"Sex\", \"Weight\"], \"tluBehavior\": [\"Description\"], \"tluCallIndex\": [\"Description\"], \"tluCaptureMethod\": [\"Description\"], \"tluEggMassStages\": [\"Description\"], \"tluEvidenceCode\": [\"Text\"], \"tluHabitat\": [\"Description\"], \"tluMicroHabitat\": [\"Description\"], \"tluProject\": [\"Description\"], \"tluSampleZone\": [\"Description\"], \"tluStage\": [\"Description\"], \"tluSubstrate\": [\"Description\"], \"tluWindSpeed\": [\"Description\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "Sex",
+        "Weight"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "Sex"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "Sex",
+        "Weight"
+      ],
+      "tluBehavior": [
+        "Description"
+      ],
+      "tluCallIndex": [
+        "Description"
+      ],
+      "tluCaptureMethod": [
+        "Description"
+      ],
+      "tluEggMassStages": [
+        "Description"
+      ],
+      "tluEvidenceCode": [
+        "Text"
+      ],
+      "tluHabitat": [
+        "Description"
+      ],
+      "tluMicroHabitat": [
+        "Description"
+      ],
+      "tluProject": [
+        "Description"
+      ],
+      "tluSampleZone": [
+        "Description"
+      ],
+      "tluStage": [
+        "Description"
+      ],
+      "tluSubstrate": [
+        "Description"
+      ],
+      "tluWindSpeed": [
+        "Description"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "Sex",
+        "Weight"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "Sex"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "Sex",
+        "Weight"
+      ],
+      "tluBehavior": [
+        "Description"
+      ],
+      "tluCallIndex": [
+        "Description"
+      ],
+      "tluCaptureMethod": [
+        "Description"
+      ],
+      "tluEggMassStages": [
+        "Description"
+      ],
+      "tluEvidenceCode": [
+        "Text"
+      ],
+      "tluHabitat": [
+        "Description"
+      ],
+      "tluMicroHabitat": [
+        "Description"
+      ],
+      "tluProject": [
+        "Description"
+      ],
+      "tluSampleZone": [
+        "Description"
+      ],
+      "tluStage": [
+        "Description"
+      ],
+      "tluSubstrate": [
+        "Description"
+      ],
+      "tluWindSpeed": [
+        "Description"
+      ]
+    }
+  },
+  {
+    "question_id": 31,
+    "db_id": "SBODemoUS-General",
+    "question": "What is the resource name, type, group code, and resource cost 1 of the employee resource with employee ID 9?",
+    "raw_llm_output": "{\"schema_links\": {\"APM4\": [\"Employee\"], \"OPMC\": [\"Employee\"], \"RSC4\": [\"EmpID\"], \"OCPT\": [\"Employee\", \"Type\"], \"OPMC\": [\"Employee\", \"Type\"], \"RSC6\": [\"ResCode\"], \"OCPT\": [\"Employee\", \"Type\"], \"OPMC\": [\"Employee\", \"Type\"], \"RSC1\": [\"ResCode\", \"EmpID\"], \"OCPT\": [\"Employee\", \"Type\"], \"RSC6\": [\"ResCode\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "APM4": [
+        "Employee"
+      ],
+      "OPMC": [
+        "Employee",
+        "Type"
+      ],
+      "RSC4": [
+        "EmpID"
+      ],
+      "OCPT": [
+        "Employee",
+        "Type"
+      ],
+      "RSC6": [
+        "ResCode"
+      ],
+      "RSC1": [
+        "EmpID",
+        "ResCode"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "APM4": [
+        "Employee"
+      ],
+      "OPMC": [
+        "Employee",
+        "Type"
+      ],
+      "RSC4": [
+        "EmpID"
+      ],
+      "OCPT": [
+        "Employee",
+        "Type"
+      ],
+      "RSC6": [
+        "ResCode"
+      ],
+      "RSC1": [
+        "EmpID",
+        "ResCode"
+      ]
+    }
+  },
+  {
+    "question_id": 32,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "Show the type ID and name of each employee type",
+    "raw_llm_output": "{\"schema_links\": {\"HEM2\": [\"type\"], \"AHEM\": [\"type\"], \"HEM4\": [\"type\"], \"OHTY\": [\"typeID\", \"name\"], \"HEM7\": [\"type\"], \"HTM1\": [\"teamID\", \"line\", \"empID\"], \"HEM1\": [\"type\"], \"HEM6\": [\"type\"], \"HEM3\": [\"type\"], \"AHE1\": [\"type\"], \"OHEM\": [\"type\"], \"AHE2\": [\"type\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "HEM2": [
+        "type"
+      ],
+      "AHEM": [
+        "type"
+      ],
+      "HEM4": [
+        "type"
+      ],
+      "OHTY": [
+        "name",
+        "typeID"
+      ],
+      "HEM7": [
+        "type"
+      ],
+      "HTM1": [
+        "empID",
+        "line",
+        "teamID"
+      ],
+      "HEM1": [
+        "type"
+      ],
+      "HEM6": [
+        "type"
+      ],
+      "HEM3": [
+        "type"
+      ],
+      "AHE1": [
+        "type"
+      ],
+      "OHEM": [
+        "type"
+      ],
+      "AHE2": [
+        "type"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "HEM2": [
+        "type"
+      ],
+      "AHEM": [
+        "type"
+      ],
+      "HEM4": [
+        "type"
+      ],
+      "OHTY": [
+        "name",
+        "typeID"
+      ],
+      "HEM7": [
+        "type"
+      ],
+      "HTM1": [
+        "empID",
+        "line",
+        "teamID"
+      ],
+      "HEM1": [
+        "type"
+      ],
+      "HEM6": [
+        "type"
+      ],
+      "HEM3": [
+        "type"
+      ],
+      "AHE1": [
+        "type"
+      ],
+      "OHEM": [
+        "type"
+      ],
+      "AHE2": [
+        "type"
+      ]
+    }
+  },
+  {
+    "question_id": 33,
+    "db_id": "NTSB",
+    "question": "Show me occupant mortality counts by belt use category. A mortality occured (was fatal) indicated by lookup code 1.",
+    "raw_llm_output": "{\"schema_links\": {\"CHILDSEAT\": [\"CHILDMANUF\", \"CHILDSEATNO\", \"CHILDDATEMAN\", \"CHILDMODEL\", \"CHILDMODELNO\", \"CHILDMODELNO\", \"CHILDDATEMAN\", \"CHILDDATE\"], \"OCC\": [\"AGE\", \"HEIGHT\", \"WEIGHT\", \"SEX\", \"FETALMORT\", \"ROLE\", \"RACE\", \"ETHNICITY\", \"EYEWEAR\", \"PARBELTUSE\", \"PARINJSEV\", \"ENTRAP\", \"MOBILITY\", \"POSTURE\", \"BELTAVAIL\", \"BELTUSE\", \"BELTPOSDEVPRES\", \"BELTPOSDEVUSE\", \"BELTGUIDE\"], \"INJURY\": [\"CASEWGT\"], \"EDRPOSTCRASH\": [\"CASEWGT\"], \"FIRE\": [\"CASEWGT\"], \"INTERIOR\": [\"CASEWGT\"], \"INTEGRITY\": [\"CASEWGT\"], \"EMSCARE\": [\"CASEWGT\"], \"GLAZING\": [\"CASEWGT\"], \"OCCONTACT\": [\"CASEWGT\"], \"ADAPT\": [\"CASEWGT\"],",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 34,
+    "db_id": "NTSB",
+    "question": "What are the case ids, vehicle numbers, and event data recording summary numbers of the vehicles that had 10 events recorded in their event data recorder?",
+    "raw_llm_output": "{\"schema_links\": {\"EVENT\": [\"VEHNUM\", \"EDREVENTNO\"], \"EDRPOSTCRASH\": [\"VEHNUM\", \"EDREVENTNO\"], \"EDRREST\": [\"VEHNUM\", \"EDREVENTNO\"], \"EDRSUMM\": [\"VEHNUM\", \"EDREVENTNO\", \"NUMEVENTS\"], \"VEHMEAS\": [\"VEHNUM\"], \"VEHSPEC\": [\"VEHNUM\"], \"EDREVENT\": [\"VEHNUM\", \"EDREVENTNO\"], \"EDRSUMM\": [\"VEHNUM\", \"EDREVENTNO\", \"NUMEVENTS\"], \"TIREPLAC\": [\"VEHNUM\"], \"VEHMEAS\": [\"VEHNUM\"], \"VEHSPEC\": [\"VEHNUM\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "EVENT": [
+        "EDREVENTNO",
+        "VEHNUM"
+      ],
+      "EDRPOSTCRASH": [
+        "EDREVENTNO",
+        "VEHNUM"
+      ],
+      "EDRREST": [
+        "EDREVENTNO",
+        "VEHNUM"
+      ],
+      "EDRSUMM": [
+        "EDREVENTNO",
+        "NUMEVENTS",
+        "VEHNUM"
+      ],
+      "VEHMEAS": [
+        "VEHNUM"
+      ],
+      "VEHSPEC": [
+        "VEHNUM"
+      ],
+      "EDREVENT": [
+        "EDREVENTNO",
+        "VEHNUM"
+      ],
+      "TIREPLAC": [
+        "VEHNUM"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "EVENT": [
+        "EDREVENTNO",
+        "VEHNUM"
+      ],
+      "EDRPOSTCRASH": [
+        "EDREVENTNO",
+        "VEHNUM"
+      ],
+      "EDRREST": [
+        "EDREVENTNO",
+        "VEHNUM"
+      ],
+      "EDRSUMM": [
+        "EDREVENTNO",
+        "NUMEVENTS",
+        "VEHNUM"
+      ],
+      "VEHMEAS": [
+        "VEHNUM"
+      ],
+      "VEHSPEC": [
+        "VEHNUM"
+      ],
+      "EDREVENT": [
+        "EDREVENTNO",
+        "VEHNUM"
+      ],
+      "TIREPLAC": [
+        "VEHNUM"
+      ]
+    }
+  },
+  {
+    "question_id": 35,
+    "db_id": "NTSB",
+    "question": "What vehicle make has the oldest average model year?",
+    "raw_llm_output": "{\"schema_links\": {\"FIRE\": [\"CASEWGT\"], \"INTEGRITY\": [\"CASEWGT\"], \"VEHMEAS\": [\"CASEWGT\"], \"VEHSPEC\": [\"CASEWGT\", \"WHEELBASE\", \"MAXWIDTH\", \"MAXDVLAT\", \"MAXDVLATTIME\"], \"EDRSUMM\": [\"CASEWGT\"], \"EDRPOSTCRASH\": [\"CASEWGT\"], \"EDRREST\": [\"CASEWGT\"], \"FUEL\": [\"CASEWGT\"], \"VEHNO\": []}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "FIRE": [
+        "CASEWGT"
+      ],
+      "INTEGRITY": [
+        "CASEWGT"
+      ],
+      "VEHMEAS": [
+        "CASEWGT"
+      ],
+      "VEHSPEC": [
+        "CASEWGT",
+        "MAXDVLAT",
+        "MAXDVLATTIME",
+        "MAXWIDTH",
+        "WHEELBASE"
+      ],
+      "EDRSUMM": [
+        "CASEWGT"
+      ],
+      "EDRPOSTCRASH": [
+        "CASEWGT"
+      ],
+      "EDRREST": [
+        "CASEWGT"
+      ],
+      "FUEL": [
+        "CASEWGT"
+      ],
+      "VEHNO": []
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "FIRE": [
+        "CASEWGT"
+      ],
+      "INTEGRITY": [
+        "CASEWGT"
+      ],
+      "VEHMEAS": [
+        "CASEWGT"
+      ],
+      "VEHSPEC": [
+        "CASEWGT",
+        "MAXDVLAT",
+        "MAXDVLATTIME",
+        "MAXWIDTH",
+        "WHEELBASE"
+      ],
+      "EDRSUMM": [
+        "CASEWGT"
+      ],
+      "EDRPOSTCRASH": [
+        "CASEWGT"
+      ],
+      "EDRREST": [
+        "CASEWGT"
+      ],
+      "FUEL": [
+        "CASEWGT"
+      ],
+      "VEHNO": []
+    }
+  },
+  {
+    "question_id": 36,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "Show a count of roads and trails by layer.",
+    "raw_llm_output": "{\"schema_links\": {\"tlu_Roads_and_Trails\": [\"Layer\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tlu_Roads_and_Trails": [
+        "Layer"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tlu_Roads_and_Trails": [
+        "Layer"
+      ]
+    }
+  },
+  {
+    "question_id": 37,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "Show the site description of locations at plots that were in events in 2001",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Deadwood\": [\"Event_ID\"], \"tbl_Events\": [\"Event_ID\", \"Location_ID\", \"Event_Date\"], \"tbl_Locations\": [\"Location_ID\", \"Plot_ID\", \"SiteDescription\"], \"tlu_PlaceNames\": [\"ID\"], \"tsys_App_Defaults\": [\"Project\"], \"tsys_App_Releases\": [\"Release_ID\"], \"tsys_Bug_Reports\": [\"Release_ID\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Deadwood": [
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_Date",
+        "Event_ID",
+        "Location_ID"
+      ],
+      "tbl_Locations": [
+        "Location_ID",
+        "Plot_ID",
+        "SiteDescription"
+      ],
+      "tlu_PlaceNames": [
+        "ID"
+      ],
+      "tsys_App_Defaults": [
+        "Project"
+      ],
+      "tsys_App_Releases": [
+        "Release_ID"
+      ],
+      "tsys_Bug_Reports": [
+        "Release_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Deadwood": [
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_Date",
+        "Event_ID",
+        "Location_ID"
+      ],
+      "tbl_Locations": [
+        "Location_ID",
+        "Plot_ID",
+        "SiteDescription"
+      ],
+      "tlu_PlaceNames": [
+        "ID"
+      ],
+      "tsys_App_Defaults": [
+        "Project"
+      ],
+      "tsys_App_Releases": [
+        "Release_ID"
+      ],
+      "tsys_Bug_Reports": [
+        "Release_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 38,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "Show the municipality key, home city, home phone number, work city and office phone number of employees on the sales team.",
+    "raw_llm_output": "{\"schema_links\": {\"AHEM\": [\"homeCity\", \"homePhone\", \"workCity\", \"officePhone\"], \"OHEM\": [\"homeCity\", \"homePhone\", \"workCity\", \"officePhone\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "AHEM": [
+        "homeCity",
+        "homePhone",
+        "officePhone",
+        "workCity"
+      ],
+      "OHEM": [
+        "homeCity",
+        "homePhone",
+        "officePhone",
+        "workCity"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "AHEM": [
+        "homeCity",
+        "homePhone",
+        "officePhone",
+        "workCity"
+      ],
+      "OHEM": [
+        "homeCity",
+        "homePhone",
+        "officePhone",
+        "workCity"
+      ]
+    }
+  },
+  {
+    "question_id": 39,
+    "db_id": "ATBI",
+    "question": "For each event ID, show the count of nested sub plots for each cover class text description.",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Deadwood\": [\"Event_ID\"], \"tbl_Events\": [\"Event_ID\"], \"tbl_Nests\": [\"Event_ID\", \"SpCode\"], \"tbl_Overstory\": [\"Event_ID\", \"SpCode\"], \"tbl_Saplings\": [\"Event_ID\"], \"tbl_Seedlings\": [\"Event_ID\"], \"tbl_Tree_Tags\": [\"Location_ID\", \"SpCode\"], \"tlu_Cover_Cls\": [\"CoverClass_Num\", \"CoverClass_Text\"], \"tlu_Presence\": [\"Pres_Num\", \"Pres_Text\"], \"tlu_R1_RestOfPlot\": [\"Pres_Num\", \"Pres_Text\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Deadwood": [
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_ID"
+      ],
+      "tbl_Nests": [
+        "Event_ID",
+        "SpCode"
+      ],
+      "tbl_Overstory": [
+        "Event_ID",
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "Event_ID"
+      ],
+      "tbl_Seedlings": [
+        "Event_ID"
+      ],
+      "tbl_Tree_Tags": [
+        "Location_ID",
+        "SpCode"
+      ],
+      "tlu_Cover_Cls": [
+        "CoverClass_Num",
+        "CoverClass_Text"
+      ],
+      "tlu_Presence": [
+        "Pres_Num",
+        "Pres_Text"
+      ],
+      "tlu_R1_RestOfPlot": [
+        "Pres_Num",
+        "Pres_Text"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Deadwood": [
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_ID"
+      ],
+      "tbl_Nests": [
+        "Event_ID",
+        "SpCode"
+      ],
+      "tbl_Overstory": [
+        "Event_ID",
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "Event_ID"
+      ],
+      "tbl_Seedlings": [
+        "Event_ID"
+      ],
+      "tbl_Tree_Tags": [
+        "Location_ID",
+        "SpCode"
+      ],
+      "tlu_Cover_Cls": [
+        "CoverClass_Num",
+        "CoverClass_Text"
+      ],
+      "tlu_Presence": [
+        "Pres_Num",
+        "Pres_Text"
+      ],
+      "tlu_R1_RestOfPlot": [
+        "Pres_Num",
+        "Pres_Text"
+      ]
+    }
+  },
+  {
+    "question_id": 40,
+    "db_id": "NTSB",
+    "question": "How many different vehicles are there?",
+    "raw_llm_output": "{\"schema_links\": {\"VEHNO\": []}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "VEHNO": []
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "VEHNO": []
+    }
+  },
+  {
+    "question_id": 41,
+    "db_id": "SBODemoUS-Banking",
+    "question": "What are the account numbers that have checks for payment with more than one line? Include only one entry per account number.",
+    "raw_llm_output": "{\"schema_links\": {\"OCTG\": [\"Payments\"], \"TPW2\": [\"AbsEntry\", \"PaymntsNum\"], \"PDF3\": [\"CreditAcct\"], \"DSC1\": [\"Account\"], \"PWZ1\": [\"CardCode\", \"BPCurrency\"], \"OCPYD\": [\"MinCashDis\"], \"OCHH\": [\"AcctNum\"], \"OUBR\": [\"AcctNum\"], \"OCHH\": [\"AcctNum\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCPYD\": [\"MinCashDis\"], \"OCP",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 42,
+    "db_id": "SBODemoUS-Sales Opportunities",
+    "question": "For row-level sales opportunity data, show the weighted amount in both system and local currency for rows with the close date occuring in 2014.",
+    "raw_llm_output": "{\"schema_links\": {\"OPR1\": [\"CloseDate\", \"WtSumSys\"], \"AOPR\": [\"CloseDate\", \"WtSumSys\"], \"OOPR\": [\"CloseDate\", \"WtSumSys\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "OPR1": [
+        "CloseDate",
+        "WtSumSys"
+      ],
+      "AOPR": [
+        "CloseDate",
+        "WtSumSys"
+      ],
+      "OOPR": [
+        "CloseDate",
+        "WtSumSys"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "OPR1": [
+        "CloseDate",
+        "WtSumSys"
+      ],
+      "AOPR": [
+        "CloseDate",
+        "WtSumSys"
+      ],
+      "OOPR": [
+        "CloseDate",
+        "WtSumSys"
+      ]
+    }
+  },
+  {
+    "question_id": 43,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "Show a count of turtle measurements made by each agency.",
+    "raw_llm_output": "{\"schema_links\": {\"Observer_LU\": [\"Agency/Title\"], \"tblEventDataHerps\": [\"EventID\", \"ObsInits\"], \"tblEvents\": [\"EventID\"], \"tblFieldDataAmphibianCallCounts\": [\"EventID\"], \"tblFieldDataCoverBoard\": [\"EventID\"], \"tblFieldDataGreenCardObservations\": [\"EventID\"], \"tblFieldDataMinnowTrapSurveys\": [\"EventID\"], \"tblFieldDataSnakeDataCollection\": [\"EventID\"], \"tblFieldDataTimeConstrainedSearches\": [\"EventID\"], \"tblFieldDataTurtleMeasurements\": [\"EventID\"], \"tblFieldDataTurtleTrapSurveys\": [\"EventID\"], \"tblFieldDataWaterProperties\": [\"EventID\"], \"tlinkObservers\": [\"EventID\"], \"tluBehavior\": [\"Behavior\"], \"tluCallIndex\": [\"CallIndex\"], \"tluCaptureMethod\": [\"CaptureMethod\"], \"tluEggMassStages\": [\"StageCode\"], \"tluEvidenceCode\": [\"Evidence_Code\"], \"tluHabitat\": [\"Habitat\"], \"tluMicroHabitat\": [\"Habitat\"], \"tluProject\": [\"Project\"], \"tluSampleZone\": [\"SampleZone",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 44,
+    "db_id": "NTSB",
+    "question": "list all of the cases, vehicle number, occupant number, and number of injuries for cases with an occupant that sustained more than one injury",
+    "raw_llm_output": "{\"schema_links\": {\"AIRBAG\": [\"CASENO\", \"VEHNO\"], \"CHILDSEAT\": [\"CASENO\", \"VEHNO\", \"OCCNO\"], \"CRASH\": [\"CASENO\"], \"CDC\": [\"CASENO\"], \"EVENT\": [\"CASENO\"], \"EDRPRECRASH\": [\"CASENO\"], \"EDRREST\": [\"CASENO\"], \"FIRE\": [\"CASENO\"], \"INTERIOR\": [\"CASENO\"], \"INJURY\": [\"CASENO\"], \"ICS\": [\"CASENO\"], \"LOCALIZER\": [\"CASENO\"], \"EJECT\": [\"CASENO\"], \"INTEGRITY\": [\"CASENO\"], \"EMSCARE\": [\"CASENO\"], \"GLAZING\": [\"CASENO\"], \"OCCONTACT\": [\"CASENO\"], \"ADAPT\": [\"CASENO\"], \"PRE_FHE\": [\"CASENO\"], \"INTRUSION\": [\"CASENO\"], \"SEATXBAG\": [\"CASENO\", \"VEHNO\", \"CASENUMBER\"], \"JKCOEFF\": [\"REPLICATE\"], \"JKWGT\": [\"CASEID\", \"CASENO\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "AIRBAG": [
+        "CASENO",
+        "VEHNO"
+      ],
+      "CHILDSEAT": [
+        "CASENO",
+        "OCCNO",
+        "VEHNO"
+      ],
+      "CRASH": [
+        "CASENO"
+      ],
+      "CDC": [
+        "CASENO"
+      ],
+      "EVENT": [
+        "CASENO"
+      ],
+      "EDRPRECRASH": [
+        "CASENO"
+      ],
+      "EDRREST": [
+        "CASENO"
+      ],
+      "FIRE": [
+        "CASENO"
+      ],
+      "INTERIOR": [
+        "CASENO"
+      ],
+      "INJURY": [
+        "CASENO"
+      ],
+      "ICS": [
+        "CASENO"
+      ],
+      "LOCALIZER": [
+        "CASENO"
+      ],
+      "EJECT": [
+        "CASENO"
+      ],
+      "INTEGRITY": [
+        "CASENO"
+      ],
+      "EMSCARE": [
+        "CASENO"
+      ],
+      "GLAZING": [
+        "CASENO"
+      ],
+      "OCCONTACT": [
+        "CASENO"
+      ],
+      "ADAPT": [
+        "CASENO"
+      ],
+      "PRE_FHE": [
+        "CASENO"
+      ],
+      "INTRUSION": [
+        "CASENO"
+      ],
+      "SEATXBAG": [
+        "CASENO",
+        "CASENUMBER",
+        "VEHNO"
+      ],
+      "JKCOEFF": [
+        "REPLICATE"
+      ],
+      "JKWGT": [
+        "CASEID",
+        "CASENO"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "AIRBAG": [
+        "CASENO",
+        "VEHNO"
+      ],
+      "CHILDSEAT": [
+        "CASENO",
+        "OCCNO",
+        "VEHNO"
+      ],
+      "CRASH": [
+        "CASENO"
+      ],
+      "CDC": [
+        "CASENO"
+      ],
+      "EVENT": [
+        "CASENO"
+      ],
+      "EDRPRECRASH": [
+        "CASENO"
+      ],
+      "EDRREST": [
+        "CASENO"
+      ],
+      "FIRE": [
+        "CASENO"
+      ],
+      "INTERIOR": [
+        "CASENO"
+      ],
+      "INJURY": [
+        "CASENO"
+      ],
+      "ICS": [
+        "CASENO"
+      ],
+      "LOCALIZER": [
+        "CASENO"
+      ],
+      "EJECT": [
+        "CASENO"
+      ],
+      "INTEGRITY": [
+        "CASENO"
+      ],
+      "EMSCARE": [
+        "CASENO"
+      ],
+      "GLAZING": [
+        "CASENO"
+      ],
+      "OCCONTACT": [
+        "CASENO"
+      ],
+      "ADAPT": [
+        "CASENO"
+      ],
+      "PRE_FHE": [
+        "CASENO"
+      ],
+      "INTRUSION": [
+        "CASENO"
+      ],
+      "SEATXBAG": [
+        "CASENO",
+        "CASENUMBER",
+        "VEHNO"
+      ],
+      "JKCOEFF": [
+        "REPLICATE"
+      ],
+      "JKWGT": [
+        "CASEID",
+        "CASENO"
+      ]
+    }
+  },
+  {
+    "question_id": 45,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What are the X and Y coordinates, and the species code, of the tree with tag ID 144",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Tree_Tags\": [\"Tree_Tag_ID\", \"Xcoord\", \"Ycoord\", \"SpCode\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Tree_Tags": [
+        "SpCode",
+        "Tree_Tag_ID",
+        "Xcoord",
+        "Ycoord"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Tree_Tags": [
+        "SpCode",
+        "Tree_Tag_ID",
+        "Xcoord",
+        "Ycoord"
+      ]
+    }
+  },
+  {
+    "question_id": 46,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What is the species code and diameter at breast height of the witness tree that is furthest from the marking stake? Exclude location ID 4 from the result.",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_WitnessTrees\": [\"Witness_SpCode\", \"Witness_stake\"], \"tlu_PlantSpecies\": [\"species\", \"SpeciesCode\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_WitnessTrees": [
+        "Witness_SpCode",
+        "Witness_stake"
+      ],
+      "tlu_PlantSpecies": [
+        "SpeciesCode",
+        "species"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_WitnessTrees": [
+        "Witness_SpCode",
+        "Witness_stake"
+      ],
+      "tlu_PlantSpecies": [
+        "SpeciesCode",
+        "species"
+      ]
+    }
+  },
+  {
+    "question_id": 47,
+    "db_id": "NYSED_SRC2022",
+    "question": "How many  elementary students in the male sub group were given the Science4 assessment in 2021 at FORTS FERRY SCHOOL?",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_ELP\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_ELP\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Levels\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Status\": [\"ENTITY_CD\", \"YEAR\"], \"Accountability_Status_by_Subgroup\": [\"ENTITY_CD\", \"YEAR",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 48,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "what is the average weight of all turtles?",
+    "raw_llm_output": "{\"schema_links\": {\"tblFieldDataMinnowTrapSurveys\": [\"Count\"], \"tblFieldDataTurtleMeasurements\": [\"Weight\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "Weight"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "Weight"
+      ]
+    }
+  },
+  {
+    "question_id": 49,
+    "db_id": "SBODemoUS-Reports",
+    "question": "How many queries are there in each category?",
+    "raw_llm_output": "{\"schema_links\": {\"OQCN\": [\"CategoryId\", \"CatName\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "OQCN": [
+        "CatName",
+        "CategoryId"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "OQCN": [
+        "CatName",
+        "CategoryId"
+      ]
+    }
+  },
+  {
+    "question_id": 50,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show the definition of habitats that have more than 40 invertebrate records.",
+    "raw_llm_output": "{\"schema_links\": {\"Breeding_Codes\": [\"Definition\"], \"Code\": [], \"HABITAT_CODES\": [\"Code\", \"Definition\"], \"INVERTEBRATES\": [\"Habitat\"], \"Paste_Errors\": [\"Location\"], \"Roadkill\": [\"Location\"], \"VERTEBRATES\": [\"Habitat\"], \"WILDLIFE_MASTERLIST\": [\"COMMON_NAME\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "Breeding_Codes": [
+        "Definition"
+      ],
+      "Code": [],
+      "HABITAT_CODES": [
+        "Code",
+        "Definition"
+      ],
+      "INVERTEBRATES": [
+        "Habitat"
+      ],
+      "Paste_Errors": [
+        "Location"
+      ],
+      "Roadkill": [
+        "Location"
+      ],
+      "VERTEBRATES": [
+        "Habitat"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "COMMON_NAME"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "Breeding_Codes": [
+        "Definition"
+      ],
+      "Code": [],
+      "HABITAT_CODES": [
+        "Code",
+        "Definition"
+      ],
+      "INVERTEBRATES": [
+        "Habitat"
+      ],
+      "Paste_Errors": [
+        "Location"
+      ],
+      "Roadkill": [
+        "Location"
+      ],
+      "VERTEBRATES": [
+        "Habitat"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "COMMON_NAME"
+      ]
+    }
+  },
+  {
+    "question_id": 51,
+    "db_id": "NYSED_SRC2022",
+    "question": "How many public school entities are in each accountability status in the year 2022?",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_EM_ELP\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_HS_ELP\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\"], \"Accountability_Levels\": [\"ENTITY_NAME\", \"YEAR\"], \"Accountability_Status\": [\"ENTITY_NAME\", \"YEAR\"], \"Accountability_Status_by_Subgroup\": [\"ENTITY_NAME\", \"YEAR\"], \"Annual_EM_ELA\": [\"ENTITY_NAME\", \"YEAR\"], \"Annual_EM_MATH\": [\"ENTITY_NAME\", \"YEAR\"], \"Annual_EM_SCIENCE\": [\"ENTITY_NAME\", \"YEAR\"], \"Annual_NYSAA\": [\"ENTITY_NAME\",",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 52,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "Show the average slope of macro habitat events with Upland hydrology",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_MacroHabitat\": [\"MacroHab\", \"Slope\"], \"tlu_Enumerations\": [\"Enum_Code\", \"Enum_Description\"], \"xref_Event_Contacts\": [\"Event_ID\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_MacroHabitat": [
+        "MacroHab",
+        "Slope"
+      ],
+      "tlu_Enumerations": [
+        "Enum_Code",
+        "Enum_Description"
+      ],
+      "xref_Event_Contacts": [
+        "Event_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_MacroHabitat": [
+        "MacroHab",
+        "Slope"
+      ],
+      "tlu_Enumerations": [
+        "Enum_Code",
+        "Enum_Description"
+      ],
+      "xref_Event_Contacts": [
+        "Event_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 53,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "Show the average snake weight and snout-to-vent length by sex.",
+    "raw_llm_output": "{\"schema_links\": {\"tblFieldDataMinnowTrapSurveys\": [\"Count\"], \"tblFieldDataSnakeDataCollection\": [\"Weight\", \"Sex\"], \"tblFieldDataTurtleMeasurements\": [\"Weight\"], \"tluCaptureMethod\": [\"CaptureMethod\", \"Sex\"], \"tluEggMassStages\": [\"StageCode\"], \"tluHabitat\": [\"Habitat\"], \"tluMicroHabitat\": [\"Habitat\"], \"tluSampleZone\": [\"SampleZone\"], \"tluStage\": [\"Stage\", \"Sex\"], \"tluSubstrate\": [\"Substrate\"], \"tluWeather\": [\"Weather\"], \"tluWindSpeed\": [\"WindCode\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "Sex",
+        "Weight"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "Weight"
+      ],
+      "tluCaptureMethod": [
+        "CaptureMethod",
+        "Sex"
+      ],
+      "tluEggMassStages": [
+        "StageCode"
+      ],
+      "tluHabitat": [
+        "Habitat"
+      ],
+      "tluMicroHabitat": [
+        "Habitat"
+      ],
+      "tluSampleZone": [
+        "SampleZone"
+      ],
+      "tluStage": [
+        "Sex",
+        "Stage"
+      ],
+      "tluSubstrate": [
+        "Substrate"
+      ],
+      "tluWeather": [
+        "Weather"
+      ],
+      "tluWindSpeed": [
+        "WindCode"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "Sex",
+        "Weight"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "Weight"
+      ],
+      "tluCaptureMethod": [
+        "CaptureMethod",
+        "Sex"
+      ],
+      "tluEggMassStages": [
+        "StageCode"
+      ],
+      "tluHabitat": [
+        "Habitat"
+      ],
+      "tluMicroHabitat": [
+        "Habitat"
+      ],
+      "tluSampleZone": [
+        "SampleZone"
+      ],
+      "tluStage": [
+        "Sex",
+        "Stage"
+      ],
+      "tluSubstrate": [
+        "Substrate"
+      ],
+      "tluWeather": [
+        "Weather"
+      ],
+      "tluWindSpeed": [
+        "WindCode"
+      ]
+    }
+  },
+  {
+    "question_id": 54,
+    "db_id": "NorthernPlainsFireManagement",
+    "question": "What is the distance between the highest and lowest X coordinate locations, and the distance between highest and lowest Y coordinate locations?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Deadwood\": [\"X_coord\", \"Y_coord\"], \"tbl_Events\": [\"Location_ID\"], \"tbl_Locations\": [\"X_Coord\", \"Y_Coord\"], \"tbl_Nests\": [], \"tbl_Overstory\": [], \"tbl_Saplings\": [], \"tbl_Seedlings\": [], \"tbl_Tree_Tags\": [\"Xcoord\"], \"tlu_Roads_and_Trails\": [\"ListedName\"], \"tlu_Slope_Shape\": [\"Shape\"], \"tlu_topo_position\": [\"TopoPosition\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Deadwood": [
+        "X_coord",
+        "Y_coord"
+      ],
+      "tbl_Events": [
+        "Location_ID"
+      ],
+      "tbl_Locations": [
+        "X_Coord",
+        "Y_Coord"
+      ],
+      "tbl_Nests": [],
+      "tbl_Overstory": [],
+      "tbl_Saplings": [],
+      "tbl_Seedlings": [],
+      "tbl_Tree_Tags": [
+        "Xcoord"
+      ],
+      "tlu_Roads_and_Trails": [
+        "ListedName"
+      ],
+      "tlu_Slope_Shape": [
+        "Shape"
+      ],
+      "tlu_topo_position": [
+        "TopoPosition"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Deadwood": [
+        "X_coord",
+        "Y_coord"
+      ],
+      "tbl_Events": [
+        "Location_ID"
+      ],
+      "tbl_Locations": [
+        "X_Coord",
+        "Y_Coord"
+      ],
+      "tbl_Nests": [],
+      "tbl_Overstory": [],
+      "tbl_Saplings": [],
+      "tbl_Seedlings": [],
+      "tbl_Tree_Tags": [
+        "Xcoord"
+      ],
+      "tlu_Roads_and_Trails": [
+        "ListedName"
+      ],
+      "tlu_Slope_Shape": [
+        "Shape"
+      ],
+      "tlu_topo_position": [
+        "TopoPosition"
+      ]
+    }
+  },
+  {
+    "question_id": 55,
+    "db_id": "NTSB",
+    "question": "Display a count of all vehicles by glazing (glass) impact damage category",
+    "raw_llm_output": "{\"schema_links\": {\"GLAZING\": [\"GLAZTYPE\", \"GLAZPRE\"], \"TIREPLAC\": [\"GVWR\", \"GAWRFRONT\", \"GAWRREAR\"], \"VEHSPEC\": [\"WHEELBASE\", \"OVERHANG_FRT\", \"OVERHANG_REAR\"], \"TIRE\": [\"TIRELOC\"], \"EDRPOSTCRASH\": [\"VEDRANK\"], \"EDRREST\": [\"VEDRANK\"], \"EDRSUMM\": [\"EDRSUMMNO\"], \"EDRPOSTCRASH\": [\"VEDRANK\"], \"EDRREST\": [\"VEDRANK\"], \"EDRPOSTCRASH\": [\"VEDRANK\"], \"EDRREST\": [\"VEDRANK\"], \"EDRPOSTCRASH\": [\"VEDRANK\"], \"EDRREST\": [\"VEDRANK\"], \"EDRPOSTCRASH\": [\"VEDRANK\"], \"EDRREST\": [\"VEDRANK\"], \"EDRPOSTCRASH\": [\"VEDRANK\"], \"EDRREST\": [\"VEDRANK\"], \"EDRPOSTCRASH\": [\"VEDRANK\"], \"EDRREST\": [\"VEDRANK\"], \"EDRPOSTCRASH\": [\"VEDRANK\"], \"",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 56,
+    "db_id": "NYSED_SRC2022",
+    "question": "How many board of cooperative educational services are there?",
+    "raw_llm_output": "{\"schema_links\": {\"BOCES_and_N/RC\": []}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "BOCES_and_N/RC": []
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "BOCES_and_N/RC": []
+    }
+  },
+  {
+    "question_id": 57,
+    "db_id": "SBODemoUS-Business Partners",
+    "question": "Display the payment code and tax code for current business partners whos closing date procedure number is lower than 35",
+    "raw_llm_output": "{\"schema_links\": {\"OCPN\": [\"CpnNo\", \"TargetGrp\", \"Owner\", \"CreateDate\", \"UpdateDate\"], \"OCLA\": [\"statusID\"], \"OEGP\": [\"EmlGrpCode\"], \"OTER\": [\"territryID\"], \"OTGG\": [\"TargetCode\"], \"OBPP\": [\"PrioCode\", \"PrioDesc\"], \"OCRD\": [\"CardCode\", \"CardName\", \"CardType\", \"GroupCode\", \"CntctPrsn\", \"Currency\", \"RateDifAct\", \"BalanceSys\", \"BalanceFC\", \"Protected\"], \"OCRW\": [\"CardCode\"], \"TGG1\": [\"CardCode\", \"CardName\"], \"OCOG\": [\"GroupCode\"], \"OCLS\": [\"Code\"], \"ACR1\": [\"Address\", \"CardCode\"], \"ACRD\": [\"CardCode\", \"CardName\", \"CardType\", \"GroupCode\", \"CntctPrsn\", \"Currency\", \"RateDifAct\", \"BalanceSys\", \"BalanceFC\", \"Protected\"], \"ACR2\": [\"CardCode\", \"LineNum\"], \"OCQG\": [\"GroupCode\"], \"USR6\": [\"DigCrtPath\"], \"CRD1",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 58,
+    "db_id": "ATBI",
+    "question": "Which tree species were recorded as mature overstory but not as saplings? Include the species name and common name.",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Nests\": [\"SpCode\"], \"tbl_Overstory\": [\"SpCode\", \"DBH\"], \"tbl_Saplings\": [\"spcode\"], \"tbl_Seedlings\": [\"SpCode\"], \"tbl_Tree_Tags\": [\"SpCode\"], \"tlu_PlantSpecies\": [\"genus\", \"species\", \"SpeciesCode\", \"CommonName\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Nests": [
+        "SpCode"
+      ],
+      "tbl_Overstory": [
+        "DBH",
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "spcode"
+      ],
+      "tbl_Seedlings": [
+        "SpCode"
+      ],
+      "tbl_Tree_Tags": [
+        "SpCode"
+      ],
+      "tlu_PlantSpecies": [
+        "CommonName",
+        "SpeciesCode",
+        "genus",
+        "species"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Nests": [
+        "SpCode"
+      ],
+      "tbl_Overstory": [
+        "DBH",
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "spcode"
+      ],
+      "tbl_Seedlings": [
+        "SpCode"
+      ],
+      "tbl_Tree_Tags": [
+        "SpCode"
+      ],
+      "tlu_PlantSpecies": [
+        "CommonName",
+        "SpeciesCode",
+        "genus",
+        "species"
+      ]
+    }
+  },
+  {
+    "question_id": 59,
+    "db_id": "NTSB",
+    "question": "What is the highest vehicle-to-object collision speed difference recorded? This would equivalent to the speed of the vehicle if it struck a fixed stationary obstacle. 999 indicates an unknown value.",
+    "raw_llm_output": "{\"schema_links\": {\"TIREPLAC\": [\"RECFRONT1\", \"RECFRPRESS1\", \"RECRRPRESS1\", \"RECFRONT2\", \"RECFRPRESS2\", \"RECRRPRESS2\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "TIREPLAC": [
+        "RECFRONT1",
+        "RECFRONT2",
+        "RECFRPRESS1",
+        "RECFRPRESS2",
+        "RECRRPRESS1",
+        "RECRRPRESS2"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "TIREPLAC": [
+        "RECFRONT1",
+        "RECFRONT2",
+        "RECFRPRESS1",
+        "RECFRPRESS2",
+        "RECRRPRESS1",
+        "RECRRPRESS2"
+      ]
+    }
+  },
+  {
+    "question_id": 60,
+    "db_id": "PacificIslandLandbirds",
+    "question": "what are the common names and alternate names for birds of the family Laridae?",
+    "raw_llm_output": "{\"schema_links\": {\"tlu_Species\": [\"Family\", \"Common_Name\", \"Alternate_Name\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tlu_Species": [
+        "Alternate_Name",
+        "Common_Name",
+        "Family"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tlu_Species": [
+        "Alternate_Name",
+        "Common_Name",
+        "Family"
+      ]
+    }
+  },
+  {
+    "question_id": 61,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "what is the highest snake snout-to-vent length recorded?",
+    "raw_llm_output": "{\"schema_links\": {\"tblFieldDataMinnowTrapSurveys\": [\"Count\"], \"tblFieldDataTurtleMeasurements\": [\"Carapace_Length\", \"Plastron_Length\", \"Carapace_Width\", \"Plastron_Width\", \"Weight\"], \"tblFieldDataSnakeDataCollection\": [\"Weight\"], \"tluHabitat\": [\"Habitat\"], \"tluSubstrate\": [\"Substrate\"], \"tluWindSpeed\": [\"WindCode\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "Carapace_Length",
+        "Carapace_Width",
+        "Plastron_Length",
+        "Plastron_Width",
+        "Weight"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "Weight"
+      ],
+      "tluHabitat": [
+        "Habitat"
+      ],
+      "tluSubstrate": [
+        "Substrate"
+      ],
+      "tluWindSpeed": [
+        "WindCode"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tblFieldDataMinnowTrapSurveys": [
+        "Count"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "Carapace_Length",
+        "Carapace_Width",
+        "Plastron_Length",
+        "Plastron_Width",
+        "Weight"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "Weight"
+      ],
+      "tluHabitat": [
+        "Habitat"
+      ],
+      "tluSubstrate": [
+        "Substrate"
+      ],
+      "tluWindSpeed": [
+        "WindCode"
+      ]
+    }
+  },
+  {
+    "question_id": 62,
+    "db_id": "SBODemoUS-Service",
+    "question": "what is the business partner shipping and billing address and email for the customer named 'Aquent Systems'. Display only one row per unique result.",
+    "raw_llm_output": "{\"schema_links\": {\"OINS\": [\"customer\", \"custmrName\"], \"OSCL\": [\"customer\", \"custmrName\", \"contctCode\", \"manufSN\", \"internalSN\", \"contractID\"], \"ASCL\": [\"customer\", \"custmrName\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "OINS": [
+        "custmrName",
+        "customer"
+      ],
+      "OSCL": [
+        "contctCode",
+        "contractID",
+        "custmrName",
+        "customer",
+        "internalSN",
+        "manufSN"
+      ],
+      "ASCL": [
+        "custmrName",
+        "customer"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "OINS": [
+        "custmrName",
+        "customer"
+      ],
+      "OSCL": [
+        "contctCode",
+        "contractID",
+        "custmrName",
+        "customer",
+        "internalSN",
+        "manufSN"
+      ],
+      "ASCL": [
+        "custmrName",
+        "customer"
+      ]
+    }
+  },
+  {
+    "question_id": 63,
+    "db_id": "PacificIslandLandbirds",
+    "question": "How many observations were made on days when there were no clouds in the sky?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Event_Details\": [\"Cloud\"], \"tbl_Plot\": [\"Stream\"], \"xref_Event_Contacts\": [\"Contact_Role\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Event_Details": [
+        "Cloud"
+      ],
+      "tbl_Plot": [
+        "Stream"
+      ],
+      "xref_Event_Contacts": [
+        "Contact_Role"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Event_Details": [
+        "Cloud"
+      ],
+      "tbl_Plot": [
+        "Stream"
+      ],
+      "xref_Event_Contacts": [
+        "Contact_Role"
+      ]
+    }
+  },
+  {
+    "question_id": 64,
+    "db_id": "NYSED_SRC2022",
+    "question": "What is the average public high school entity chronic absenteeism rate by student sub group in 2021? Do not include rows where the rate is 's'.",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_ELP\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_ELP\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Levels\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Status\": [\"ENTITY_CD\", \"YEAR\"], \"Accountability_Status_by_Subgroup\": [\"ENTITY_CD\", \"YEAR",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 65,
+    "db_id": "NTSB",
+    "question": "What years does this data span?",
+    "raw_llm_output": "{\"schema_links\": {\"CRASH\": [\"CASEYEAR\"], \"EDRPOSTCRASH\": [\"CASEYEAR\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "CRASH": [
+        "CASEYEAR"
+      ],
+      "EDRPOSTCRASH": [
+        "CASEYEAR"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "CRASH": [
+        "CASEYEAR"
+      ],
+      "EDRPOSTCRASH": [
+        "CASEYEAR"
+      ]
+    }
+  },
+  {
+    "question_id": 66,
+    "db_id": "ASIS_20161108_HerpInv_Database",
+    "question": "What are the location IDs of locations that have covers made out of wood? Only include one row per location ID.",
+    "raw_llm_output": "{\"schema_links\": {\"tblFieldDataAmphibianCallCounts\": [\"LocationID\"], \"tblFieldDataCoverBoard\": [\"LocationID\"], \"tblFieldDataGreenCardObservations\": [\"LocationID\"], \"tblFieldDataMinnowTrapSurveys\": [\"LocationID\"], \"tblFieldDataSnakeDataCollection\": [\"LocationID\"], \"tblFieldDataTimeConstrainedSearches\": [\"LocationID\"], \"tblFieldDataTurtleMeasurements\": [\"LocationID\"], \"tblFieldDataTurtleTrapSurveys\": [\"LocationID\"], \"tblFieldDataWaterProperties\": [\"LocationID\"], \"tblLocations\": [\"LocationID\"], \"tblLocationsPoints\": [\"LocationID\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tblFieldDataAmphibianCallCounts": [
+        "LocationID"
+      ],
+      "tblFieldDataCoverBoard": [
+        "LocationID"
+      ],
+      "tblFieldDataGreenCardObservations": [
+        "LocationID"
+      ],
+      "tblFieldDataMinnowTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "LocationID"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataWaterProperties": [
+        "LocationID"
+      ],
+      "tblLocations": [
+        "LocationID"
+      ],
+      "tblLocationsPoints": [
+        "LocationID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tblFieldDataAmphibianCallCounts": [
+        "LocationID"
+      ],
+      "tblFieldDataCoverBoard": [
+        "LocationID"
+      ],
+      "tblFieldDataGreenCardObservations": [
+        "LocationID"
+      ],
+      "tblFieldDataMinnowTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataSnakeDataCollection": [
+        "LocationID"
+      ],
+      "tblFieldDataTimeConstrainedSearches": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleMeasurements": [
+        "LocationID"
+      ],
+      "tblFieldDataTurtleTrapSurveys": [
+        "LocationID"
+      ],
+      "tblFieldDataWaterProperties": [
+        "LocationID"
+      ],
+      "tblLocations": [
+        "LocationID"
+      ],
+      "tblLocationsPoints": [
+        "LocationID"
+      ]
+    }
+  },
+  {
+    "question_id": 67,
+    "db_id": "NTSB",
+    "question": "How many injuries were caused by an unknown energy source? The lookup code unknown is 999.",
+    "raw_llm_output": "{\"schema_links\": {\"INJURY\": [\"INJNO\", \"AIS\", \"EMSCARE\": [\"EMSNO\", \"EMSTYPE\", \"EMSCARE\"]: [\"EMSCARE\", \"NOTIFIED\", \"SCENEARR\", \"SCENEDEP\"], \"EDRPOSTCRASH\": [\"EDREVENTNO\"], \"EDRREST\": [\"EDREVENTNO\"], \"FIRE\": [\"FIRE\", \"FIREORGIN\"], \"INTEGRITY\": [\"INTEGRITY\"], \"EMSCARE\": [\"EMSCARE\", \"NOTIFIED\", \"SCENEARR\", \"SCENEDEP\", \"EMSTYPE\"], \"EDRPOSTCRASH\": [\"EDREVENTNO\"], \"EDRREST\": [\"EDREVENTNO\"], \"FIRE\": [\"FIRE\", \"FIREORGIN\"], \"INTEGRITY\": [\"INTEGRITY\"]}}",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 68,
+    "db_id": "NYSED_SRC2022",
+    "question": "In 2022, How many students in either the male or the female subgroup at Brocton Middle High School attended an out of state, four-year postsecondary institution?",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_ELP\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_ELP\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Levels\": [\"ENTITY_CD\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Status\": [\"ENTITY_CD\", \"YEAR\"], \"Accountability_Status_by_Subgroup\": [\"ENTITY_CD\", \"YEAR",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 69,
+    "db_id": "ATBI",
+    "question": "Are there any tree species that have not been observed within nested subplots? What are their common names?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Nests\": [\"SpCode\"], \"tbl_Overstory\": [\"SpCode\"], \"tbl_Saplings\": [\"spcode\"], \"tbl_Seedlings\": [\"SpCode\"], \"tbl_Tree_Tags\": [\"SpCode\"], \"tlu_PlantSpecies\": [\"genus\", \"SpeciesCode\", \"CommonName\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Nests": [
+        "SpCode"
+      ],
+      "tbl_Overstory": [
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "spcode"
+      ],
+      "tbl_Seedlings": [
+        "SpCode"
+      ],
+      "tbl_Tree_Tags": [
+        "SpCode"
+      ],
+      "tlu_PlantSpecies": [
+        "CommonName",
+        "SpeciesCode",
+        "genus"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Nests": [
+        "SpCode"
+      ],
+      "tbl_Overstory": [
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "spcode"
+      ],
+      "tbl_Seedlings": [
+        "SpCode"
+      ],
+      "tbl_Tree_Tags": [
+        "SpCode"
+      ],
+      "tlu_PlantSpecies": [
+        "CommonName",
+        "SpeciesCode",
+        "genus"
+      ]
+    }
+  },
+  {
+    "question_id": 70,
+    "db_id": "CratersWildlifeObservations",
+    "question": "How many vertebrate observations were made of the Mammal class?",
+    "raw_llm_output": "{\"schema_links\": {\"Class\": [\"Class\"], \"VERTEBRATES\": [\"CLASS\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "Class": [
+        "Class"
+      ],
+      "VERTEBRATES": [
+        "CLASS"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "Class": [
+        "Class"
+      ],
+      "VERTEBRATES": [
+        "CLASS"
+      ]
+    }
+  },
+  {
+    "question_id": 71,
+    "db_id": "ATBI",
+    "question": "How many events observed at least some stage of decay?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Deadwood\": [\"Event_ID\"], \"tbl_Events\": [\"Event_ID\", \"Location_ID\"], \"tbl_Nests\": [\"Event_ID\"], \"tbl_Overstory\": [\"Event_ID\"], \"tbl_Saplings\": [\"Event_ID\"], \"tbl_Seedlings\": [\"Event_ID\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Deadwood": [
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_ID",
+        "Location_ID"
+      ],
+      "tbl_Nests": [
+        "Event_ID"
+      ],
+      "tbl_Overstory": [
+        "Event_ID"
+      ],
+      "tbl_Saplings": [
+        "Event_ID"
+      ],
+      "tbl_Seedlings": [
+        "Event_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Deadwood": [
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_ID",
+        "Location_ID"
+      ],
+      "tbl_Nests": [
+        "Event_ID"
+      ],
+      "tbl_Overstory": [
+        "Event_ID"
+      ],
+      "tbl_Saplings": [
+        "Event_ID"
+      ],
+      "tbl_Seedlings": [
+        "Event_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 72,
+    "db_id": "NTSB",
+    "question": "How many vehicle occupants did not wear a seatbelt even though there was one available? The codes that correspond to no use are 0 and 1. The codes that correspond to a belt being available are 2, 3, 4, 5, 6, 7 and 8.",
+    "raw_llm_output": "{\"schema_links\": {\"CHILDSEAT\": [\"OCCNO\", \"BELTAVAIL\"], \"FIRE\": [\"CASEWGT\"], \"INTEGRITY\": [\"CASEWGT\"], \"EDRPOSTCRASH\": [\"CASEWGT\"], \"SEAT\": [\"OCCNO\", \"BELTAVAIL\"], \"TIREPLAC\": [\"CASEWGT\"], \"VEHSPEC\": [\"CASEWGT\"], \"AVOID\": [\"CASEWGT\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "CHILDSEAT": [
+        "BELTAVAIL",
+        "OCCNO"
+      ],
+      "FIRE": [
+        "CASEWGT"
+      ],
+      "INTEGRITY": [
+        "CASEWGT"
+      ],
+      "EDRPOSTCRASH": [
+        "CASEWGT"
+      ],
+      "SEAT": [
+        "BELTAVAIL",
+        "OCCNO"
+      ],
+      "TIREPLAC": [
+        "CASEWGT"
+      ],
+      "VEHSPEC": [
+        "CASEWGT"
+      ],
+      "AVOID": [
+        "CASEWGT"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "CHILDSEAT": [
+        "BELTAVAIL",
+        "OCCNO"
+      ],
+      "FIRE": [
+        "CASEWGT"
+      ],
+      "INTEGRITY": [
+        "CASEWGT"
+      ],
+      "EDRPOSTCRASH": [
+        "CASEWGT"
+      ],
+      "SEAT": [
+        "BELTAVAIL",
+        "OCCNO"
+      ],
+      "TIREPLAC": [
+        "CASEWGT"
+      ],
+      "VEHSPEC": [
+        "CASEWGT"
+      ],
+      "AVOID": [
+        "CASEWGT"
+      ]
+    }
+  },
+  {
+    "question_id": 73,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What is the deciduous, shrub, herb, debris, litter, ground, and rock coverage of micro habitatis with a Flowering Phenology and a cover percentage greater than 90",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_MacroHabitat\": [\"MacroHab\", \"MicroHab\"], \"tbl_MicroHabitat\": [\"LightIndex\", \"Evergreen\", \"Shrub\", \"Herb\", \"Debris\", \"Litter\", \"Ground\", \"Rock\", \"VegHeight\", \"CoverClass\", \"Phenology\", \"CoverPercent\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_MacroHabitat": [
+        "MacroHab",
+        "MicroHab"
+      ],
+      "tbl_MicroHabitat": [
+        "CoverClass",
+        "CoverPercent",
+        "Debris",
+        "Evergreen",
+        "Ground",
+        "Herb",
+        "LightIndex",
+        "Litter",
+        "Phenology",
+        "Rock",
+        "Shrub",
+        "VegHeight"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_MacroHabitat": [
+        "MacroHab",
+        "MicroHab"
+      ],
+      "tbl_MicroHabitat": [
+        "CoverClass",
+        "CoverPercent",
+        "Debris",
+        "Evergreen",
+        "Ground",
+        "Herb",
+        "LightIndex",
+        "Litter",
+        "Phenology",
+        "Rock",
+        "Shrub",
+        "VegHeight"
+      ]
+    }
+  },
+  {
+    "question_id": 74,
+    "db_id": "NYSED_SRC2022",
+    "question": "For the 2022 subgroup 'All Students' at Oneida Senior High School, what is the total graduate count, the percent of graduates who enrolled in a new york state public two-year postsecondary institution, and the percent of graduates who enrolled in a new york state public four-year postsecondary institution?",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_ELP\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_ELP\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Levels\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Status\": [\"ENTITY_NAME\", \"YEAR\"], \"Accountability_Status_by_Subgroup\": [\"ENTITY_NAME\", \"YEAR",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 75,
+    "db_id": "NYSED_SRC2022",
+    "question": "Show the number of teachers, number of inexperienced teaches, and percentage of inexperienced teaches at sheridan prep academy in 2021.",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_EM_ELP\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_HS_ELP\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_CD\", \"YEAR\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_CD\", \"YEAR\"], \"Accountability_Levels\": [\"ENTITY_CD\", \"YEAR\"], \"Accountability_Status\": [\"ENTITY_CD\", \"YEAR\"], \"Accountability_Status_by_Subgroup\": [\"ENTITY_CD\", \"YEAR\"], \"Annual_EM_ELA\": [\"ENTITY_CD\", \"YEAR\"], \"Annual_EM_MATH\": [\"ENTITY_CD\", \"YEAR\"], \"Annual_EM_SCIENCE\": [\"ENTITY_CD\", \"YEAR\"], \"Annual_NYSAA\": [\"ENTITY_CD\",",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 76,
+    "db_id": "ATBI",
+    "question": "What is the quad name for the location with a topographic position of 7?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Locations\": [\"Topo_Position\", \"QuadName\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Locations": [
+        "QuadName",
+        "Topo_Position"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Locations": [
+        "QuadName",
+        "Topo_Position"
+      ]
+    }
+  },
+  {
+    "question_id": 77,
+    "db_id": "PacificIslandLandbirds",
+    "question": "Show all of the zip codes for the city of Hilo.",
+    "raw_llm_output": "{\"schema_links\": {\"tlu_Contacts\": [\"City\", \"Zip_Code\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tlu_Contacts": [
+        "City",
+        "Zip_Code"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tlu_Contacts": [
+        "City",
+        "Zip_Code"
+      ]
+    }
+  },
+  {
+    "question_id": 78,
+    "db_id": "NTSB",
+    "question": "Show the number of vehicles in each intrusion magnitude category",
+    "raw_llm_output": "{\"schema_links\": {\"CRASH\": [\"CATEGORY\"], \"EDRPOSTCRASH\": [\"CATEGORY\"], \"FIRE\": [\"CATEGORY\"], \"INTERIOR\": [\"CATEGORY\"], \"INJURY\": [\"CATEGORY\"], \"ICS\": [\"CATEGORY\"], \"LOCALIZER\": [\"CATEGORY\"], \"EMSCARE\": [\"CATEGORY\"], \"GLAZING\": [\"CATEGORY\"], \"OCCONTACT\": [\"CATEGORY\"], \"ADAPT\": [\"CATEGORY\"], \"PRE_FHE\": [\"CATEGORY\"], \"INTRUSION\": [\"CATEGORY\"], \"VEHSPEC\": [\"CATEGORY\"], \"EDREVENT\": [\"CATEGORY\"], \"VPICDECODE\": [\"CATEGORY\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "CRASH": [
+        "CATEGORY"
+      ],
+      "EDRPOSTCRASH": [
+        "CATEGORY"
+      ],
+      "FIRE": [
+        "CATEGORY"
+      ],
+      "INTERIOR": [
+        "CATEGORY"
+      ],
+      "INJURY": [
+        "CATEGORY"
+      ],
+      "ICS": [
+        "CATEGORY"
+      ],
+      "LOCALIZER": [
+        "CATEGORY"
+      ],
+      "EMSCARE": [
+        "CATEGORY"
+      ],
+      "GLAZING": [
+        "CATEGORY"
+      ],
+      "OCCONTACT": [
+        "CATEGORY"
+      ],
+      "ADAPT": [
+        "CATEGORY"
+      ],
+      "PRE_FHE": [
+        "CATEGORY"
+      ],
+      "INTRUSION": [
+        "CATEGORY"
+      ],
+      "VEHSPEC": [
+        "CATEGORY"
+      ],
+      "EDREVENT": [
+        "CATEGORY"
+      ],
+      "VPICDECODE": [
+        "CATEGORY"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "CRASH": [
+        "CATEGORY"
+      ],
+      "EDRPOSTCRASH": [
+        "CATEGORY"
+      ],
+      "FIRE": [
+        "CATEGORY"
+      ],
+      "INTERIOR": [
+        "CATEGORY"
+      ],
+      "INJURY": [
+        "CATEGORY"
+      ],
+      "ICS": [
+        "CATEGORY"
+      ],
+      "LOCALIZER": [
+        "CATEGORY"
+      ],
+      "EMSCARE": [
+        "CATEGORY"
+      ],
+      "GLAZING": [
+        "CATEGORY"
+      ],
+      "OCCONTACT": [
+        "CATEGORY"
+      ],
+      "ADAPT": [
+        "CATEGORY"
+      ],
+      "PRE_FHE": [
+        "CATEGORY"
+      ],
+      "INTRUSION": [
+        "CATEGORY"
+      ],
+      "VEHSPEC": [
+        "CATEGORY"
+      ],
+      "EDREVENT": [
+        "CATEGORY"
+      ],
+      "VPICDECODE": [
+        "CATEGORY"
+      ]
+    }
+  },
+  {
+    "question_id": 79,
+    "db_id": "NYSED_SRC2022",
+    "question": "What is the average percantage of inexperienced teachers for the five school districts with the highest average? Include the district name in the result.",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_CD\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_CD\"], \"ACC_EM_ELP\": [\"ENTITY_CD\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_CD\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_CD\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_CD\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_CD\"], \"ACC_HS_ELP\": [\"ENTITY_CD\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_CD\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_CD\"], \"Accountability_Levels\": [\"ENTITY_CD\"], \"Accountability_Status\": [\"ENTITY_CD\"], \"Accountability_Status_by_Subgroup\": [\"ENTITY_CD\"], \"Annual_EM_ELA\": [\"ENTITY_CD\"], \"Annual_EM_MATH\": [\"ENTITY_CD\"], \"Annual_EM_SCIENCE\": [\"ENTITY_CD\"], \"Annual_NYSAA\": [\"ENTITY_CD\"], \"Annual_NYSESLAT\": [\"ENTITY_CD\"], \"Annual_Regents_Exams\": [\"ENTITY_CD\"], \"BOCES_and_N/RC\": [\"ENTITY_CD\", \"DISTRICT_NAME\"], \"Expenditures_per_Pupil\":",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 80,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "How many locations were a randomly generated plot that was found to have an infestation?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Locations\": [\"Random_Selected\", \"Species\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Locations": [
+        "Random_Selected",
+        "Species"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Locations": [
+        "Random_Selected",
+        "Species"
+      ]
+    }
+  },
+  {
+    "question_id": 81,
+    "db_id": "SBODemoUS-Finance",
+    "question": "Show the account name, the average monthly budget debit, and average monthly budget credit totals for general ledger accounts with the words 'Travel Expense' in their account name.",
+    "raw_llm_output": ", AcctDtn, TransId, OrdDprAct, SpDprAct, SpBalAct, OrdBalAct, OrdDprAmt, SpDprAmt, RevResAct, RevResClr, RevReserve, AssetClass, CancelId\nODPM: Code, Descr, DprMeth, DprTo, Rounding, InclSalv, SalvPerc, PerAcq, PerSubAcq, PerRet, AcqPRTyp, SubPRTyp, RetPRTyp, PerDpRev, ValidFrom, ValidTo, sCalcMeth, sPercent, dBase, dPercent, dFactor, dAltDprTyp, maDecBase, spMeth, spConcPer, spMaxPerc, spAdDpr, spAlDpr, PoolID, DataSource, UserSign, LogInstanc, CreateDate, UserSign2, UpdateDate, DprPer, PerFactor, spMaxAmnt, spMaxFlag, CalcBase, DeprEndLFY, AccuPriorP, DeltaCoeff, MaxDepr, FactorFFY, SnapshotId, PerTranSou, PerTranTar, TranSPRTyp, Tran",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 82,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "What is the job title code of the employee with the last name  Chan?",
+    "raw_llm_output": "{\"schema_links\": {\"AHEM\": [\"lastName\", \"firstName\", \"jobTitle\"], \"OHEM\": [\"lastName\", \"firstName\", \"jobTitle\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "AHEM": [
+        "firstName",
+        "jobTitle",
+        "lastName"
+      ],
+      "OHEM": [
+        "firstName",
+        "jobTitle",
+        "lastName"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "AHEM": [
+        "firstName",
+        "jobTitle",
+        "lastName"
+      ],
+      "OHEM": [
+        "firstName",
+        "jobTitle",
+        "lastName"
+      ]
+    }
+  },
+  {
+    "question_id": 83,
+    "db_id": "NTSB",
+    "question": "Show the first recommended front and rear tire sizes for all of the Subaru WRXs in the dataset.",
+    "raw_llm_output": "{\"schema_links\": {\"TIRE\": [\"TIRELOC\", \"TIREMODEL\", \"TIRESIZE\"], \"VEHNO\": []}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "TIRE": [
+        "TIRELOC",
+        "TIREMODEL",
+        "TIRESIZE"
+      ],
+      "VEHNO": []
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "TIRE": [
+        "TIRELOC",
+        "TIREMODEL",
+        "TIRESIZE"
+      ],
+      "VEHNO": []
+    }
+  },
+  {
+    "question_id": 84,
+    "db_id": "NYSED_SRC2022",
+    "question": "What is the overall acountability status for each school type and student subgroup in 2021 for the entity named 'albany city SD'?",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_ELP\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_NAME\", \"YEAR\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_ELP\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Levels\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Status\": [\"ENTITY_NAME\", \"YEAR\", \"OVERALL_STATUS\", \"SCHOOL_TYPE\", \"SUBGROUP_NAME",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 85,
+    "db_id": "SBODemoUS-Inventory and Production",
+    "question": "What is the number of commited items, the price-per-item, and the total price of the commited items for the item called 'Memory Chip?",
+    "raw_llm_output": "{\"schema_links\": {\"ITM10\": [\"ItemCode\"], \"ITL1\": [\"ItemCode\", \"Quantity\"], \"OBTQ\": [\"ItemCode\"], \"OITL\": [\"ItemCode\"], \"OITM\": [\"ItemCode\", \"Price\"], \"OPLN\": [\"ListNum\", \"ListName\", \"BASE_NUM\", \"Factor\"], \"OUGP\": [\"UgpEntry\", \"UgpCode\"], \"AWOR\": [\"DocEntry\", \"DocNum\", \"Series\", \"ItemCode\"], \"AWO1\": [\"DocEntry\", \"LineNum\", \"ItemCode\"], \"OITW\": [\"ItemCode\"], \"OIMT\": [\"ValuatType\", \"TransType\", \"BaseAbsEnt\", \"BaseCurr\", \"Currency\"], \"IMT1\": [\"ItemCode\", \"PriceList\", \"Price\"], \"ITM12\": [\"ItemCode\"], \"OPLN\": [\"ListNum\", \"ListName\", \"BASE_NUM\", \"Factor\"], \"OUGP\": [\"UgpEntry\", \"UgpCode\"], \"AWOR\": [\"DocEntry\", \"DocNum\", \"Series\", \"ItemCode\"], \"AWO1\": [\"DocEntry\", \"LineNum\", \"",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 86,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What are the First names, last names, and position titles of contacts who uploaded an event that started in August of 2021? Include only one row per contact",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Event_Details\": [\"Event_ID\"], \"tbl_Events\": [\"Event_ID\", \"Start_Date\"], \"tbl_MacroHabitat\": [\"Event_ID\"], \"tbl_MicroHabitat\": [\"Event_ID\"], \"tlu_Contacts\": [\"Contact_ID\", \"Last_Name\", \"First_Name\", \"Position_Title\"], \"xref_Event_Contacts\": [\"Event_ID\", \"Contact_ID\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Event_Details": [
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_ID",
+        "Start_Date"
+      ],
+      "tbl_MacroHabitat": [
+        "Event_ID"
+      ],
+      "tbl_MicroHabitat": [
+        "Event_ID"
+      ],
+      "tlu_Contacts": [
+        "Contact_ID",
+        "First_Name",
+        "Last_Name",
+        "Position_Title"
+      ],
+      "xref_Event_Contacts": [
+        "Contact_ID",
+        "Event_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Event_Details": [
+        "Event_ID"
+      ],
+      "tbl_Events": [
+        "Event_ID",
+        "Start_Date"
+      ],
+      "tbl_MacroHabitat": [
+        "Event_ID"
+      ],
+      "tbl_MicroHabitat": [
+        "Event_ID"
+      ],
+      "tlu_Contacts": [
+        "Contact_ID",
+        "First_Name",
+        "Last_Name",
+        "Position_Title"
+      ],
+      "xref_Event_Contacts": [
+        "Contact_ID",
+        "Event_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 87,
+    "db_id": "SBODemoUS-Inventory and Production",
+    "question": "What is the average volume of items in the 'Items' Item group?",
+    "raw_llm_output": "{\"schema_links\": {\"ITM10\": [\"ItemCode\"], \"ITL1\": [\"ItemCode\"], \"OBTQ\": [\"ItemCode\"], \"OITL\": [\"ItemCode\"], \"ITM3\": [\"ItemCode\"], \"OIMT\": [\"ValuatType\", \"TransType\", \"BaseType\", \"TemplateId\"], \"IMT1\": [\"ValuatType\", \"TransType\", \"BaseType\"], \"ITM12\": [\"ItemCode\"], \"OIVL\": [\"TransType\"], \"OITM\": [\"ItemCode\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "ITM10": [
+        "ItemCode"
+      ],
+      "ITL1": [
+        "ItemCode"
+      ],
+      "OBTQ": [
+        "ItemCode"
+      ],
+      "OITL": [
+        "ItemCode"
+      ],
+      "ITM3": [
+        "ItemCode"
+      ],
+      "OIMT": [
+        "BaseType",
+        "TemplateId",
+        "TransType",
+        "ValuatType"
+      ],
+      "IMT1": [
+        "BaseType",
+        "TransType",
+        "ValuatType"
+      ],
+      "ITM12": [
+        "ItemCode"
+      ],
+      "OIVL": [
+        "TransType"
+      ],
+      "OITM": [
+        "ItemCode"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "ITM10": [
+        "ItemCode"
+      ],
+      "ITL1": [
+        "ItemCode"
+      ],
+      "OBTQ": [
+        "ItemCode"
+      ],
+      "OITL": [
+        "ItemCode"
+      ],
+      "ITM3": [
+        "ItemCode"
+      ],
+      "OIMT": [
+        "BaseType",
+        "TemplateId",
+        "TransType",
+        "ValuatType"
+      ],
+      "IMT1": [
+        "BaseType",
+        "TransType",
+        "ValuatType"
+      ],
+      "ITM12": [
+        "ItemCode"
+      ],
+      "OIVL": [
+        "TransType"
+      ],
+      "OITM": [
+        "ItemCode"
+      ]
+    }
+  },
+  {
+    "question_id": 88,
+    "db_id": "ATBI",
+    "question": "What is the decay stage description for the decay stage associated with the shortest recorded length?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Deadwood\": [\"Decay\", \"Length\"], \"tlu_DecayStage\": [\"DecayStage_ID\", \"DecayStage_Descr\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Deadwood": [
+        "Decay",
+        "Length"
+      ],
+      "tlu_DecayStage": [
+        "DecayStage_Descr",
+        "DecayStage_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Deadwood": [
+        "Decay",
+        "Length"
+      ],
+      "tlu_DecayStage": [
+        "DecayStage_Descr",
+        "DecayStage_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 89,
+    "db_id": "SBODemoUS-Business Partners",
+    "question": "Make a contact roster that includes the name, address, cell phone number, and email address of all persons currently in either a CEO or COO position.",
+    "raw_llm_output": "{\"schema_links\": {\"OCLG\": [\"ContactPer\", \"Address\", \"Tel\", \"E_Mail\"], \"ACPR\": [\"Name\", \"Position\", \"Address\", \"Tel\", \"E_Mail\"], \"OCPR\": [\"Name\", \"Position\", \"Address\", \"Tel\", \"E_Mail\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "OCLG": [
+        "Address",
+        "ContactPer",
+        "E_Mail",
+        "Tel"
+      ],
+      "ACPR": [
+        "Address",
+        "E_Mail",
+        "Name",
+        "Position",
+        "Tel"
+      ],
+      "OCPR": [
+        "Address",
+        "E_Mail",
+        "Name",
+        "Position",
+        "Tel"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "OCLG": [
+        "Address",
+        "ContactPer",
+        "E_Mail",
+        "Tel"
+      ],
+      "ACPR": [
+        "Address",
+        "E_Mail",
+        "Name",
+        "Position",
+        "Tel"
+      ],
+      "OCPR": [
+        "Address",
+        "E_Mail",
+        "Name",
+        "Position",
+        "Tel"
+      ]
+    }
+  },
+  {
+    "question_id": 90,
+    "db_id": "KlamathInvasiveSpecies",
+    "question": "What is the name and number of sites of the site with the most locations?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Locations\": [\"Site_ID\"], \"tbl_Sites\": [\"Site_ID\", \"Site_Name\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Locations": [
+        "Site_ID"
+      ],
+      "tbl_Sites": [
+        "Site_ID",
+        "Site_Name"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Locations": [
+        "Site_ID"
+      ],
+      "tbl_Sites": [
+        "Site_ID",
+        "Site_Name"
+      ]
+    }
+  },
+  {
+    "question_id": 91,
+    "db_id": "CratersWildlifeObservations",
+    "question": "Show the observation notes entered by observer stefanic for observations of vertebrates with the Common_Name dusky flycatcher",
+    "raw_llm_output": "{\"schema_links\": {\"INVERTEBRATES\": [\"Common_Name\", \"Observer\"], \"VERTEBRATES\": [\"Common_Name\", \"Observer\", \"Notes\"], \"WILDLIFE_MASTERLIST\": [\"COMMON_NAME\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "INVERTEBRATES": [
+        "Common_Name",
+        "Observer"
+      ],
+      "VERTEBRATES": [
+        "Common_Name",
+        "Notes",
+        "Observer"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "COMMON_NAME"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "INVERTEBRATES": [
+        "Common_Name",
+        "Observer"
+      ],
+      "VERTEBRATES": [
+        "Common_Name",
+        "Notes",
+        "Observer"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "COMMON_NAME"
+      ]
+    }
+  },
+  {
+    "question_id": 92,
+    "db_id": "ATBI",
+    "question": "Show me the different decay stages and their descriptions",
+    "raw_llm_output": "{\"schema_links\": {\"tlu_DecayStage\": [\"DecayStage_ID\", \"DecayStage_Descr\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tlu_DecayStage": [
+        "DecayStage_Descr",
+        "DecayStage_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tlu_DecayStage": [
+        "DecayStage_Descr",
+        "DecayStage_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 93,
+    "db_id": "NTSB",
+    "question": "How many events were recorded by an event data recorder?",
+    "raw_llm_output": "{\"schema_links\": {\"EDRPOSTCRASH\": [\"EDRSUMMNO\"], \"EDRSUMM\": [\"EDRSUMMNO\", \"NUMEVENTS\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "EDRPOSTCRASH": [
+        "EDRSUMMNO"
+      ],
+      "EDRSUMM": [
+        "EDRSUMMNO",
+        "NUMEVENTS"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "EDRPOSTCRASH": [
+        "EDRSUMMNO"
+      ],
+      "EDRSUMM": [
+        "EDRSUMMNO",
+        "NUMEVENTS"
+      ]
+    }
+  },
+  {
+    "question_id": 94,
+    "db_id": "ATBI",
+    "question": "For each presence class text description, how many nested subplots records are there where the presence class is the presence class of species in the firsted nested corner within a module?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Nests\": [\"Presence_First\", \"R1\", \"R2\"], \"tbl_Overstory\": [\"SpCode\"], \"tbl_Saplings\": [\"spcode\"], \"tbl_Seedlings\": [\"SpCode\"], \"tbl_Tree_Tags\": [\"SpCode\"], \"tlu_Presence\": [\"Pres_Num\", \"Pres_Text\"], \"tlu_R1_RestOfPlot\": [\"Pres_Num\", \"Pres_Text\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Nests": [
+        "Presence_First",
+        "R1",
+        "R2"
+      ],
+      "tbl_Overstory": [
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "spcode"
+      ],
+      "tbl_Seedlings": [
+        "SpCode"
+      ],
+      "tbl_Tree_Tags": [
+        "SpCode"
+      ],
+      "tlu_Presence": [
+        "Pres_Num",
+        "Pres_Text"
+      ],
+      "tlu_R1_RestOfPlot": [
+        "Pres_Num",
+        "Pres_Text"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Nests": [
+        "Presence_First",
+        "R1",
+        "R2"
+      ],
+      "tbl_Overstory": [
+        "SpCode"
+      ],
+      "tbl_Saplings": [
+        "spcode"
+      ],
+      "tbl_Seedlings": [
+        "SpCode"
+      ],
+      "tbl_Tree_Tags": [
+        "SpCode"
+      ],
+      "tlu_Presence": [
+        "Pres_Num",
+        "Pres_Text"
+      ],
+      "tlu_R1_RestOfPlot": [
+        "Pres_Num",
+        "Pres_Text"
+      ]
+    }
+  },
+  {
+    "question_id": 95,
+    "db_id": "SBODemoUS-Banking",
+    "question": "What is the card code, card name, address, and functional currency transfer amount for the incoming payments created in the year 2012 where the document summary currency code is 'EUR'",
+    "raw_llm_output": "{\"schema_links\": {\"OCPYD\": [\"Code\", \"Name\"], \"PYD1\": [\"PYMCode\"], \"VPM2\": [\"DocNum\", \"InvoiceId\", \"DocEntry\", \"SumApplied\", \"AppliedFC\", \"AppliedSys\", \"InvType\", \"DocRate\"], \"OPWZ\": [\"PmntDate\", \"NextDate\", \"OutgoType\", \"IncomType\", \"CheckPmntM\", \"BnkTrnsPmM\", \"FilePath\", \"PostDtFrom\", \"PostDtTo\", \"ValDteFrom\", \"ValDateTo\"], \"PEX1\": [\"LineId\", \"PayRunDate\", \"PaymWizCod\", \"VendorNum\", \"CustNum\", \"PaymMethod\", \"PaymDocNum\", \"FiscalYear\", \"DocCurr\"], \"OCRH\": [\"CreditCard\", \"CrdCardNum\", \"CardValid\", \"VoucherNum\", \"OwnerIdNum\", \"OwnerPhone\", \"CrTypeCode\", \"NumOfPmnts\", \"PayDate\", \"FirstSum\", \"AddPmntSum\", \"CreditSum\", \"CreditCurr\", \"CreditRate\", \"ConfNum\", \"CreditType\", \"Credit",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  },
+  {
+    "question_id": 96,
+    "db_id": "CratersWildlifeObservations",
+    "question": "For each breeding code, show the breeding code definition and count of vertebrate observations for observations of the species with the Common_Name 'mule deer'.",
+    "raw_llm_output": "{\"schema_links\": {\"Breeding_Codes\": [\"Definition\"], \"INVERTEBRATES\": [\"Common_Name\", \"Number\"], \"VERTEBRATES\": [\"Common_Name\", \"Scientific_Name\", \"Number\"], \"WILDLIFE_MASTERLIST\": [\"COMMON_NAME\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "Breeding_Codes": [
+        "Definition"
+      ],
+      "INVERTEBRATES": [
+        "Common_Name",
+        "Number"
+      ],
+      "VERTEBRATES": [
+        "Common_Name",
+        "Number",
+        "Scientific_Name"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "COMMON_NAME"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "Breeding_Codes": [
+        "Definition"
+      ],
+      "INVERTEBRATES": [
+        "Common_Name",
+        "Number"
+      ],
+      "VERTEBRATES": [
+        "Common_Name",
+        "Number",
+        "Scientific_Name"
+      ],
+      "WILDLIFE_MASTERLIST": [
+        "COMMON_NAME"
+      ]
+    }
+  },
+  {
+    "question_id": 97,
+    "db_id": "PacificIslandLandbirds",
+    "question": "How many events have a half meter density count greater than 8?",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Density\": [\"Half_meter\"], \"tlu_Species\": [\"Species_Code\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Density": [
+        "Half_meter"
+      ],
+      "tlu_Species": [
+        "Species_Code"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Density": [
+        "Half_meter"
+      ],
+      "tlu_Species": [
+        "Species_Code"
+      ]
+    }
+  },
+  {
+    "question_id": 98,
+    "db_id": "SBODemoUS-Human Resources",
+    "question": "What are the first and last names of employees on the Sales team?",
+    "raw_llm_output": "{\"schema_links\": {\"AHEM\": [\"lastName\", \"firstName\"], \"OHEM\": [\"lastName\", \"firstName\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "AHEM": [
+        "firstName",
+        "lastName"
+      ],
+      "OHEM": [
+        "firstName",
+        "lastName"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "AHEM": [
+        "firstName",
+        "lastName"
+      ],
+      "OHEM": [
+        "firstName",
+        "lastName"
+      ]
+    }
+  },
+  {
+    "question_id": 99,
+    "db_id": "SBODemoUS-Sales Opportunities",
+    "question": "For each sales opportunity, show sequence number and, carde code, the average percentage rate of all the rows associated with the opportunity",
+    "raw_llm_output": "{\"schema_links\": {\"OPR1\": [\"OpenDate\", \"CardCode\", \"ClosePrcnt\"], \"AOPR\": [\"OpenDate\", \"CardCode\", \"ClosePrcnt\"], \"OOPR\": [\"OpenDate\", \"CardCode\", \"ClosePrcnt\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "OPR1": [
+        "CardCode",
+        "ClosePrcnt",
+        "OpenDate"
+      ],
+      "AOPR": [
+        "CardCode",
+        "ClosePrcnt",
+        "OpenDate"
+      ],
+      "OOPR": [
+        "CardCode",
+        "ClosePrcnt",
+        "OpenDate"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "OPR1": [
+        "CardCode",
+        "ClosePrcnt",
+        "OpenDate"
+      ],
+      "AOPR": [
+        "CardCode",
+        "ClosePrcnt",
+        "OpenDate"
+      ],
+      "OOPR": [
+        "CardCode",
+        "ClosePrcnt",
+        "OpenDate"
+      ]
+    }
+  },
+  {
+    "question_id": 100,
+    "db_id": "PacificIslandLandbirds",
+    "question": "At stations 2 and 3, show the station name and common names of each species observed at each station, and include the total count of observations per species.",
+    "raw_llm_output": "{\"schema_links\": {\"tbl_Stations\": [\"Station\", \"Station_Name\"], \"tbl_Observations\": [\"Species_ID\", \"Common_Name\"], \"tlu_Species\": [\"Species_ID\", \"Common_Name\"]}}",
+    "extracted_sql": "",
+    "schema_links": {
+      "tbl_Stations": [
+        "Station",
+        "Station_Name"
+      ],
+      "tbl_Observations": [
+        "Common_Name",
+        "Species_ID"
+      ],
+      "tlu_Species": [
+        "Common_Name",
+        "Species_ID"
+      ]
+    },
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {
+      "tbl_Stations": [
+        "Station",
+        "Station_Name"
+      ],
+      "tbl_Observations": [
+        "Common_Name",
+        "Species_ID"
+      ],
+      "tlu_Species": [
+        "Common_Name",
+        "Species_ID"
+      ]
+    }
+  },
+  {
+    "question_id": 101,
+    "db_id": "NYSED_SRC2022",
+    "question": "For each subject, what is the average percent of students scoring at the entering level on the new york state english as a second language achievement test in 2021 for students at public schools? Exclude score values of 's'.",
+    "raw_llm_output": "{\"schema_links\": {\"ACC_EM_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"ACC_EM_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"ACC_EM_ELP\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"ACC_EM_NYSESLAT_for_Participation\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"ACC_EM_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"ACC_HS_Chronic_Absenteeism\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"ACC_HS_Core_and_Weighted_Performance\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"ACC_HS_ELP\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"ACC_HS_Graduation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"ACC_HS_Participation_Rate\": [\"ENTITY_NAME\", \"YEAR\", \"SUBJECT\"], \"Accountability_Levels\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP_NAME\"], \"Accountability_Status\": [\"ENTITY_NAME\", \"YEAR\"], \"Accountability_Status_by_Subgroup\": [\"ENTITY_NAME\", \"YEAR\", \"SUBGROUP",
+    "extracted_sql": "",
+    "schema_links": {},
+    "output_strategy": "direct_schema",
+    "sql_links": {},
+    "direct_links": {}
+  }
+]

@@ -1,48 +1,14 @@
-2026-05-28 18:29:21 | no_active_experiment | exp1-sanity-check | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 18:29:21 | no_active_experiment | exp1-sanity-check | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check
-2026-05-28 18:36:17 | no_active_experiment | exp1-sanity-check_1 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 18:36:17 | no_active_experiment | exp1-sanity-check_1 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_1
-2026-05-28 18:47:39 | no_active_experiment | exp1-sanity-check_2 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 18:47:39 | no_active_experiment | exp1-sanity-check_2 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_2
-2026-05-28 18:53:10 | no_active_experiment | exp1-sanity-check_3 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 18:53:10 | no_active_experiment | exp1-sanity-check_3 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_3
-2026-05-28 18:58:32 | no_active_experiment | exp1-sanity-check_4 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 18:58:32 | no_active_experiment | exp1-sanity-check_4 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_4
-2026-05-28 19:07:20 | no_active_experiment | exp1-sanity-check_5 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 19:07:20 | no_active_experiment | exp1-sanity-check_5 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_5
-2026-05-28 19:34:07 | no_active_experiment | exp1-sanity-check_6 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 19:34:07 | no_active_experiment | exp1-sanity-check_6 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_6
-2026-05-28 19:35:22 | no_active_experiment | exp1-sanity-check_7 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 19:35:22 | no_active_experiment | exp1-sanity-check_7 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_7
-2026-05-28 19:41:00 | no_active_experiment | exp1-sanity-check_8 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 19:41:00 | no_active_experiment | exp1-sanity-check_8 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_8
-2026-05-28 19:52:31 | no_active_experiment | exp1-sanity-check_9 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 19:52:31 | no_active_experiment | exp1-sanity-check_9 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_9
-2026-05-28 20:26:43 | no_active_experiment | exp1-sanity-check_10 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 20:26:43 | no_active_experiment | exp1-sanity-check_10 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_10
-2026-05-28 20:40:59 | no_active_experiment | exp1-sanity-check_11 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 20:40:59 | no_active_experiment | exp1-sanity-check_11 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_11
-2026-05-28 20:46:32 | no_active_experiment | exp1-sanity-check_12 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 20:46:32 | no_active_experiment | exp1-sanity-check_12 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_12
-2026-05-28 20:49:38 | no_active_experiment | exp1-sanity-check_13 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 20:49:38 | no_active_experiment | exp1-sanity-check_13 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_13
-2026-05-28 21:11:11 | no_active_experiment | exp1-sanity-check_14 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 21:11:11 | no_active_experiment | exp1-sanity-check_14 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_14
-2026-05-28 21:11:47 | no_active_experiment | exp1-sanity-check_15 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 21:11:47 | no_active_experiment | exp1-sanity-check_15 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_15
-2026-05-28 21:15:48 | no_active_experiment | exp1-sanity-check_16 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 21:15:48 | no_active_experiment | exp1-sanity-check_16 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_16
-2026-05-28 21:58:08 | no_active_experiment | exp1-sanity-check_17 | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 21:58:08 | no_active_experiment | exp1-sanity-check_17 | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp1-sanity-check_17
-2026-05-28 23:43:48 | no_active_experiment | exp2-base-model | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
-2026-05-28 23:43:48 | no_active_experiment | exp2-base-model | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp2-base-model
-2026-05-29 00:26:42 | no_active_experiment | exp2-base-model_1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
-2026-05-29 00:30:42 | no_active_experiment | exp2-base-model_2 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
-2026-05-29 00:34:18 | no_active_experiment | exp2-base-model_3 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
-2026-05-29 00:42:25 | no_active_experiment | exp2-base-model_4 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
-2026-05-29 00:42:48 | no_active_experiment | exp2-base-model_5 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
-2026-05-29 13:03:29 | no_active_experiment | exp3-lora-and-epochs | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
-2026-05-29 15:58:44 | no_active_experiment | exp3-lora-and-epochs_1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
-2026-05-29 16:12:09 | no_active_experiment | exp3-lora-and-epochs_2 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
-2026-05-29 16:15:20 | no_active_experiment | exp3.5-epochs | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
-2026-05-29 19:01:09 | no_active_experiment | exp3.5.2-epochs | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-28 22:46:54 | no_active_experiment | exp1-sanity-check | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 00:16:39 | no_active_experiment | exp3-sft-lora-knobs-v1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 10:42:41 | no_active_experiment | exp3-qwen06b-fixed-lora-long-v1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 11:05:49 | no_active_experiment | exp3-qwen06b-fixed-lora-long-v1_1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 11:32:46 | no_active_experiment | exp3-qwen06b-fixed-lora-903-v1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 14:49:28 | no_active_experiment | exp4-dual-output-sql-schema-v1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 20:49:54 | no_active_experiment | exp4-output-strategy-qwen06b-epoch1-2-v1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 21:05:29 | no_active_experiment | exp4-output-strategy-qwen06b-epoch1-2-v1_1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 21:06:53 | no_active_experiment | exp4-output-strategy-qwen06b-epoch1-2-v3 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 22:23:42 | no_active_experiment | exp4-output-strategy-qwen06b-3epoch-v1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 22:31:48 | no_active_experiment | exp4-output-strategy-qwen06b-3epoch-v2 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 22:55:31 | no_active_experiment | exp3.5.3-best | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 23:10:33 | no_active_experiment | exp3.5.3-best_1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 23:14:02 | no_active_experiment | exp4_4exp_setup | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.

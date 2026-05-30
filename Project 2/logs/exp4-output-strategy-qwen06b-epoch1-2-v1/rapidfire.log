@@ -1,0 +1,1685 @@
+2026-05-29 20:49:54 | exp4-output-strategy-qwen06b-epoch1-2-v1 | experiment | INFO | experiment.py:104 | Experiment exp4-output-strategy-qwen06b-epoch1-2-v1 created with Experiment ID: 7 and Metric Experiment ID: exp4-output-strategy-qwen06b-epoch1-2-v1 at /home/yuz398/rapidfireai/rapidfire_experiments/exp4-output-strategy-qwen06b-epoch1-2-v1
+2026-05-29 20:49:54 | exp4-output-strategy-qwen06b-epoch1-2-v1 | experiment | INFO | experiment.py:106 | Running RapidFire AI version 0.15.2
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:67 | Found 1 workers/GPUs.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:95 | Controller initialized
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:594 | Set experiment task to Create Models.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:607 | Saved datasets to /home/yuz398/rapidfireai/rapidfire_experiments/exp4-output-strategy-qwen06b-epoch1-2-v1/datasets.dill
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | INFO | controller.py:613 | Set seed to 42
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 1.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 2.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 3.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 4.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 5.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 6.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | INFO | controller.py:220 | Created 6 runs - 
+{   1: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 1,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    2: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 2,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    3: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 1,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    4: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 2,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    5: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 1,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    6: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 2,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1}}
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:223 | Got 6 runs for Initial.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:227 | Completed creating models.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:625 | Created models.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:631 | Set experiment task to Training and Validation.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:115 | Creating 1 worker processes...
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:121 | Starting worker processes in process group 1301
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:149 | Started Worker 0 with PID 1486
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | INFO | worker_manager.py:156 | Started 1 worker processes successfully
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:637 | Created 1 workers.
+2026-05-29 20:49:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | INFO | controller.py:659 | Starting Training and Validation
+2026-05-29 20:49:58 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 4 on workers (0,) for chunk 0
+2026-05-29 20:50:15 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:157 | Worker 0 initialized with PID 1486
+2026-05-29 20:50:15 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 20:50:15 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:192 | Loaded datasets
+2026-05-29 20:50:15 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 4
+2026-05-29 20:50:15 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 4 with chunk 0
+2026-05-29 20:51:08 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker-0-shm | DEBUG | shm_manager.py:348 | Saved base_model for run Qwen/Qwen3-0.6B
+2026-05-29 20:51:20 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 4: name 'formatting_function_with_mode' is not defined
+2026-05-29 20:51:21 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 4 and chunk 0: name 'formatting_function_with_mode' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7f529031ae80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7f52904091c0>
+           └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7f5290408720>
+    └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1301 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7f4ffcfeef00>, <AcquirerProxy object, typeid 'Lock' at 0x7f4ffb3a0680>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1301 started>
+    │    └ <function worker_process_target at 0x7f5244972700>
+    └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7f4ffb41df80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f52902c9670>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7f4ffb41dee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f52902c9670>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7f5024138180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7f502147fe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7f5026d477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_direct at 0x7f4ffb41f9c0>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7f5026d47740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7f5026d47880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7f4ffb391850>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7f4cb6646ac0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7f4cb6646ca0>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_direct at 0x7f4ffb41f9c0>
+
+  File "/tmp/ipykernel_1301/3518081780.py", line 96, in formatting_function_direct
+
+NameError: name 'formatting_function_with_mode' is not defined
+2026-05-29 20:51:22 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '4' not found in shared memory during delete
+2026-05-29 20:51:22 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 4 has failed: name 'formatting_function_with_mode' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1301/3518081780.py", line 96, in formatting_function_direct
+NameError: name 'formatting_function_with_mode' is not defined
+
+2026-05-29 20:51:22 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 4 from scheduler
+2026-05-29 20:51:22 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 5 on workers (0,) for chunk 0
+2026-05-29 20:51:22 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 5
+2026-05-29 20:51:22 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 5 with chunk 0
+2026-05-29 20:51:45 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 5: name 'formatting_function_with_mode' is not defined
+2026-05-29 20:51:46 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 5 and chunk 0: name 'formatting_function_with_mode' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7f529031ae80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7f52904091c0>
+           └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7f5290408720>
+    └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1301 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7f4ffcfeef00>, <AcquirerProxy object, typeid 'Lock' at 0x7f4ffb3a0680>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1301 started>
+    │    └ <function worker_process_target at 0x7f5244972700>
+    └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7f4ffb41df80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f52902c9670>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7f4ffb41dee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f52902c9670>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7f5024138180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7f502147fe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7f5026d477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_dual at 0x7f4dd863bec0>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7f5026d47740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7f5026d47880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7f4dd8113380>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7f4dd8660d60>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7f4dd8660ae0>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_dual at 0x7f4dd863bec0>
+
+  File "/tmp/ipykernel_1301/3518081780.py", line 100, in formatting_function_dual
+
+NameError: name 'formatting_function_with_mode' is not defined
+2026-05-29 20:51:47 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '5' not found in shared memory during delete
+2026-05-29 20:51:47 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 5 has failed: name 'formatting_function_with_mode' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1301/3518081780.py", line 100, in formatting_function_dual
+NameError: name 'formatting_function_with_mode' is not defined
+
+2026-05-29 20:51:47 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 5 from scheduler
+2026-05-29 20:51:47 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 6 on workers (0,) for chunk 0
+2026-05-29 20:51:47 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 6
+2026-05-29 20:51:47 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 6 with chunk 0
+2026-05-29 20:52:10 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 6: name 'formatting_function_with_mode' is not defined
+2026-05-29 20:52:11 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 6 and chunk 0: name 'formatting_function_with_mode' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7f529031ae80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7f52904091c0>
+           └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7f5290408720>
+    └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1301 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7f4ffcfeef00>, <AcquirerProxy object, typeid 'Lock' at 0x7f4ffb3a0680>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1301 started>
+    │    └ <function worker_process_target at 0x7f5244972700>
+    └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7f4ffb41df80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f52902c9670>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7f4ffb41dee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f52902c9670>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7f5024138180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7f502147fe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7f5026d477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_dual at 0x7f4ffb453a60>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7f5026d47740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7f5026d47880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7f4cb6ac1f30>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7f4dd863be20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7f4cb6646ac0>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_dual at 0x7f4ffb453a60>
+
+  File "/tmp/ipykernel_1301/3518081780.py", line 100, in formatting_function_dual
+
+NameError: name 'formatting_function_with_mode' is not defined
+2026-05-29 20:52:11 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '6' not found in shared memory during delete
+2026-05-29 20:52:11 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 6 has failed: name 'formatting_function_with_mode' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1301/3518081780.py", line 100, in formatting_function_dual
+NameError: name 'formatting_function_with_mode' is not defined
+
+2026-05-29 20:52:11 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 6 from scheduler
+2026-05-29 20:52:12 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 2 on workers (0,) for chunk 0
+2026-05-29 20:52:12 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 2
+2026-05-29 20:52:12 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 2 with chunk 0
+2026-05-29 20:52:36 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 2: name 'formatting_function_with_mode' is not defined
+2026-05-29 20:52:37 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 2 and chunk 0: name 'formatting_function_with_mode' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7f529031ae80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7f52904091c0>
+           └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7f5290408720>
+    └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1301 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7f4ffcfeef00>, <AcquirerProxy object, typeid 'Lock' at 0x7f4ffb3a0680>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1301 started>
+    │    └ <function worker_process_target at 0x7f5244972700>
+    └ <Process name='Process-2' parent=1301 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7f4ffb41df80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f52902c9670>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7f4ffb41dee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7f52902c9670>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7f5024138180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7f502147fe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7f5026d477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_sql at 0x7f50da6f6c00>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7f5026d47740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7f5026d47880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7f4ffb3614e0>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7f4dd8660cc0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7f4dd8660220>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_sql at 0x7f50da6f6c00>
+
+  File "/tmp/ipykernel_1301/3518081780.py", line 92, in formatting_function_sql
+
+NameError: name 'formatting_function_with_mode' is not defined
+2026-05-29 20:52:38 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '2' not found in shared memory during delete
+2026-05-29 20:52:38 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 2 has failed: name 'formatting_function_with_mode' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1301/3518081780.py", line 92, in formatting_function_sql
+NameError: name 'formatting_function_with_mode' is not defined
+
+2026-05-29 20:52:38 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 2 from scheduler
+2026-05-29 20:52:38 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 3 on workers (0,) for chunk 0
+2026-05-29 20:52:38 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 3
+2026-05-29 20:52:38 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 3 with chunk 0
+2026-05-29 20:52:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker_manager.py:46 | Worker 0 interrupted
+2026-05-29 20:52:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | INFO | worker_manager.py:50 | Worker 0 process exiting
+2026-05-29 20:52:57 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:712 | Worker 0 shutdown requested
+2026-05-29 20:54:33 | exp4-output-strategy-qwen06b-epoch1-2-v1 | exp4-output-strategy-qwen06b-epoch1-2-v1 | INFO | experiment_utils.py:270 | Task Training and Validation cancelled
+2026-05-29 20:54:33 | exp4-output-strategy-qwen06b-epoch1-2-v1 | exp4-output-strategy-qwen06b-epoch1-2-v1 | DEBUG | experiment_utils.py:271 | Reset experiment states and set current experiment task to idle
+2026-05-29 20:54:52 | exp4-output-strategy-qwen06b-epoch1-2-v1 | exp4-output-strategy-qwen06b-epoch1-2-v1 | DEBUG | experiment_utils.py:271 | Reset experiment states and set current experiment task to idle
+2026-05-29 20:54:52 | exp4-output-strategy-qwen06b-epoch1-2-v1 | experiment | INFO | experiment.py:104 | Experiment exp4-output-strategy-qwen06b-epoch1-2-v1 is currently running. Returning the same experiment object.
+2026-05-29 20:54:52 | exp4-output-strategy-qwen06b-epoch1-2-v1 | experiment | INFO | experiment.py:106 | Running RapidFire AI version 0.15.2
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:67 | Found 1 workers/GPUs.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:95 | Controller initialized
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:594 | Set experiment task to Create Models.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:607 | Saved datasets to /home/yuz398/rapidfireai/rapidfire_experiments/exp4-output-strategy-qwen06b-epoch1-2-v1/datasets.dill
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | INFO | controller.py:613 | Set seed to 42
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 7.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 8.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 9.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 10.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 11.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 12.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | INFO | controller.py:220 | Created 6 runs - 
+{   7: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 1,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    8: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 2,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    9: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 1,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    10: {   'model_kwargs.device_map': 'auto',
+            'model_kwargs.use_cache': False,
+            'model_name': 'Qwen/Qwen3-0.6B',
+            'model_type': 'causal_lm',
+            'peft_params.bias': 'none',
+            'peft_params.lora_alpha': 64,
+            'peft_params.lora_dropout': 0.1,
+            'peft_params.r': 32,
+            'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+            'tokenizer': None,
+            'tokenizer_kwargs': None,
+            'trainer_type': 'SFT',
+            'training_args.bf16': True,
+            'training_args.eval_strategy': 'no',
+            'training_args.gradient_accumulation_steps': 1,
+            'training_args.gradient_checkpointing': False,
+            'training_args.learning_rate': 0.0001,
+            'training_args.logging_steps': 10,
+            'training_args.lr_scheduler_type': 'linear',
+            'training_args.max_length': 3072,
+            'training_args.num_train_epochs': 2,
+            'training_args.per_device_eval_batch_size': 1,
+            'training_args.per_device_train_batch_size': 1},
+    11: {   'model_kwargs.device_map': 'auto',
+            'model_kwargs.use_cache': False,
+            'model_name': 'Qwen/Qwen3-0.6B',
+            'model_type': 'causal_lm',
+            'peft_params.bias': 'none',
+            'peft_params.lora_alpha': 64,
+            'peft_params.lora_dropout': 0.1,
+            'peft_params.r': 32,
+            'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+            'tokenizer': None,
+            'tokenizer_kwargs': None,
+            'trainer_type': 'SFT',
+            'training_args.bf16': True,
+            'training_args.eval_strategy': 'no',
+            'training_args.gradient_accumulation_steps': 1,
+            'training_args.gradient_checkpointing': False,
+            'training_args.learning_rate': 0.0001,
+            'training_args.logging_steps': 10,
+            'training_args.lr_scheduler_type': 'linear',
+            'training_args.max_length': 3072,
+            'training_args.num_train_epochs': 1,
+            'training_args.per_device_eval_batch_size': 1,
+            'training_args.per_device_train_batch_size': 1},
+    12: {   'model_kwargs.device_map': 'auto',
+            'model_kwargs.use_cache': False,
+            'model_name': 'Qwen/Qwen3-0.6B',
+            'model_type': 'causal_lm',
+            'peft_params.bias': 'none',
+            'peft_params.lora_alpha': 64,
+            'peft_params.lora_dropout': 0.1,
+            'peft_params.r': 32,
+            'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+            'tokenizer': None,
+            'tokenizer_kwargs': None,
+            'trainer_type': 'SFT',
+            'training_args.bf16': True,
+            'training_args.eval_strategy': 'no',
+            'training_args.gradient_accumulation_steps': 1,
+            'training_args.gradient_checkpointing': False,
+            'training_args.learning_rate': 0.0001,
+            'training_args.logging_steps': 10,
+            'training_args.lr_scheduler_type': 'linear',
+            'training_args.max_length': 3072,
+            'training_args.num_train_epochs': 2,
+            'training_args.per_device_eval_batch_size': 1,
+            'training_args.per_device_train_batch_size': 1}}
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:223 | Got 6 runs for Initial.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:227 | Completed creating models.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:625 | Created models.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:631 | Set experiment task to Training and Validation.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:115 | Creating 1 worker processes...
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:121 | Starting worker processes in process group 1884
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:149 | Started Worker 0 with PID 2057
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | INFO | worker_manager.py:156 | Started 1 worker processes successfully
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:637 | Created 1 workers.
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | INFO | controller.py:659 | Starting Training and Validation
+2026-05-29 20:54:56 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 10 on workers (0,) for chunk 0
+2026-05-29 20:55:14 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:157 | Worker 0 initialized with PID 2057
+2026-05-29 20:55:14 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 20:55:14 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:192 | Loaded datasets
+2026-05-29 20:55:14 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 10
+2026-05-29 20:55:14 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 10 with chunk 0
+2026-05-29 20:56:02 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker-0-shm | DEBUG | shm_manager.py:348 | Saved base_model for run Qwen/Qwen3-0.6B
+2026-05-29 20:56:14 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 10: name 'os' is not defined
+2026-05-29 20:56:15 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 10 and chunk 0: name 'os' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7ffb58e92e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7ffb58f811c0>
+           └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7ffb58f80720>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1884 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7ff8c5b89160>, <AcquirerProxy object, typeid 'Lock' at 0x7ff8c438e660>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1884 started>
+    │    └ <function worker_process_target at 0x7ffb0ad72700>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7ff8c3fcdf80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7ff8c3fcdee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7ff8ecc4c180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7ff8e9fcbe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7ff8ef8477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_direct at 0x7ff8c3e90b80>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7ff8ef847740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7ff8ef847880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7ff5d8fa78d0>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7ff5d2d7a980>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7ff5d2d7ab60>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_direct at 0x7ff8c3e90b80>
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 96, in formatting_function_direct
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+
+NameError: name 'os' is not defined. Did you forget to import 'os'
+2026-05-29 20:56:15 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '10' not found in shared memory during delete
+2026-05-29 20:56:15 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 10 has failed: name 'os' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1884/2307191065.py", line 96, in formatting_function_direct
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+NameError: name 'os' is not defined. Did you forget to import 'os'
+
+2026-05-29 20:56:15 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 10 from scheduler
+2026-05-29 20:56:16 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 11 on workers (0,) for chunk 0
+2026-05-29 20:56:17 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 11
+2026-05-29 20:56:17 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 11 with chunk 0
+2026-05-29 20:56:40 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 11: name 'os' is not defined
+2026-05-29 20:56:41 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 11 and chunk 0: name 'os' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7ffb58e92e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7ffb58f811c0>
+           └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7ffb58f80720>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1884 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7ff8c5b89160>, <AcquirerProxy object, typeid 'Lock' at 0x7ff8c438e660>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1884 started>
+    │    └ <function worker_process_target at 0x7ffb0ad72700>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7ff8c3fcdf80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7ff8c3fcdee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7ff8ecc4c180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7ff8e9fcbe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7ff8ef8477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_dual at 0x7ff5d22879c0>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7ff8ef847740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7ff8ef847880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7ff5d22bfa10>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7ff8c0840680>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7ff8c08404a0>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_dual at 0x7ff5d22879c0>
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 100, in formatting_function_dual
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+
+NameError: name 'os' is not defined. Did you forget to import 'os'
+2026-05-29 20:56:41 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '11' not found in shared memory during delete
+2026-05-29 20:56:41 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 11 has failed: name 'os' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1884/2307191065.py", line 100, in formatting_function_dual
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+NameError: name 'os' is not defined. Did you forget to import 'os'
+
+2026-05-29 20:56:41 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 11 from scheduler
+2026-05-29 20:56:41 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 12 on workers (0,) for chunk 0
+2026-05-29 20:56:42 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 12
+2026-05-29 20:56:42 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 12 with chunk 0
+2026-05-29 20:57:06 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 12: name 'os' is not defined
+2026-05-29 20:57:07 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 12 and chunk 0: name 'os' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7ffb58e92e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7ffb58f811c0>
+           └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7ffb58f80720>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1884 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7ff8c5b89160>, <AcquirerProxy object, typeid 'Lock' at 0x7ff8c438e660>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1884 started>
+    │    └ <function worker_process_target at 0x7ffb0ad72700>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7ff8c3fcdf80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7ff8c3fcdee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7ff8ecc4c180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7ff8e9fcbe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7ff8ef8477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_dual at 0x7ff8c3e90b80>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7ff8ef847740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7ff8ef847880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7ff5d2f33ab0>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7ff5d2287600>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7ff5d2d7a980>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_dual at 0x7ff8c3e90b80>
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 100, in formatting_function_dual
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+
+NameError: name 'os' is not defined. Did you forget to import 'os'
+2026-05-29 20:57:07 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '12' not found in shared memory during delete
+2026-05-29 20:57:07 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 12 has failed: name 'os' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1884/2307191065.py", line 100, in formatting_function_dual
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+NameError: name 'os' is not defined. Did you forget to import 'os'
+
+2026-05-29 20:57:07 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 12 from scheduler
+2026-05-29 20:57:07 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 8 on workers (0,) for chunk 0
+2026-05-29 20:57:08 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 8
+2026-05-29 20:57:08 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 8 with chunk 0
+2026-05-29 20:57:32 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 8: name 'os' is not defined
+2026-05-29 20:57:33 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 8 and chunk 0: name 'os' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7ffb58e92e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7ffb58f811c0>
+           └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7ffb58f80720>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1884 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7ff8c5b89160>, <AcquirerProxy object, typeid 'Lock' at 0x7ff8c438e660>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1884 started>
+    │    └ <function worker_process_target at 0x7ffb0ad72700>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7ff8c3fcdf80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7ff8c3fcdee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7ff8ecc4c180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7ff8e9fcbe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7ff8ef8477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_sql at 0x7ff5d2287ec0>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7ff8ef847740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7ff8ef847880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7ff5d22a36a0>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7ff8c08405e0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7ff8c0840360>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_sql at 0x7ff5d2287ec0>
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 92, in formatting_function_sql
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+
+NameError: name 'os' is not defined. Did you forget to import 'os'
+2026-05-29 20:57:33 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '8' not found in shared memory during delete
+2026-05-29 20:57:33 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 8 has failed: name 'os' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1884/2307191065.py", line 92, in formatting_function_sql
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+NameError: name 'os' is not defined. Did you forget to import 'os'
+
+2026-05-29 20:57:33 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 8 from scheduler
+2026-05-29 20:57:33 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 9 on workers (0,) for chunk 0
+2026-05-29 20:57:34 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 9
+2026-05-29 20:57:34 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 9 with chunk 0
+2026-05-29 20:57:58 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 9: name 'os' is not defined
+2026-05-29 20:57:59 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 9 and chunk 0: name 'os' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7ffb58e92e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7ffb58f811c0>
+           └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7ffb58f80720>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1884 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7ff8c5b89160>, <AcquirerProxy object, typeid 'Lock' at 0x7ff8c438e660>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1884 started>
+    │    └ <function worker_process_target at 0x7ffb0ad72700>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7ff8c3fcdf80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7ff8c3fcdee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7ff8ecc4c180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7ff8e9fcbe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7ff8ef8477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_direct at 0x7ff8c3e90f40>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7ff8ef847740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7ff8ef847880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7ff5d2deb5b0>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7ff8c0840c20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7ff8c0840220>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_direct at 0x7ff8c3e90f40>
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 96, in formatting_function_direct
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+
+NameError: name 'os' is not defined. Did you forget to import 'os'
+2026-05-29 20:57:59 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '9' not found in shared memory during delete
+2026-05-29 20:57:59 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 9 has failed: name 'os' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1884/2307191065.py", line 96, in formatting_function_direct
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+NameError: name 'os' is not defined. Did you forget to import 'os'
+
+2026-05-29 20:57:59 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 9 from scheduler
+2026-05-29 20:57:59 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:886 | Scheduled run 7 on workers (0,) for chunk 0
+2026-05-29 20:58:00 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 7
+2026-05-29 20:58:00 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 7 with chunk 0
+2026-05-29 20:58:24 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:524 | Error during training for run 7: name 'os' is not defined
+2026-05-29 20:58:25 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | ERROR | worker.py:683 | Error while running run_fit for run 7 and chunk 0: name 'os' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 3
+               │     └ 130
+               └ <function _main at 0x7ffb58e92e80>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 3
+           │    └ <function BaseProcess._bootstrap at 0x7ffb58f811c0>
+           └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7ffb58f80720>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Process name='Process-2' parent=1884 started>
+    │    │        │    └ (0, <DictProxy object, typeid 'dict' at 0x7ff8c5b89160>, <AcquirerProxy object, typeid 'Lock' at 0x7ff8c438e660>, <Event at 0...
+    │    │        └ <Process name='Process-2' parent=1884 started>
+    │    └ <function worker_process_target at 0x7ffb0ad72700>
+    └ <Process name='Process-2' parent=1884 started>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/utils/worker_manager.py", line 44, in worker_process_target
+    worker.serve_forever()
+    │      └ <function Worker.serve_forever at 0x7ff8c3fcdf80>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+> File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+    │    └ <function Worker.run_fit at 0x7ff8c3fcdee0>
+    └ <rapidfireai.fit.backend.worker.Worker object at 0x7ff8c4101eb0>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        └ <function create_trainer_instance at 0x7ff8ecc4c180>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+    └ <function _prepare_trainer_kwargs at 0x7ff8e9fcbe20>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    │             └ <function Dataset.map at 0x7ff8ef8477e0>
+                    └ Dataset({
+                          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+                          num_rows: 301
+                      })
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+         │                                 │    │      │       └ {}
+         │                                 │    │      └ (<function formatting_function_sql at 0x7ff5d2d7b100>,)
+         │                                 │    └ Dataset({
+         │                                 │          features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+         │                                 │          num_rows: 301
+         │                                 │      })
+         │                                 └ <function Dataset.map at 0x7ff8ef847740>
+         └ typing.Union
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+        │     │     │          │       │             └ {'shard': Dataset({
+        │     │     │          │       │                   features: ['question_id', 'db_id', 'question', 'gold_sql', 'schema_links'],
+        │     │     │          │       │                   num_rows: 301
+        │     │     │          │       │               }), 'fu...
+        │     │     │          │       └ <staticmethod(<function Dataset._map_single at 0x7ff8ef847880>)>
+        │     │     │          └ <class 'datasets.arrow_dataset.Dataset'>
+        │     │     └ 0
+        │     └ False
+        └ None
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      │            └ <enumerate object at 0x7ff5d22be660>
+                      └ <function Dataset._map_single.<locals>.iter_outputs at 0x7ff8c0840360>
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+          │  │              │        │         └ 0
+          │  │              │        └ 0
+          │  │              └ pyarrow.Table
+          │  │                question_id: int64
+          │  │                db_id: string
+          │  │                question: string
+          │  │                gold_sql: string
+          │  │                schema_links: extension<arrow.json>
+          │  │                ----
+          │  │                que...
+          │  └ <function Dataset._map_single.<locals>.apply_function at 0x7ff8c0840720>
+          └ 0
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       │         │         │                  └ {}
+                       │         │         └ ()
+                       │         └ [{'question_id': 1, 'db_id': 'NTSB', 'question': 'Show a count of injuries by body region where the injury severity is critic...
+                       └ <function formatting_function_sql at 0x7ff5d2d7b100>
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 92, in formatting_function_sql
+
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+
+NameError: name 'os' is not defined. Did you forget to import 'os'
+2026-05-29 20:58:25 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller-shm | WARNING | shm_manager.py:492 | Model '7' not found in shared memory during delete
+2026-05-29 20:58:25 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | ERROR | controller.py:788 | Run 7 has failed: name 'os' is not definedTraceback (most recent call last):
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 676, in serve_forever
+    self.run_fit(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/backend/worker.py", line 354, in run_fit
+    trainer_instance, base_model_name = create_trainer_instance(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 425, in create_trainer_instance
+    _prepare_trainer_kwargs(
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/rapidfireai/fit/ml/trainer.py", line 662, in _prepare_trainer_kwargs
+    train_dataset = train_dataset.map(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 575, in wrapper
+    out: Union["Dataset", "DatasetDict"] = func(self, *args, **kwargs)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3633, in map
+    for rank, done, content in Dataset._map_single(**unprocessed_kwargs):
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3973, in _map_single
+    for i, example in iter_outputs(shard_iterable):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3951, in iter_outputs
+    yield i, apply_function(example, i, offset=offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/cse234/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 3872, in apply_function
+    processed_inputs = function(*fn_args, *additional_args, **fn_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1884/2307191065.py", line 92, in formatting_function_sql
+  File "/tmp/ipykernel_1884/2307191065.py", line 8, in formatting_function_with_mode
+NameError: name 'os' is not defined. Did you forget to import 'os'
+
+2026-05-29 20:58:25 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:789 | Removed run 7 from scheduler
+2026-05-29 20:58:25 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | INFO | controller.py:848 | Scheduler indicates all runs have completed all chunks
+2026-05-29 20:58:25 | exp4-output-strategy-qwen06b-epoch1-2-v1 | controller | DEBUG | controller.py:904 | Set experiment task to Idle.
+2026-05-29 20:58:25 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:163 | WorkerManager shutdown initiated...
+2026-05-29 20:58:25 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:167 | Signaling graceful shutdown...
+2026-05-29 20:58:26 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:712 | Worker 0 shutdown requested
+2026-05-29 20:58:26 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | INFO | worker_manager.py:50 | Worker 0 process exiting
+2026-05-29 20:58:26 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_0 | DEBUG | worker.py:712 | Worker 0 shutdown requested
+2026-05-29 20:58:28 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:186 | All workers shutdown gracefully
+2026-05-29 20:58:28 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:163 | WorkerManager shutdown initiated...
+2026-05-29 20:58:28 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:167 | Signaling graceful shutdown...
+2026-05-29 20:58:28 | exp4-output-strategy-qwen06b-epoch1-2-v1 | worker_manager | DEBUG | worker_manager.py:186 | All workers shutdown gracefully
+2026-05-29 20:58:29 | exp4-output-strategy-qwen06b-epoch1-2-v1 | exp4-output-strategy-qwen06b-epoch1-2-v1 | DEBUG | experiment_utils.py:271 | Reset experiment states and set current experiment task to idle
+2026-05-29 20:58:29 | exp4-output-strategy-qwen06b-epoch1-2-v1 | exp4-output-strategy-qwen06b-epoch1-2-v1 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 20:58:29 | exp4-output-strategy-qwen06b-epoch1-2-v1 | exp4-output-strategy-qwen06b-epoch1-2-v1 | INFO | experiment_utils.py:240 | Experiment exp4-output-strategy-qwen06b-epoch1-2-v1 ended

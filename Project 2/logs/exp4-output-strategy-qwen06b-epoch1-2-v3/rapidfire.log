@@ -1,0 +1,256 @@
+2026-05-29 21:06:53 | exp4-output-strategy-qwen06b-epoch1-2-v3 | experiment | INFO | experiment.py:104 | The previously running experiment exp4-output-strategy-qwen06b-epoch1-2-v1_1 was forcibly ended. Created a new experiment 'exp4-output-strategy-qwen06b-epoch1-2-v3' with Experiment ID: 9 and Metric Experiment ID: exp4-output-strategy-qwen06b-epoch1-2-v3 at /home/yuz398/rapidfireai/rapidfire_experiments/exp4-output-strategy-qwen06b-epoch1-2-v3
+2026-05-29 21:06:53 | exp4-output-strategy-qwen06b-epoch1-2-v3 | experiment | INFO | experiment.py:106 | Running RapidFire AI version 0.15.2
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:67 | Found 1 workers/GPUs.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:95 | Controller initialized
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:594 | Set experiment task to Create Models.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:607 | Saved datasets to /home/yuz398/rapidfireai/rapidfire_experiments/exp4-output-strategy-qwen06b-epoch1-2-v3/datasets.dill
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:613 | Set seed to 42
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 1.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 2.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 3.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 4.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 5.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:200 | Populated MetricLogger with model config info for run 6.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:220 | Created 6 runs - 
+{   1: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 1,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    2: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 2,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    3: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 1,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    4: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 2,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    5: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 1,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1},
+    6: {   'model_kwargs.device_map': 'auto',
+           'model_kwargs.use_cache': False,
+           'model_name': 'Qwen/Qwen3-0.6B',
+           'model_type': 'causal_lm',
+           'peft_params.bias': 'none',
+           'peft_params.lora_alpha': 64,
+           'peft_params.lora_dropout': 0.1,
+           'peft_params.r': 32,
+           'peft_params.target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'],
+           'tokenizer': None,
+           'tokenizer_kwargs': None,
+           'trainer_type': 'SFT',
+           'training_args.bf16': True,
+           'training_args.eval_strategy': 'no',
+           'training_args.gradient_accumulation_steps': 1,
+           'training_args.gradient_checkpointing': False,
+           'training_args.learning_rate': 0.0001,
+           'training_args.logging_steps': 10,
+           'training_args.lr_scheduler_type': 'linear',
+           'training_args.max_length': 3072,
+           'training_args.num_train_epochs': 2,
+           'training_args.per_device_eval_batch_size': 1,
+           'training_args.per_device_train_batch_size': 1}}
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:223 | Got 6 runs for Initial.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:227 | Completed creating models.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:625 | Created models.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:631 | Set experiment task to Training and Validation.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | DEBUG | worker_manager.py:115 | Creating 1 worker processes...
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | DEBUG | worker_manager.py:121 | Starting worker processes in process group 2839
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | DEBUG | worker_manager.py:149 | Started Worker 0 with PID 3012
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | INFO | worker_manager.py:156 | Started 1 worker processes successfully
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:637 | Created 1 workers.
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:659 | Starting Training and Validation
+2026-05-29 21:06:56 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:886 | Scheduled run 4 on workers (0,) for chunk 0
+2026-05-29 21:07:14 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:157 | Worker 0 initialized with PID 3012
+2026-05-29 21:07:14 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 21:07:14 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:192 | Loaded datasets
+2026-05-29 21:07:14 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 4
+2026-05-29 21:07:14 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 4 with chunk 0
+2026-05-29 21:08:03 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker-0-shm | DEBUG | shm_manager.py:348 | Saved base_model for run Qwen/Qwen3-0.6B
+2026-05-29 21:08:18 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 4 on chunk 0
+2026-05-29 21:11:31 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker-0-shm | DEBUG | shm_manager.py:445 | Checkpoint update:0 in-place, 7 new
+2026-05-29 21:11:31 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:473 | Saved checkpoint to shared memory for run 4 on chunk 0
+2026-05-29 21:11:33 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:714 | Completed task: run 4, chunk 0 on workers (0,)
+2026-05-29 21:11:33 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:717 | Run 4 completed steps - 301/602
+2026-05-29 21:11:33 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:773 | Run 4 has completed epoch (1/1 chunks)
+2026-05-29 21:11:33 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:886 | Scheduled run 5 on workers (0,) for chunk 0
+2026-05-29 21:11:34 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 5
+2026-05-29 21:11:34 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 5 with chunk 0
+2026-05-29 21:12:01 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 5 on chunk 0
+2026-05-29 21:14:04 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:453 | Saved final checkpoint to disk for run 5 on chunk 0
+2026-05-29 21:14:05 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:714 | Completed task: run 5, chunk 0 on workers (0,)
+2026-05-29 21:14:05 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:717 | Run 5 completed steps - 301/301
+2026-05-29 21:14:05 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:760 | Run 5 has completed all its epochs - steps 301/301
+2026-05-29 21:14:05 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:886 | Scheduled run 6 on workers (0,) for chunk 0
+2026-05-29 21:14:06 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 6
+2026-05-29 21:14:06 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 6 with chunk 0
+2026-05-29 21:14:30 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 6 on chunk 0
+2026-05-29 21:17:46 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker-0-shm | DEBUG | shm_manager.py:445 | Checkpoint update:0 in-place, 7 new
+2026-05-29 21:17:46 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:473 | Saved checkpoint to shared memory for run 6 on chunk 0
+2026-05-29 21:17:48 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:714 | Completed task: run 6, chunk 0 on workers (0,)
+2026-05-29 21:17:48 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:717 | Run 6 completed steps - 301/602
+2026-05-29 21:17:48 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:773 | Run 6 has completed epoch (1/1 chunks)
+2026-05-29 21:17:49 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:886 | Scheduled run 2 on workers (0,) for chunk 0
+2026-05-29 21:17:49 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 2
+2026-05-29 21:17:49 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 2 with chunk 0
+2026-05-29 21:18:16 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 2 on chunk 0
+2026-05-29 21:21:25 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker-0-shm | DEBUG | shm_manager.py:445 | Checkpoint update:0 in-place, 7 new
+2026-05-29 21:21:25 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:473 | Saved checkpoint to shared memory for run 2 on chunk 0
+2026-05-29 21:21:27 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:714 | Completed task: run 2, chunk 0 on workers (0,)
+2026-05-29 21:21:27 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:717 | Run 2 completed steps - 301/602
+2026-05-29 21:21:27 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:773 | Run 2 has completed epoch (1/1 chunks)
+2026-05-29 21:21:27 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:886 | Scheduled run 3 on workers (0,) for chunk 0
+2026-05-29 21:21:27 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 3
+2026-05-29 21:21:27 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 3 with chunk 0
+2026-05-29 21:21:51 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 3 on chunk 0
+2026-05-29 21:23:49 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:453 | Saved final checkpoint to disk for run 3 on chunk 0
+2026-05-29 21:23:50 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:714 | Completed task: run 3, chunk 0 on workers (0,)
+2026-05-29 21:23:50 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:717 | Run 3 completed steps - 301/301
+2026-05-29 21:23:50 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:760 | Run 3 has completed all its epochs - steps 301/301
+2026-05-29 21:23:50 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:886 | Scheduled run 1 on workers (0,) for chunk 0
+2026-05-29 21:23:51 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 1
+2026-05-29 21:23:51 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 1 with chunk 0
+2026-05-29 21:24:15 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 1 on chunk 0
+2026-05-29 21:26:14 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:453 | Saved final checkpoint to disk for run 1 on chunk 0
+2026-05-29 21:26:16 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:714 | Completed task: run 1, chunk 0 on workers (0,)
+2026-05-29 21:26:16 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:717 | Run 1 completed steps - 301/301
+2026-05-29 21:26:16 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:760 | Run 1 has completed all its epochs - steps 301/301
+2026-05-29 21:26:16 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:886 | Scheduled run 4 on workers (0,) for chunk 0
+2026-05-29 21:26:16 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 4
+2026-05-29 21:26:16 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 4 with chunk 0
+2026-05-29 21:26:41 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 4 on chunk 0
+2026-05-29 21:28:41 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:453 | Saved final checkpoint to disk for run 4 on chunk 0
+2026-05-29 21:28:42 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:714 | Completed task: run 4, chunk 0 on workers (0,)
+2026-05-29 21:28:42 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:717 | Run 4 completed steps - 602/602
+2026-05-29 21:28:42 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:760 | Run 4 has completed all its epochs - steps 602/602
+2026-05-29 21:28:42 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:886 | Scheduled run 6 on workers (0,) for chunk 0
+2026-05-29 21:28:43 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 6
+2026-05-29 21:28:43 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 6 with chunk 0
+2026-05-29 21:29:08 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 6 on chunk 0
+2026-05-29 21:31:08 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:453 | Saved final checkpoint to disk for run 6 on chunk 0
+2026-05-29 21:31:10 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:714 | Completed task: run 6, chunk 0 on workers (0,)
+2026-05-29 21:31:10 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:717 | Run 6 completed steps - 602/602
+2026-05-29 21:31:10 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:760 | Run 6 has completed all its epochs - steps 602/602
+2026-05-29 21:31:10 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:886 | Scheduled run 2 on workers (0,) for chunk 0
+2026-05-29 21:31:10 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:667 | Received task WorkerTask.TRAIN_VAL for run 2
+2026-05-29 21:31:10 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:205 | Received run_fit on worker for run 2 with chunk 0
+2026-05-29 21:31:35 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:378 | Beginning training for run 2 on chunk 0
+2026-05-29 21:33:32 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:453 | Saved final checkpoint to disk for run 2 on chunk 0
+2026-05-29 21:33:34 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:714 | Completed task: run 2, chunk 0 on workers (0,)
+2026-05-29 21:33:34 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:717 | Run 2 completed steps - 602/602
+2026-05-29 21:33:34 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:760 | Run 2 has completed all its epochs - steps 602/602
+2026-05-29 21:33:34 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | INFO | controller.py:848 | Scheduler indicates all runs have completed all chunks
+2026-05-29 21:33:34 | exp4-output-strategy-qwen06b-epoch1-2-v3 | controller | DEBUG | controller.py:904 | Set experiment task to Idle.
+2026-05-29 21:33:34 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | DEBUG | worker_manager.py:163 | WorkerManager shutdown initiated...
+2026-05-29 21:33:34 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | DEBUG | worker_manager.py:167 | Signaling graceful shutdown...
+2026-05-29 21:33:35 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:712 | Worker 0 shutdown requested
+2026-05-29 21:33:35 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | INFO | worker_manager.py:50 | Worker 0 process exiting
+2026-05-29 21:33:35 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_0 | DEBUG | worker.py:712 | Worker 0 shutdown requested
+2026-05-29 21:33:36 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | DEBUG | worker_manager.py:186 | All workers shutdown gracefully
+2026-05-29 21:33:36 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | DEBUG | worker_manager.py:163 | WorkerManager shutdown initiated...
+2026-05-29 21:33:36 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | DEBUG | worker_manager.py:167 | Signaling graceful shutdown...
+2026-05-29 21:33:36 | exp4-output-strategy-qwen06b-epoch1-2-v3 | worker_manager | DEBUG | worker_manager.py:186 | All workers shutdown gracefully
+2026-05-29 21:33:38 | exp4-output-strategy-qwen06b-epoch1-2-v3 | exp4-output-strategy-qwen06b-epoch1-2-v3 | DEBUG | experiment_utils.py:271 | Reset experiment states and set current experiment task to idle
+2026-05-29 21:33:38 | exp4-output-strategy-qwen06b-epoch1-2-v3 | exp4-output-strategy-qwen06b-epoch1-2-v3 | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
+2026-05-29 21:33:38 | exp4-output-strategy-qwen06b-epoch1-2-v3 | exp4-output-strategy-qwen06b-epoch1-2-v3 | INFO | experiment_utils.py:240 | Experiment exp4-output-strategy-qwen06b-epoch1-2-v3 ended
