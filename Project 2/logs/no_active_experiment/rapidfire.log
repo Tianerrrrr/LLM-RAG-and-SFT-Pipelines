@@ -53,3 +53,5 @@
 2026-05-30 16:06:42 | no_active_experiment | exp5-user-prompt-first | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp5-user-prompt-first
 2026-05-30 19:00:00 | no_active_experiment | exp5.2-type-annotated | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
 2026-05-30 19:00:00 | no_active_experiment | exp5.2-type-annotated | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp5.2-type-annotated
+2026-05-30 19:46:04 | no_active_experiment | exp5.3-pk-fk-annotated | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
+2026-05-30 19:46:04 | no_active_experiment | exp5.3-pk-fk-annotated | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp5.3-pk-fk-annotated

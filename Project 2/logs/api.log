@@ -3,3 +3,6 @@
 [2026-05-30 18:59:34 -0700] [5319] [INFO] Using worker: sync
 [2026-05-30 18:59:34 -0700] [5433] [INFO] Booting worker with pid: 5433
 [2026-05-30 18:59:34 -0700] [5319] [INFO] Control socket listening at /home/k4he/.gunicorn/gunicorn.ctl
+[2026-05-30 19:22:31 -0700] [5319] [INFO] Handling signal: winch
+[2026-05-30 19:22:31 -0700] [5319] [INFO] Handling signal: winch
+[2026-05-30 19:22:31 -0700] [5319] [INFO] Handling signal: winch
