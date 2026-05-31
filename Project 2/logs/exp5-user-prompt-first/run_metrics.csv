@@ -1,0 +1,2 @@
+experiment_name,run_id,global_step,epoch,base_model,lora_r,lora_alpha,lora_target_modules,train_loss,val_leaderboard,val_table_score,val_column_score,val_precision_t,val_recall_t,val_f1_t,val_precision_c,val_recall_c,val_f1_c,preds_json,validation_outputs_json
+exp5-user-prompt-first,1,301,1.0,Qwen/Qwen3-0.6B,32,64,"q_proj,v_proj,k_proj,o_proj",0.0972410407069331,0.5351,0.6135,0.4568,0.6419,0.6031,0.5954,0.4793,0.4584,0.4325,exp5-user-prompt-first/preds/run_1_preds.json,exp5-user-prompt-first/validation_outputs/run_1_validation_outputs.json
