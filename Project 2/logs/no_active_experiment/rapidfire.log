@@ -51,3 +51,5 @@
 2026-05-29 21:42:22 | no_active_experiment | exp3.5.3-best | WARNING | metric_rfmetric_manager.py:57 | Failed to initialize MLflowMetricLogger: MLflow server not available at http://127.0.0.1:8852. MLflow logging will be disabled. MLflow logging is disabled.
 2026-05-30 16:06:42 | no_active_experiment | exp5-user-prompt-first | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
 2026-05-30 16:06:42 | no_active_experiment | exp5-user-prompt-first | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp5-user-prompt-first
+2026-05-30 19:00:00 | no_active_experiment | exp5.2-type-annotated | INFO | metric_rfmetric_manager.py:55 | Initialized MLflowMetricLogger: rf_mlflow
+2026-05-30 19:00:00 | no_active_experiment | exp5.2-type-annotated | INFO | metric_rfmetric_manager.py:119 | Creating MLflow experiment: exp5.2-type-annotated
