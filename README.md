@@ -32,6 +32,11 @@ Others are failed attempts and crashes.
 CSE234-Group-Project-Repository/Project 2/main.py
 ```
 
+### prediction location
+```
+CSE234-Group-Project-Repository\Project 2\preds.json
+```
+
 ### Experiment Log Mentioned in Report
 Exp2: `CSE234-Group-Project-Repository\Project 2\logs\exp2-base-model_5`
 Exp3: 
