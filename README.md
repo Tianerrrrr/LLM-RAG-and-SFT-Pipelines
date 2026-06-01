@@ -37,6 +37,11 @@ CSE234-Group-Project-Repository/Project 2/main.py
 CSE234-Group-Project-Repository\Project 2\preds.json
 ```
 
+### LoRA Adapter location
+```
+CSE234-Group-Project-Repository\Project 2\adapter
+```
+
 ### Experiment Log Mentioned in Report
 Exp2: `CSE234-Group-Project-Repository\Project 2\logs\exp2-base-model_5`
 Exp3: 
