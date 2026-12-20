@@ -1,13 +1,26 @@
-# CSE234-Group-Project-Repository
+# LLM Pipelines: RAG & Supervised Fine-Tuning
 
-```
-Group Member 1:
-Ka Sing He
+Two end-to-end LLM engineering projects, each tuned through systematic multi-config experiments with [RapidFire AI](https://github.com/RapidFireAI/rapidfireai).
 
-Group Member 2:
-Yuting Zhou
-```
-# Project 1
+**Team:** Ka Sing He, Yuting Zhou
+
+## Overview
+
+### 1. RAG and Context Engineering for Technical Documentation
+`Python` `LangChain` `Hugging Face` `BGE` `Vector Search`
+
+- End-to-end RAG pipeline over a technical documentation corpus: document chunking, BGE embeddings, vector retrieval, cross-encoder reranking, and token-budgeted context construction (2,000-token context per query).
+- 51 staged experiments across chunking, retrieval, embedding, and reranking configurations improved the retrieval score from **0.5069 to 0.6986 (+37.8%)**, reaching **92.8% Recall@5**.
+
+### 2. Supervised Fine-Tuning for SQL Schema Linking
+`Python` `SQL` `PyTorch` `Qwen3` `Hugging Face` `LoRA`
+
+- Fine-tuned Qwen3-0.6B with LoRA on 301 Text-to-SQL examples across 17 relational database schemas, generating SQL and deterministically converting it into table- and column-level schema links.
+- Compared four base models and ablated LoRA rank, training duration, output strategies, prompt order, and schema serialization, improving the validation score from **0.449 to 0.5613 (+25.0%)**.
+
+---
+
+# Project 1: RAG and Context Engineering
 ### main.py location
 ```
 CSE234-Group-Project-Repository/Project 1/Project Export/main.py
@@ -26,7 +39,7 @@ Exp5: `CSE234-Group-Project-Repository/Project 1/Project Export/logs/exp5-rag-pi
 
 Others are failed attempts and crashes.
 
-# Project 2
+# Project 2: Schema Linking with Supervised Fine-Tuning
 ### main.py location
 ```
 CSE234-Group-Project-Repository/Project 2/main.py
