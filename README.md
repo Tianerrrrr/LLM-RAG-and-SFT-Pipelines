@@ -18,8 +18,8 @@ We planned the experiments in stages and changed a few settings at a time, so ea
 ### 1. RAG and Context Engineering for Technical Documentation
 `Python` `LangChain` `Hugging Face` `BGE` `Vector Search`
 
-- End-to-end RAG pipeline over a technical documentation corpus: document chunking, BGE embeddings, vector retrieval, cross-encoder reranking, and token-budgeted context construction (2,000-token context per query).
-- 51 staged experiments across chunking, retrieval, embedding, and reranking configurations improved the retrieval score from **0.5069 to 0.6986 (+37.8%)**, reaching **92.8% Recall@5**.
+- End-to-end RAG pipeline over a technical documentation corpus: document chunking, BGE embeddings, vector retrieval, cross-encoder reranking, and token-budgeted context construction (2,000 tokens for the whole generator input).
+- 51 staged experiments across chunking, retrieval, embedding, and reranking configurations improved the retrieval score from **0.5069 to 0.6986 (+37.8%)**, reaching **92.8% Recall@5** on the validation questions.
 
 ### 2. Supervised Fine-Tuning for SQL Schema Linking
 `Python` `SQL` `PyTorch` `Qwen3` `Hugging Face` `LoRA`
