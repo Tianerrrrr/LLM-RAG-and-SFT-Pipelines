@@ -4,6 +4,13 @@ Two end-to-end LLM engineering projects, each tuned through systematic multi-con
 
 **Team:** Ka Sing He, Yuting Zhou
 
+**My contributions (Yuting Zhou):**
+- RAG: built and revised the golden Q&A evaluation set, replacing questions that were too similar to the validation set, and tuned chunking and BGE retrieval
+- SFT: ran LoRA rank experiments, fixed validation bugs, and compared four output strategies (SQL first, direct schema, combined union, combined intersection)
+- Wrote the project overview in this README
+
+We planned the experiments in stages and changed a few settings at a time, so each result guided the next step.
+
 **Reports:** [Project 1: RAG and Context Engineering](reports/Project1_RAG_Context_Engineering_Report.pdf) · [Project 2: Schema Linking with SFT](reports/Project2_Schema_Linking_SFT_Report.pdf)
 
 ## Overview
